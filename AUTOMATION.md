@@ -1,7 +1,9 @@
 # Täglicher Ablauf (wird von einer geplanten Aufgabe ausgeführt)
 
-Ziel: jeden Tag ein Kurzvideo erstellen und über Metricool für 18:00 Uhr (Europe/Berlin)
-auf TikTok und YouTube Shorts einplanen. Der Besitzer will NICHTS selbst tun – frag nicht nach,
+Ziel: 2 Kurzvideos pro Tag, über Metricool um 10:00 und 18:00 Uhr (Europe/Berlin, laut
+Metricool die besten Zeiten) auf TikTok und YouTube Shorts. Es soll immer ein Vorrat für die
+nächsten 3 Tage eingeplant sein: Jeder Lauf füllt alle freien Plätze (10:00/18:00) von heute
+(nur Zeiten, die noch in der Zukunft liegen) bis einschließlich übermorgen. Der Besitzer will NICHTS selbst tun – frag nicht nach,
 sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 
 ## Feste Werte
@@ -14,15 +16,16 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 1. `./setup.sh`
 2. Bereits gepostete IDs holen: Drive `search_files` mit `parentId = '1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_'`.
    Jede Datei `<id>.mp4` ist ein gepostetes Video.
-3. Doppelte Posts vermeiden: Metricool `getScheduledPosts` für heute prüfen. Ist für heute 18:00
-   schon ein Post da, nichts tun und beenden.
+3. Freie Plätze bestimmen: Metricool `getScheduledPosts` von jetzt bis übermorgen 23:59.
+   Jeder Platz (10:00 / 18:00), auf dem schon ein Post liegt, ist belegt. Keine freien Plätze → fertig.
+   Für jeden freien Platz die Schritte 4–8 wiederholen (IDs der gerade erstellten Videos zu `--used` hinzufügen).
 4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
      (Format wie die vorhandenen, inkl. `emojis` – gleich viele wie `lines`) und erneut rendern.
 5. Ansehen: 3–4 Einzelbilder mit ffmpeg ziehen und prüfen (Text abgeschnitten? Illustration da?).
 6. Video nach `media/<id>.mp4` kopieren, committen, auf den Branch `ccr-3747ec96-lh7n9t` pushen,
    per `curl -I` prüfen, dass die raw-URL 200 liefert.
-7. Metricool `createScheduledPost`, `date` = heute 18:00 Europe/Berlin (falls schon vorbei: morgen 18:00):
+7. Metricool `createScheduledPost`, `date` = der freie Platz (Europe/Berlin):
    - providers: tiktok + youtube
    - text: Frage + Emoji + kurzer Neugier-Satz + 5–6 Hashtags (#wissen #fakten … #warumeigentlich)
    - tiktokData: title = Frage, privacyOption PUBLIC_TO_EVERYONE, isAigc true
@@ -30,7 +33,8 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
      madeForKids false, isAiGeneratedContent true, tags passend
 8. Archivieren: Video in den Drive-Ordner hochladen als `<id>.mp4` (`create_file`,
    `base64Content` als Dateireferenz `sha256:<hash>:<pfad>`, `disableConversionToGoogleType` true).
-9. Kurz berichten: welches Video, wann geplant, Link zum Metricool-Planer.
+9. Lehnt Metricool wegen eines Kontingents/Limits ab: auf 1 Post pro Tag (18:00) zurückgehen und das berichten.
+10. Kurz berichten: welches Video, wann geplant, Link zum Metricool-Planer.
 
 ## Qualitätsregeln für neue Skripte
 - Nur Fakten, die sicher stimmen. Bei Unsicherheit: „Forscher vermuten …“ oder anderes Thema.
