@@ -1,8 +1,8 @@
 # Täglicher Ablauf (wird von einer geplanten Aufgabe ausgeführt)
 
-Ziel: 2 Kurzvideos pro Tag, über Metricool um 10:00 und 18:00 Uhr (Europe/Berlin, laut
+Ziel: 4 Kurzvideos pro Tag, über Metricool um 10:00, 12:00, 16:00 und 18:00 Uhr (Europe/Berlin, laut
 Metricool die besten Zeiten) auf TikTok und YouTube Shorts. Es soll immer ein Vorrat für die
-nächsten 3 Tage eingeplant sein: Jeder Lauf füllt alle freien Plätze (10:00/18:00) von heute
+nächsten 3 Tage eingeplant sein: Jeder Lauf füllt alle freien Plätze (10/12/16/18 Uhr) von heute
 (nur Zeiten, die noch in der Zukunft liegen) bis einschließlich übermorgen. Der Besitzer will NICHTS selbst tun – frag nicht nach,
 sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 
@@ -17,7 +17,7 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 2. Bereits gepostete IDs holen: Drive `search_files` mit `parentId = '1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_'`.
    Jede Datei `<id>.mp4` ist ein gepostetes Video.
 3. Freie Plätze bestimmen: Metricool `getScheduledPosts` von jetzt bis übermorgen 23:59.
-   Jeder Platz (10:00 / 18:00), auf dem schon ein Post liegt, ist belegt. Keine freien Plätze → fertig.
+   Jeder Platz (10:00 / 12:00 / 16:00 / 18:00), auf dem schon ein Post liegt, ist belegt. Keine freien Plätze → fertig.
    Für jeden freien Platz die Schritte 4–8 wiederholen (IDs der gerade erstellten Videos zu `--used` hinzufügen).
 4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
@@ -33,7 +33,7 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
      madeForKids false, isAiGeneratedContent true, tags passend
 8. Archivieren: Video in den Drive-Ordner hochladen als `<id>.mp4` (`create_file`,
    `base64Content` als Dateireferenz `sha256:<hash>:<pfad>`, `disableConversionToGoogleType` true).
-9. Lehnt Metricool wegen eines Kontingents/Limits ab: auf 1 Post pro Tag (18:00) zurückgehen und das berichten.
+9. Lehnt Metricool wegen eines Kontingents/Limits ab: auf 2 Posts pro Tag (10:00, 18:00) zurückgehen und das berichten.
 10. Kurz berichten: welches Video, wann geplant, Link zum Metricool-Planer.
 
 ## Qualitätsregeln für neue Skripte
