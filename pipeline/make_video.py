@@ -7,7 +7,7 @@ Ton: selbst erzeugte Hintergrundmusik + Whoosh/Pop-Effekte (keine Urheberrechtsr
 
 Nutzung:
     python3 pipeline/make_video.py <script-id> [ausgabe.mp4]
-    python3 pipeline/make_video.py --next            # nächstes unbenutztes Skript
+    python3 pipeline/make_video.py --next [--used id1,id2]   # nächstes unbenutztes Skript
 """
 import hashlib
 import json
@@ -60,7 +60,7 @@ def load_scripts():
 
 
 def load_state():
-    if STATE.exists():
+    if STATE.exists():  # optional; Hauptliste ist der Drive-Ordner
         return json.loads(STATE.read_text(encoding="utf-8"))
     return {"used": []}
 
@@ -373,6 +373,9 @@ def main():
     scripts = load_scripts()
     if args[0] == "--next":
         used = set(load_state()["used"])
+        if "--used" in args:
+            used |= set(args[args.index("--used") + 1].split(","))
+            del args[args.index("--used"):args.index("--used") + 2]
         remaining = [s for s in scripts if s["id"] not in used]
         if not remaining:
             print("KEINE_SKRIPTE_MEHR", file=sys.stderr)
@@ -384,7 +387,7 @@ def main():
     out = Path(args[1]) if len(args) > 1 else OUT_DIR / f"{script['id']}.mp4"
     dur = render(script, out)
     print(json.dumps({"id": script["id"], "title": script["title"], "file": str(out),
-                      "duration": round(dur, 1), "remaining": None}))
+                      "duration": round(dur, 1)}))
 
 
 if __name__ == "__main__":

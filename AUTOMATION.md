@@ -1,0 +1,39 @@
+# Täglicher Ablauf (wird von einer geplanten Aufgabe ausgeführt)
+
+Ziel: jeden Tag ein Kurzvideo erstellen und über Metricool für 18:00 Uhr (Europe/Berlin)
+auf TikTok und YouTube Shorts einplanen. Der Besitzer will NICHTS selbst tun – frag nicht nach,
+sondern erledige alles. Halte dich an die Qualitätsregeln unten.
+
+## Feste Werte
+- Metricool-Brand (blogId): `8356699` (TikTok @warum.eigentlichnicht + YouTube), Zeitzone Europe/Berlin
+- Google-Drive-Ordner (Archiv + Liste der geposteten Videos): `1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_`
+- Öffentliche Video-URL für Metricool:
+  `https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/<DEIN-BRANCH>/media/<id>.mp4`
+
+## Schritte
+1. `./setup.sh`
+2. Bereits gepostete IDs holen: Drive `search_files` mit `parentId = '1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_'`.
+   Jede Datei `<id>.mp4` ist ein gepostetes Video.
+3. Doppelte Posts vermeiden: Metricool `getScheduledPosts` für heute prüfen. Ist für heute 18:00
+   schon ein Post da, nichts tun und beenden.
+4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
+   - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
+     (Format wie die vorhandenen, inkl. `emojis` – gleich viele wie `lines`) und erneut rendern.
+5. Ansehen: 3–4 Einzelbilder mit ffmpeg ziehen und prüfen (Text abgeschnitten? Illustration da?).
+6. Video nach `media/<id>.mp4` kopieren, committen, auf deinen Branch pushen,
+   per `curl -I` prüfen, dass die raw-URL 200 liefert.
+7. Metricool `createScheduledPost`, `date` = heute 18:00 Europe/Berlin (falls schon vorbei: morgen 18:00):
+   - providers: tiktok + youtube
+   - text: Frage + Emoji + kurzer Neugier-Satz + 5–6 Hashtags (#wissen #fakten … #warumeigentlich)
+   - tiktokData: title = Frage, privacyOption PUBLIC_TO_EVERYONE, isAigc true
+   - youtubeData: title = "<Frage> #shorts", type short, privacy public, category EDUCATION,
+     madeForKids false, isAiGeneratedContent true, tags passend
+8. Archivieren: Video in den Drive-Ordner hochladen als `<id>.mp4` (`create_file`,
+   `base64Content` als Dateireferenz `sha256:<hash>:<pfad>`, `disableConversionToGoogleType` true).
+9. Kurz berichten: welches Video, wann geplant, Link zum Metricool-Planer.
+
+## Qualitätsregeln für neue Skripte
+- Nur Fakten, die sicher stimmen. Bei Unsicherheit: „Forscher vermuten …“ oder anderes Thema.
+- Erste Zeile = die Frage „Warum … eigentlich …?“, letzte Zeile = „Folge für mehr Warum-eigentlich-Fragen.“
+- 4–6 Zeilen, Video 15–30 Sekunden, einfache Sprache, kein Thema doppelt.
+- Keine Politik, Gesundheitsratschläge, Marken oder echte Personen.
