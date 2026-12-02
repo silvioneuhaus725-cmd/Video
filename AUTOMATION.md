@@ -8,7 +8,7 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 - Metricool-Brand (blogId): `8356699` (TikTok @warum.eigentlichnicht + YouTube), Zeitzone Europe/Berlin
 - Google-Drive-Ordner (Archiv + Liste der geposteten Videos): `1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_`
 - Öffentliche Video-URL für Metricool:
-  `https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/<DEIN-BRANCH>/media/<id>.mp4`
+  `https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/<id>.mp4`
 
 ## Schritte
 1. `./setup.sh`
@@ -20,7 +20,7 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
      (Format wie die vorhandenen, inkl. `emojis` – gleich viele wie `lines`) und erneut rendern.
 5. Ansehen: 3–4 Einzelbilder mit ffmpeg ziehen und prüfen (Text abgeschnitten? Illustration da?).
-6. Video nach `media/<id>.mp4` kopieren, committen, auf deinen Branch pushen,
+6. Video nach `media/<id>.mp4` kopieren, committen, auf den Branch `ccr-3747ec96-lh7n9t` pushen,
    per `curl -I` prüfen, dass die raw-URL 200 liefert.
 7. Metricool `createScheduledPost`, `date` = heute 18:00 Europe/Berlin (falls schon vorbei: morgen 18:00):
    - providers: tiktok + youtube
