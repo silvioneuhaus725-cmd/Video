@@ -17,7 +17,11 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 2. Bereits gepostete IDs holen: Drive `search_files` mit `parentId = '1bSJqjpANX6gBYAF6dcEYkbAdUDHhMxX_'`.
    Jede Datei `<id>.mp4` ist ein gepostetes Video.
 3. Freie Plätze bestimmen: Metricool `getScheduledPosts` von jetzt bis übermorgen 23:59.
-   Jeder Platz (10:00 / 12:00 / 16:00 / 18:00), auf dem schon ein Post liegt, ist belegt. Keine freien Plätze → fertig.
+   Jeder Platz (10:00 / 12:00 / 16:00 / 18:00), auf dem schon ein Post liegt, ist belegt.
+   ACHTUNG: Es gibt ältere Posts des Besitzers („Alltagswissen“-Reihe, z. B. Rauchmelder, Mikrowellen-Drehteller,
+   Zwiebel; oft nur TikTok oder als YouTube-Entwurf). Diese NIE ändern oder löschen. Ein Platz, auf dem
+   irgendein Post (außer Entwürfen mit draft=true) für TikTok oder YouTube liegt, gilt als belegt.
+   Kein Thema posten, das einer dieser Posts schon behandelt. Keine freien Plätze → fertig.
    Für jeden freien Platz die Schritte 4–8 wiederholen (IDs der gerade erstellten Videos zu `--used` hinzufügen).
 4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
