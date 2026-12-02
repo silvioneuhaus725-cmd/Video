@@ -569,5 +569,634 @@
    "😮",
    "👉"
   ]
+ },
+ {
+  "id": "zebra-streifen",
+  "title": "Warum hat das Zebra Streifen?",
+  "lines": [
+   "Warum hat das Zebra eigentlich Streifen?",
+   "Lange war das ein Rätsel.",
+   "Forscher haben gezeigt: Stechende Bremsen landen auf gestreiften Flächen viel seltener.",
+   "Die Streifen verwirren die Fliegen beim Anflug.",
+   "Ein Schutzanzug gegen Insekten, direkt im Fell.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🦓",
+   "❓",
+   "🪰",
+   "😵‍💫",
+   "🛡️",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "eisbaer-fell",
+  "title": "Warum ist der Eisbär weiß?",
+  "lines": [
+   "Warum ist der Eisbär eigentlich weiß?",
+   "Überraschung: Seine Haut ist schwarz.",
+   "Und seine Haare sind gar nicht weiß, sondern durchsichtig und innen hohl.",
+   "Das Licht wird darin gestreut, deshalb sehen sie für uns weiß aus.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐻‍❄️",
+   "⚫",
+   "🔍",
+   "💡",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "kuh-wiederkaeuen",
+  "title": "Warum käuen Kühe wieder?",
+  "lines": [
+   "Warum käuen Kühe eigentlich wieder?",
+   "Gras ist extrem schwer zu verdauen.",
+   "Die Kuh schluckt es erst grob, und Milliarden Mikroben im Magen zersetzen es.",
+   "Dann würgt sie es wieder hoch und kaut es ein zweites Mal klein.",
+   "Ihr Magen hat dafür vier Kammern.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐄",
+   "🌾",
+   "🦠",
+   "🔁",
+   "4️⃣",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "schluckauf",
+  "title": "Warum haben wir Schluckauf?",
+  "lines": [
+   "Warum haben wir eigentlich Schluckauf?",
+   "Schuld ist das Zwerchfell, der große Atemmuskel unter der Lunge.",
+   "Es zuckt plötzlich und ungewollt zusammen, und du atmest ruckartig ein.",
+   "Im selben Moment schließt sich die Stimmritze. Das macht das Hicks.",
+   "Oft passiert das nach zu schnellem Essen oder Sprudel.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "😮",
+   "🫁",
+   "⚡",
+   "🔊",
+   "🥤",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "sterne-funkeln",
+  "title": "Warum funkeln Sterne?",
+  "lines": [
+   "Warum funkeln Sterne eigentlich?",
+   "Sterne funkeln gar nicht selbst.",
+   "Ihr Licht muss durch unsere unruhige Luft, die es ständig ein kleines bisschen ablenkt.",
+   "Dadurch flackert der winzige Lichtpunkt.",
+   "Planeten funkeln übrigens kaum. So kannst du sie am Himmel erkennen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "✨",
+   "⭐",
+   "💨",
+   "🔦",
+   "🪐",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "eis-schwimmt",
+  "title": "Warum schwimmt Eis?",
+  "lines": [
+   "Warum schwimmt Eis eigentlich oben?",
+   "Fast jeder Stoff wird beim Erstarren dichter. Wasser nicht.",
+   "Beim Gefrieren dehnt es sich um etwa neun Prozent aus und wird dadurch leichter.",
+   "Deshalb frieren Seen von oben zu.",
+   "Darunter bleibt Wasser flüssig, und die Fische überleben den Winter.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🧊",
+   "🤯",
+   "📐",
+   "🏞️",
+   "🐟",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "fingerabdruck",
+  "title": "Warum haben wir Fingerabdrücke?",
+  "lines": [
+   "Warum haben wir eigentlich Fingerabdrücke?",
+   "Ganz sicher weiß das niemand.",
+   "Forscher vermuten: Die Rillen machen unsere Fingerspitzen empfindlicher für feine Oberflächen.",
+   "Das Verrückte: Selbst eineiige Zwillinge haben unterschiedliche Fingerabdrücke.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "☝️",
+   "❓",
+   "🔬",
+   "👯",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "kaffee-wach",
+  "title": "Warum macht Kaffee wach?",
+  "lines": [
+   "Warum macht Kaffee eigentlich wach?",
+   "Den ganzen Tag sammelt sich in deinem Gehirn ein Stoff namens Adenosin. Er macht müde.",
+   "Koffein sieht ihm ähnlich und blockiert seine Andockstellen.",
+   "Die Müdigkeit ist also noch da. Du spürst sie nur nicht.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "☕",
+   "🧠",
+   "🔒",
+   "😴",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "salz-glatteis",
+  "title": "Warum taut Salz Eis?",
+  "lines": [
+   "Warum taut Salz eigentlich Eis?",
+   "Salz senkt den Gefrierpunkt von Wasser.",
+   "Salzwasser gefriert erst bei deutlich unter null Grad.",
+   "Das Salz löst sich im dünnen Wasserfilm auf dem Eis und frisst sich so hinein.",
+   "Bei sehr starkem Frost wirkt es allerdings kaum noch.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🧂",
+   "🌡️",
+   "💧",
+   "🧊",
+   "🥶",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "nase-laeuft",
+  "title": "Warum läuft die Nase bei Kälte?",
+  "lines": [
+   "Warum läuft uns bei Kälte eigentlich die Nase?",
+   "Deine Nase wärmt und befeuchtet jede eingeatmete Luft.",
+   "Bei kalter, trockener Luft produziert sie dafür extra viel Flüssigkeit.",
+   "Dazu kondensiert die feuchte Atemluft in der kalten Nase, wie an einer kalten Scheibe.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🤧",
+   "👃",
+   "💧",
+   "🪟",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "ohrwurm",
+  "title": "Warum haben wir Ohrwürmer?",
+  "lines": [
+   "Warum bleiben Lieder eigentlich als Ohrwurm im Kopf hängen?",
+   "Ganz erforscht ist das nicht.",
+   "Besonders oft trifft es einfache, sich wiederholende Melodien, die wir kürzlich gehört haben.",
+   "Das Gehirn spielt das Stück dann immer wieder ab.",
+   "Tipp aus einer Studie: Kaugummi kauen kann helfen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🎵",
+   "❓",
+   "🔁",
+   "🧠",
+   "🍬",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "mikrowelle",
+  "title": "Wie erhitzt die Mikrowelle Essen?",
+  "lines": [
+   "Wie macht die Mikrowelle Essen eigentlich warm?",
+   "Mikrowellen bringen Wassermoleküle im Essen dazu, sich extrem schnell hin und her zu drehen.",
+   "Diese Bewegung erzeugt Wärme.",
+   "Übrigens: Sie erhitzt nicht von innen nach außen. Die Wellen dringen nur wenige Zentimeter ein.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🍲",
+   "💧",
+   "♨️",
+   "📏",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "pinguin-fuesse",
+  "title": "Warum frieren Pinguine nicht an?",
+  "lines": [
+   "Warum frieren Pinguine eigentlich nicht am Eis fest?",
+   "Ihre Füße haben einen Trick: Warmes Blut fließt direkt an kaltem Blut vorbei und wärmt es vor.",
+   "So geht kaum Wärme verloren.",
+   "Die Füße bleiben nur knapp über null Grad. Warm genug, um nicht festzufrieren, aber kalt genug, um Energie zu sparen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐧",
+   "🩸",
+   "🔥",
+   "🧊",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "herbstlaub",
+  "title": "Warum werden Blätter im Herbst bunt?",
+  "lines": [
+   "Warum werden Blätter im Herbst eigentlich bunt?",
+   "Im Sommer überdeckt grünes Chlorophyll alle anderen Farben.",
+   "Im Herbst baut der Baum das Chlorophyll ab und holt sich die wertvollen Stoffe zurück.",
+   "Jetzt sieht man das Gelb und Orange, das die ganze Zeit schon da war.",
+   "Das Rot bilden manche Bäume sogar neu.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🍂",
+   "🌳",
+   "♻️",
+   "🟡",
+   "🔴",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "muecken",
+  "title": "Warum stechen Mücken manche Menschen mehr?",
+  "lines": [
+   "Warum stechen Mücken manche Menschen eigentlich mehr?",
+   "Übrigens stechen nur die Weibchen. Sie brauchen Blut für ihre Eier.",
+   "Sie finden uns über ausgeatmetes Kohlendioxid, Wärme und Körpergeruch.",
+   "Und der ist bei jedem anders. Manche riechen für Mücken einfach unwiderstehlich.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🦟",
+   "🥚",
+   "💨",
+   "👃",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "donner",
+  "title": "Warum donnert es?",
+  "lines": [
+   "Warum donnert es eigentlich?",
+   "Ein Blitz erhitzt die Luft in Sekundenbruchteilen auf rund dreißigtausend Grad.",
+   "Die Luft dehnt sich explosionsartig aus. Diese Druckwelle hörst du als Donner.",
+   "Trick: Sekunden zwischen Blitz und Donner zählen und durch drei teilen. Das ist die Entfernung in Kilometern.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "⛈️",
+   "🔥",
+   "💥",
+   "⏱️",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "regenbogen",
+  "title": "Wie entsteht ein Regenbogen?",
+  "lines": [
+   "Wie entsteht eigentlich ein Regenbogen?",
+   "Sonnenlicht dringt in Regentropfen ein.",
+   "Dabei wird es gebrochen und in seine Farben zerlegt, wie in einem Prisma.",
+   "Deshalb siehst du einen Regenbogen nur, wenn die Sonne hinter dir steht.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🌈",
+   "☀️",
+   "💧",
+   "🔙",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "hund-hecheln",
+  "title": "Warum hecheln Hunde?",
+  "lines": [
+   "Warum hecheln Hunde eigentlich?",
+   "Hunde können kaum schwitzen. Schweißdrüsen haben sie fast nur an den Pfoten.",
+   "Also kühlen sie sich anders: Beim Hecheln verdunstet Feuchtigkeit von Zunge und Atemwegen.",
+   "Diese Verdunstung nimmt Wärme mit.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐕",
+   "🐾",
+   "👅",
+   "💨",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "katze-schnurren",
+  "title": "Warum schnurren Katzen?",
+  "lines": [
+   "Warum schnurren Katzen eigentlich?",
+   "Katzen schnurren nicht nur, wenn sie glücklich sind.",
+   "Sie schnurren auch bei Stress oder Schmerzen, vielleicht um sich zu beruhigen.",
+   "Das Geräusch entsteht durch schnelles Zucken der Muskeln am Kehlkopf.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐈",
+   "😊",
+   "😿",
+   "🔊",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "kamel-hoecker",
+  "title": "Was ist im Höcker vom Kamel?",
+  "lines": [
+   "Was ist eigentlich im Höcker vom Kamel?",
+   "Viele denken: Wasser. Falsch!",
+   "Im Höcker steckt Fett. Ein Energievorrat für schlechte Zeiten.",
+   "Das Fett im Höcker zu bündeln hilft außerdem, dass der restliche Körper Wärme besser loswird.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐫",
+   "💧",
+   "🍔",
+   "🌡️",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "wolken-schweben",
+  "title": "Warum fallen Wolken nicht runter?",
+  "lines": [
+   "Warum fallen Wolken eigentlich nicht vom Himmel?",
+   "Eine Wolke kann Hunderte Tonnen Wasser enthalten.",
+   "Aber verteilt auf winzige Tröpfchen, die so leicht sind, dass sie nur extrem langsam sinken.",
+   "Schon schwache Aufwinde halten sie oben.",
+   "Erst wenn die Tropfen zusammenwachsen, regnet es.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "☁️",
+   "⚖️",
+   "💧",
+   "🌬️",
+   "🌧️",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "hirnfrost",
+  "title": "Warum tut Eis essen im Kopf weh?",
+  "lines": [
+   "Warum tut kaltes Eis eigentlich manchmal im Kopf weh?",
+   "Das nennt man Hirnfrost.",
+   "Die Kälte am Gaumen lässt Blutgefäße sich schnell verengen und wieder weiten.",
+   "Die Nerven melden das als Schmerz, aber an der Stirn statt am Gaumen.",
+   "Tipp: Die Zunge an den Gaumen drücken und ihn wärmen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🍦",
+   "🥶",
+   "🩸",
+   "🧠",
+   "👅",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "tomate-obst",
+  "title": "Ist die Tomate Obst oder Gemüse?",
+  "lines": [
+   "Ist die Tomate eigentlich Obst oder Gemüse?",
+   "Botanisch ist sie eine Frucht, genauer gesagt eine Beere.",
+   "Sie entsteht aus der Blüte und trägt die Samen.",
+   "In der Küche nennen wir sie trotzdem Gemüse, weil wir sie herzhaft essen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🍅",
+   "🫐",
+   "🌼",
+   "🍝",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "erdbeere",
+  "title": "Warum ist die Erdbeere keine Beere?",
+  "lines": [
+   "Warum ist die Erdbeere eigentlich keine Beere?",
+   "Botanisch ist sie eine Sammelnussfrucht.",
+   "Die kleinen gelben Punkte außen sind die eigentlichen Früchte, winzige Nüsschen.",
+   "Das rote Fruchtfleisch ist nur der verdickte Blütenboden.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🍓",
+   "🔬",
+   "🟡",
+   "🔴",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "elefant-ohren",
+  "title": "Warum haben Elefanten so große Ohren?",
+  "lines": [
+   "Warum haben Elefanten eigentlich so große Ohren?",
+   "Die Ohren sind eine Klimaanlage.",
+   "Sie sind voller Blutgefäße direkt unter der dünnen Haut.",
+   "Wedelt der Elefant damit, kühlt das Blut ab und fließt kühler zurück in den Körper.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐘",
+   "❄️",
+   "🩸",
+   "🌬️",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "hummel-fliegen",
+  "title": "Können Hummeln eigentlich fliegen?",
+  "lines": [
+   "Stimmt es, dass Hummeln eigentlich gar nicht fliegen können?",
+   "Das ist ein Mythos.",
+   "Er stammt aus einer Rechnung, die Hummelflügel wie starre Flugzeugflügel behandelt hat.",
+   "Hummeln schlagen ihre Flügel aber in einer Art Achterbewegung und erzeugen so kleine Luftwirbel, die sie tragen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐝",
+   "❌",
+   "🧮",
+   "🌀",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "giraffe-hals",
+  "title": "Warum haben Giraffen so lange Hälse?",
+  "lines": [
+   "Warum haben Giraffen eigentlich so lange Hälse?",
+   "Die klassische Erklärung: Sie kommen an Blätter, an die sonst niemand herankommt.",
+   "Männchen nutzen ihre Hälse aber auch im Kampf und schlagen damit gegeneinander.",
+   "Und trotzdem hat eine Giraffe nur sieben Halswirbel. Genau wie du.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🦒",
+   "🌳",
+   "🥊",
+   "7️⃣",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "bienen-summen",
+  "title": "Warum summen Bienen?",
+  "lines": [
+   "Warum summen Bienen eigentlich?",
+   "Das Summen ist kein Laut aus dem Mund.",
+   "Es entsteht durch die Flügel, die über zweihundert Mal pro Sekunde schlagen.",
+   "So schnell, dass die Luft hörbar vibriert.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🐝",
+   "👄",
+   "⚡",
+   "🔊",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
+ },
+ {
+  "id": "gaense-v-formation",
+  "title": "Warum fliegen Zugvögel in V-Form?",
+  "lines": [
+   "Warum fliegen Zugvögel eigentlich in V-Form?",
+   "Jeder Vogel erzeugt hinter seinen Flügelspitzen aufsteigende Luftwirbel.",
+   "Der Vogel dahinter nutzt diesen Aufwind und spart Kraft.",
+   "Den anstrengenden Platz an der Spitze übernehmen die Vögel abwechselnd.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "emojis": [
+   "🪿",
+   "🌀",
+   "💪",
+   "🔄",
+   "👉"
+  ],
+  "tags": [
+   "wissen"
+  ]
  }
 ]
