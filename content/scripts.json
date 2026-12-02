@@ -1,183 +1,573 @@
 [
-  {"id": "himmel-blau", "title": "Warum ist der Himmel eigentlich blau?", "lines": [
-    "Warum ist der Himmel eigentlich blau?",
-    "Sonnenlicht enthält alle Farben.",
-    "Trifft es auf die Luft, wird blaues Licht viel stärker in alle Richtungen gestreut als rotes.",
-    "Dieses gestreute Blau sehen wir, egal wohin wir schauen.",
-    "Violett wird sogar noch stärker gestreut, aber unsere Augen sind dafür weniger empfindlich.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "physik", "himmel"]},
-  {"id": "gaensehaut", "title": "Warum bekommen wir Gänsehaut?", "lines": [
-    "Warum bekommen wir eigentlich Gänsehaut?",
-    "An jedem Haar sitzt ein winziger Muskel.",
-    "Bei Kälte oder Angst zieht er sich zusammen und stellt das Haar auf.",
-    "Bei unseren behaarten Vorfahren hat das Fell dadurch besser gewärmt und sie größer wirken lassen.",
-    "Uns bringt es heute fast nichts mehr. Ein Überbleibsel der Evolution.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "körper", "evolution"]},
-  {"id": "schrumpelfinger", "title": "Warum werden Finger im Wasser schrumpelig?", "lines": [
-    "Warum werden unsere Finger im Wasser schrumpelig?",
-    "Lange dachte man, die Haut saugt sich einfach voll.",
-    "Doch das Nervensystem steuert es aktiv. Bei Menschen mit durchtrennten Fingernerven passiert es nämlich nicht.",
-    "Eine Theorie: Die Rillen wirken wie Reifenprofil und helfen beim Greifen nasser Dinge.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "körper"]},
-  {"id": "flamingo", "title": "Warum sind Flamingos rosa?", "lines": [
-    "Warum sind Flamingos eigentlich rosa?",
-    "Flamingos schlüpfen grau.",
-    "Ihre Farbe kommt aus der Nahrung: kleine Krebstiere und Algen voller Farbstoffe, sogenannter Carotinoide.",
-    "Die lagern sich in den Federn ein.",
-    "Ohne dieses Futter würden Flamingos mit der Zeit blass werden.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "tiere"]},
-  {"id": "meer-salzig", "title": "Warum ist das Meer salzig?", "lines": [
-    "Warum ist das Meer eigentlich salzig?",
-    "Regen löst über Jahrmillionen winzige Mengen Mineralien aus Gestein.",
-    "Flüsse tragen sie ins Meer.",
-    "Dort verdunstet das Wasser, aber das Salz bleibt zurück.",
-    "So hat sich das Salz über eine unvorstellbar lange Zeit angesammelt.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "natur", "meer"]},
-  {"id": "zwiebel", "title": "Warum weinen wir beim Zwiebelschneiden?", "lines": [
-    "Warum weinen wir eigentlich beim Zwiebelschneiden?",
-    "Beim Schneiden werden Zellen der Zwiebel zerstört.",
-    "Dabei entsteht ein Gas, das in die Luft steigt.",
-    "Trifft es auf die Augen, reizt es sie, und die Augen spülen es mit Tränen weg.",
-    "Tipp: Ein scharfes Messer zerstört weniger Zellen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "küche", "chemie"]},
-  {"id": "kaese-loecher", "title": "Warum hat Käse Löcher?", "lines": [
-    "Warum hat manche Käsesorte eigentlich Löcher?",
-    "Bakterien im Käse produzieren beim Reifen Kohlendioxid.",
-    "Das Gas sammelt sich in Bläschen.",
-    "Schweizer Forscher fanden heraus: Winzige Heupartikel in der Milch sind oft der Startpunkt für diese Löcher.",
-    "Moderne, sehr saubere Milch bedeutet deshalb oft weniger Löcher.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "essen"]},
-  {"id": "gelenke-knacken", "title": "Warum knacken unsere Gelenke?", "lines": [
-    "Warum knacken eigentlich unsere Gelenke?",
-    "In den Gelenken steckt eine Flüssigkeit, in der Gase gelöst sind.",
-    "Ziehst du das Gelenk auseinander, sinkt der Druck und es bildet sich schlagartig eine Gasblase. Das ist das Knacken.",
-    "Ein Arzt knackte sechzig Jahre lang nur die Finger einer Hand. Keine Arthrose, auf keiner Seite.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "körper"]},
-  {"id": "selbst-kitzeln", "title": "Warum kann man sich nicht selbst kitzeln?", "lines": [
-    "Warum kann man sich eigentlich nicht selbst kitzeln?",
-    "Dein Gehirn sagt jede eigene Bewegung voraus.",
-    "Es weiß also genau, wann und wo deine Finger dich berühren werden.",
-    "Diese Berührung wird deshalb gedämpft. Die Überraschung fehlt, und ohne Überraschung kein Kitzeln.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "gehirn"]},
-  {"id": "katzen-fuesse", "title": "Warum landen Katzen auf den Füßen?", "lines": [
-    "Warum landen Katzen eigentlich fast immer auf den Füßen?",
-    "Katzen haben einen angeborenen Stellreflex.",
-    "Im Fall drehen sie zuerst den Kopf, dann den Oberkörper, dann den Hinterleib.",
-    "Möglich macht das eine extrem bewegliche Wirbelsäule.",
-    "Das alles passiert in Sekundenbruchteilen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "tiere", "katzen"]},
-  {"id": "honig", "title": "Warum wird Honig nicht schlecht?", "lines": [
-    "Warum wird Honig eigentlich nie schlecht?",
-    "Honig enthält sehr wenig Wasser und ist sauer.",
-    "Bakterien wird darin das Wasser regelrecht entzogen.",
-    "Dazu bilden Enzyme aus den Bienen kleine Mengen Wasserstoffperoxid.",
-    "Archäologen fanden in ägyptischen Gräbern jahrtausendealten Honig.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "essen", "bienen"]},
-  {"id": "gluehwuermchen", "title": "Warum leuchten Glühwürmchen?", "lines": [
-    "Warum leuchten Glühwürmchen eigentlich?",
-    "In ihrem Hinterleib reagiert ein Stoff namens Luciferin mit Sauerstoff.",
-    "Dabei entsteht Licht, aber fast keine Wärme.",
-    "Kaltes Licht, effizienter als jede Glühbirne.",
-    "Sie nutzen es, um Partner zu finden.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "tiere", "natur"]},
-  {"id": "schaltjahr", "title": "Warum gibt es Schaltjahre?", "lines": [
-    "Warum gibt es eigentlich Schaltjahre?",
-    "Die Erde braucht für eine Runde um die Sonne nicht 365 Tage, sondern etwa 365 Tage und knapp 6 Stunden.",
-    "Diese Stunden summieren sich. Deshalb gibt es alle vier Jahre einen Extratag.",
-    "Aber: Volle Jahrhunderte sind nur Schaltjahre, wenn sie durch 400 teilbar sind. 2000 war eins, 2100 wird keins.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "zeit", "kalender"]},
-  {"id": "banane-krumm", "title": "Warum ist die Banane krumm?", "lines": [
-    "Warum ist die Banane eigentlich krumm?",
-    "Bananen wachsen an der Staude zuerst nach unten.",
-    "Dann beginnen sie, sich zum Licht hin nach oben zu strecken.",
-    "Aus nach unten und dann nach oben wird diese typische Krümmung.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "pflanzen", "essen"]},
-  {"id": "montag", "title": "Warum heißt Montag Montag?", "lines": [
-    "Warum heißt der Montag eigentlich Montag?",
-    "Ganz einfach: Es ist der Tag des Mondes.",
-    "Schon die Römer nannten ihn dies lunae, Tag der Luna.",
-    "Und der Sonntag? Richtig, der Tag der Sonne.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "sprache"]},
-  {"id": "sonnenuntergang", "title": "Warum ist der Sonnenuntergang rot?", "lines": [
-    "Warum ist der Sonnenuntergang eigentlich rot?",
-    "Abends steht die Sonne tief und ihr Licht muss einen viel längeren Weg durch die Luft nehmen.",
-    "Unterwegs wird das blaue Licht fast komplett zur Seite weggestreut.",
-    "Bei uns kommen vor allem Rot und Orange an.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "physik", "himmel"]},
-  {"id": "golfball", "title": "Warum hat ein Golfball Dellen?", "lines": [
-    "Warum hat ein Golfball eigentlich Dellen?",
-    "Die Dellen wirbeln die Luft direkt an der Oberfläche auf.",
-    "Klingt nach mehr Widerstand, bewirkt aber das Gegenteil: Hinter dem Ball entsteht ein kleinerer Sog.",
-    "Ein glatter Ball würde nur etwa halb so weit fliegen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "physik", "sport"]},
-  {"id": "popcorn", "title": "Warum poppt Popcorn?", "lines": [
-    "Warum poppt Popcorn eigentlich?",
-    "In jedem Maiskorn steckt ein winziger Tropfen Wasser.",
-    "Beim Erhitzen wird er zu Dampf, aber die harte Schale hält ihn fest.",
-    "Der Druck steigt so lange, bis die Schale bei rund 180 Grad aufplatzt.",
-    "Die Stärke im Inneren schäumt auf und erstarrt sofort.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "essen", "physik"]},
-  {"id": "oktopus-blut", "title": "Warum haben Oktopusse blaues Blut?", "lines": [
-    "Warum haben Oktopusse eigentlich blaues Blut?",
-    "Unser Blut transportiert Sauerstoff mit Eisen, das macht es rot.",
-    "Oktopusse nutzen dafür Kupfer, und das färbt ihr Blut blau.",
-    "Und als wäre das nicht genug: Ein Oktopus hat drei Herzen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "tiere", "meer"]},
-  {"id": "weltall-stille", "title": "Warum ist es im Weltall still?", "lines": [
-    "Warum ist es im Weltall eigentlich komplett still?",
-    "Schall ist nichts anderes als schwingende Teilchen, zum Beispiel Luftmoleküle.",
-    "Im Weltall gibt es aber fast keine Teilchen.",
-    "Ohne etwas, das schwingen kann, kann sich auch kein Ton ausbreiten.",
-    "Die Explosionen in Science-Fiction-Filmen? Wären in echt lautlos.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "weltall", "physik"]},
-  {"id": "banane-radioaktiv", "title": "Warum ist die Banane radioaktiv?", "lines": [
-    "Warum ist eine Banane eigentlich radioaktiv?",
-    "Bananen enthalten viel Kalium.",
-    "Ein winziger Teil davon ist natürlich radioaktiv.",
-    "Keine Sorge: Die Strahlung ist so gering, dass sie völlig harmlos ist. Auch dein eigener Körper strahlt ein bisschen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "essen", "physik"]},
-  {"id": "regen-geruch", "title": "Warum riecht Regen?", "lines": [
-    "Warum riecht Regen eigentlich so besonders?",
-    "Der Geruch hat sogar einen Namen: Petrichor.",
-    "Ein großer Teil davon stammt von Bakterien im Boden, die einen Stoff namens Geosmin bilden.",
-    "Regentropfen schleudern ihn in die Luft.",
-    "Unsere Nase ist darauf extrem empfindlich. Schon winzigste Mengen reichen.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "natur"]},
-  {"id": "mond-tag", "title": "Warum sieht man den Mond am Tag?", "lines": [
-    "Warum sieht man den Mond eigentlich auch am Tag?",
-    "Der Mond leuchtet nicht selbst, er wirft Sonnenlicht zurück.",
-    "Und er ist so hell, dass er sich oft gegen den blauen Taghimmel durchsetzt.",
-    "Der Mond ist an den meisten Tagen des Monats auch tagsüber am Himmel, wir achten nur selten darauf.",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "weltall", "himmel"]},
-  {"id": "gaehnen", "title": "Warum steckt Gähnen an?", "lines": [
-    "Warum steckt Gähnen eigentlich an?",
-    "Ganz geklärt ist das bis heute nicht.",
-    "Forscher vermuten einen sozialen Grund: Gähnen steckt bei vertrauten Menschen besonders stark an.",
-    "Auch Hunde können sich von ihren Menschen anstecken lassen.",
-    "Und? Hast du gerade gegähnt?",
-    "Folge für mehr Warum-eigentlich-Fragen."
-  ], "tags": ["wissen", "körper", "gehirn"]}
+ {
+  "id": "himmel-blau",
+  "title": "Warum ist der Himmel eigentlich blau?",
+  "lines": [
+   "Warum ist der Himmel eigentlich blau?",
+   "Sonnenlicht enthält alle Farben.",
+   "Trifft es auf die Luft, wird blaues Licht viel stärker in alle Richtungen gestreut als rotes.",
+   "Dieses gestreute Blau sehen wir, egal wohin wir schauen.",
+   "Violett wird sogar noch stärker gestreut, aber unsere Augen sind dafür weniger empfindlich.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "physik",
+   "himmel"
+  ],
+  "emojis": [
+   "🤔",
+   "☀️",
+   "💨",
+   "🔵",
+   "👁️",
+   "👉"
+  ]
+ },
+ {
+  "id": "gaensehaut",
+  "title": "Warum bekommen wir Gänsehaut?",
+  "lines": [
+   "Warum bekommen wir eigentlich Gänsehaut?",
+   "An jedem Haar sitzt ein winziger Muskel.",
+   "Bei Kälte oder Angst zieht er sich zusammen und stellt das Haar auf.",
+   "Bei unseren behaarten Vorfahren hat das Fell dadurch besser gewärmt und sie größer wirken lassen.",
+   "Uns bringt es heute fast nichts mehr. Ein Überbleibsel der Evolution.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "körper",
+   "evolution"
+  ],
+  "emojis": [
+   "🤔",
+   "💪",
+   "🥶",
+   "🦍",
+   "🧬",
+   "👉"
+  ]
+ },
+ {
+  "id": "schrumpelfinger",
+  "title": "Warum werden Finger im Wasser schrumpelig?",
+  "lines": [
+   "Warum werden unsere Finger im Wasser schrumpelig?",
+   "Lange dachte man, die Haut saugt sich einfach voll.",
+   "Doch das Nervensystem steuert es aktiv. Bei Menschen mit durchtrennten Fingernerven passiert es nämlich nicht.",
+   "Eine Theorie: Die Rillen wirken wie Reifenprofil und helfen beim Greifen nasser Dinge.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "körper"
+  ],
+  "emojis": [
+   "🤔",
+   "🛁",
+   "🧠",
+   "🛞",
+   "👉"
+  ]
+ },
+ {
+  "id": "flamingo",
+  "title": "Warum sind Flamingos rosa?",
+  "lines": [
+   "Warum sind Flamingos eigentlich rosa?",
+   "Flamingos schlüpfen grau.",
+   "Ihre Farbe kommt aus der Nahrung: kleine Krebstiere und Algen voller Farbstoffe, sogenannter Carotinoide.",
+   "Die lagern sich in den Federn ein.",
+   "Ohne dieses Futter würden Flamingos mit der Zeit blass werden.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "tiere"
+  ],
+  "emojis": [
+   "🦩",
+   "🐣",
+   "🦐",
+   "🪶",
+   "🤍",
+   "👉"
+  ]
+ },
+ {
+  "id": "meer-salzig",
+  "title": "Warum ist das Meer salzig?",
+  "lines": [
+   "Warum ist das Meer eigentlich salzig?",
+   "Regen löst über Jahrmillionen winzige Mengen Mineralien aus Gestein.",
+   "Flüsse tragen sie ins Meer.",
+   "Dort verdunstet das Wasser, aber das Salz bleibt zurück.",
+   "So hat sich das Salz über eine unvorstellbar lange Zeit angesammelt.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "natur",
+   "meer"
+  ],
+  "emojis": [
+   "🌊",
+   "🌧️",
+   "🏞️",
+   "☀️",
+   "⏳",
+   "👉"
+  ]
+ },
+ {
+  "id": "zwiebel",
+  "title": "Warum weinen wir beim Zwiebelschneiden?",
+  "lines": [
+   "Warum weinen wir eigentlich beim Zwiebelschneiden?",
+   "Beim Schneiden werden Zellen der Zwiebel zerstört.",
+   "Dabei entsteht ein Gas, das in die Luft steigt.",
+   "Trifft es auf die Augen, reizt es sie, und die Augen spülen es mit Tränen weg.",
+   "Tipp: Ein scharfes Messer zerstört weniger Zellen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "küche",
+   "chemie"
+  ],
+  "emojis": [
+   "🧅",
+   "🔪",
+   "💨",
+   "😢",
+   "💡",
+   "👉"
+  ]
+ },
+ {
+  "id": "kaese-loecher",
+  "title": "Warum hat Käse Löcher?",
+  "lines": [
+   "Warum hat manche Käsesorte eigentlich Löcher?",
+   "Bakterien im Käse produzieren beim Reifen Kohlendioxid.",
+   "Das Gas sammelt sich in Bläschen.",
+   "Schweizer Forscher fanden heraus: Winzige Heupartikel in der Milch sind oft der Startpunkt für diese Löcher.",
+   "Moderne, sehr saubere Milch bedeutet deshalb oft weniger Löcher.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "essen"
+  ],
+  "emojis": [
+   "🧀",
+   "🦠",
+   "🫧",
+   "🌾",
+   "🥛",
+   "👉"
+  ]
+ },
+ {
+  "id": "gelenke-knacken",
+  "title": "Warum knacken unsere Gelenke?",
+  "lines": [
+   "Warum knacken eigentlich unsere Gelenke?",
+   "In den Gelenken steckt eine Flüssigkeit, in der Gase gelöst sind.",
+   "Ziehst du das Gelenk auseinander, sinkt der Druck und es bildet sich schlagartig eine Gasblase. Das ist das Knacken.",
+   "Ein Arzt knackte sechzig Jahre lang nur die Finger einer Hand. Keine Arthrose, auf keiner Seite.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "körper"
+  ],
+  "emojis": [
+   "🤔",
+   "💧",
+   "🫧",
+   "👨‍⚕️",
+   "👉"
+  ]
+ },
+ {
+  "id": "selbst-kitzeln",
+  "title": "Warum kann man sich nicht selbst kitzeln?",
+  "lines": [
+   "Warum kann man sich eigentlich nicht selbst kitzeln?",
+   "Dein Gehirn sagt jede eigene Bewegung voraus.",
+   "Es weiß also genau, wann und wo deine Finger dich berühren werden.",
+   "Diese Berührung wird deshalb gedämpft. Die Überraschung fehlt, und ohne Überraschung kein Kitzeln.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "gehirn"
+  ],
+  "emojis": [
+   "🤭",
+   "🧠",
+   "✋",
+   "🤷",
+   "👉"
+  ]
+ },
+ {
+  "id": "katzen-fuesse",
+  "title": "Warum landen Katzen auf den Füßen?",
+  "lines": [
+   "Warum landen Katzen eigentlich fast immer auf den Füßen?",
+   "Katzen haben einen angeborenen Stellreflex.",
+   "Im Fall drehen sie zuerst den Kopf, dann den Oberkörper, dann den Hinterleib.",
+   "Möglich macht das eine extrem bewegliche Wirbelsäule.",
+   "Das alles passiert in Sekundenbruchteilen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "tiere",
+   "katzen"
+  ],
+  "emojis": [
+   "🐈",
+   "⚡",
+   "🔄",
+   "🦴",
+   "⏱️",
+   "👉"
+  ]
+ },
+ {
+  "id": "honig",
+  "title": "Warum wird Honig nicht schlecht?",
+  "lines": [
+   "Warum wird Honig eigentlich nie schlecht?",
+   "Honig enthält sehr wenig Wasser und ist sauer.",
+   "Bakterien wird darin das Wasser regelrecht entzogen.",
+   "Dazu bilden Enzyme aus den Bienen kleine Mengen Wasserstoffperoxid.",
+   "Archäologen fanden in ägyptischen Gräbern jahrtausendealten Honig.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "essen",
+   "bienen"
+  ],
+  "emojis": [
+   "🍯",
+   "💧",
+   "🦠",
+   "🐝",
+   "🏺",
+   "👉"
+  ]
+ },
+ {
+  "id": "gluehwuermchen",
+  "title": "Warum leuchten Glühwürmchen?",
+  "lines": [
+   "Warum leuchten Glühwürmchen eigentlich?",
+   "In ihrem Hinterleib reagiert ein Stoff namens Luciferin mit Sauerstoff.",
+   "Dabei entsteht Licht, aber fast keine Wärme.",
+   "Kaltes Licht, effizienter als jede Glühbirne.",
+   "Sie nutzen es, um Partner zu finden.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "tiere",
+   "natur"
+  ],
+  "emojis": [
+   "✨",
+   "🧪",
+   "💡",
+   "🔥",
+   "💕",
+   "👉"
+  ]
+ },
+ {
+  "id": "schaltjahr",
+  "title": "Warum gibt es Schaltjahre?",
+  "lines": [
+   "Warum gibt es eigentlich Schaltjahre?",
+   "Die Erde braucht für eine Runde um die Sonne nicht 365 Tage, sondern etwa 365 Tage und knapp 6 Stunden.",
+   "Diese Stunden summieren sich. Deshalb gibt es alle vier Jahre einen Extratag.",
+   "Aber: Volle Jahrhunderte sind nur Schaltjahre, wenn sie durch 400 teilbar sind. 2000 war eins, 2100 wird keins.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "zeit",
+   "kalender"
+  ],
+  "emojis": [
+   "📅",
+   "🌍",
+   "➕",
+   "🔢",
+   "👉"
+  ]
+ },
+ {
+  "id": "banane-krumm",
+  "title": "Warum ist die Banane krumm?",
+  "lines": [
+   "Warum ist die Banane eigentlich krumm?",
+   "Bananen wachsen an der Staude zuerst nach unten.",
+   "Dann beginnen sie, sich zum Licht hin nach oben zu strecken.",
+   "Aus nach unten und dann nach oben wird diese typische Krümmung.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "pflanzen",
+   "essen"
+  ],
+  "emojis": [
+   "🍌",
+   "⬇️",
+   "☀️",
+   "↩️",
+   "👉"
+  ]
+ },
+ {
+  "id": "montag",
+  "title": "Warum heißt Montag Montag?",
+  "lines": [
+   "Warum heißt der Montag eigentlich Montag?",
+   "Ganz einfach: Es ist der Tag des Mondes.",
+   "Schon die Römer nannten ihn dies lunae, Tag der Luna.",
+   "Und der Sonntag? Richtig, der Tag der Sonne.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "sprache"
+  ],
+  "emojis": [
+   "📅",
+   "🌙",
+   "🏛️",
+   "☀️",
+   "👉"
+  ]
+ },
+ {
+  "id": "sonnenuntergang",
+  "title": "Warum ist der Sonnenuntergang rot?",
+  "lines": [
+   "Warum ist der Sonnenuntergang eigentlich rot?",
+   "Abends steht die Sonne tief und ihr Licht muss einen viel längeren Weg durch die Luft nehmen.",
+   "Unterwegs wird das blaue Licht fast komplett zur Seite weggestreut.",
+   "Bei uns kommen vor allem Rot und Orange an.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "physik",
+   "himmel"
+  ],
+  "emojis": [
+   "🌅",
+   "📏",
+   "🔵",
+   "🔴",
+   "👉"
+  ]
+ },
+ {
+  "id": "golfball",
+  "title": "Warum hat ein Golfball Dellen?",
+  "lines": [
+   "Warum hat ein Golfball eigentlich Dellen?",
+   "Die Dellen wirbeln die Luft direkt an der Oberfläche auf.",
+   "Klingt nach mehr Widerstand, bewirkt aber das Gegenteil: Hinter dem Ball entsteht ein kleinerer Sog.",
+   "Ein glatter Ball würde nur etwa halb so weit fliegen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "physik",
+   "sport"
+  ],
+  "emojis": [
+   "⛳",
+   "🌀",
+   "💨",
+   "🏌️",
+   "👉"
+  ]
+ },
+ {
+  "id": "popcorn",
+  "title": "Warum poppt Popcorn?",
+  "lines": [
+   "Warum poppt Popcorn eigentlich?",
+   "In jedem Maiskorn steckt ein winziger Tropfen Wasser.",
+   "Beim Erhitzen wird er zu Dampf, aber die harte Schale hält ihn fest.",
+   "Der Druck steigt so lange, bis die Schale bei rund 180 Grad aufplatzt.",
+   "Die Stärke im Inneren schäumt auf und erstarrt sofort.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "essen",
+   "physik"
+  ],
+  "emojis": [
+   "🍿",
+   "🌽",
+   "♨️",
+   "💥",
+   "☁️",
+   "👉"
+  ]
+ },
+ {
+  "id": "oktopus-blut",
+  "title": "Warum haben Oktopusse blaues Blut?",
+  "lines": [
+   "Warum haben Oktopusse eigentlich blaues Blut?",
+   "Unser Blut transportiert Sauerstoff mit Eisen, das macht es rot.",
+   "Oktopusse nutzen dafür Kupfer, und das färbt ihr Blut blau.",
+   "Und als wäre das nicht genug: Ein Oktopus hat drei Herzen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "tiere",
+   "meer"
+  ],
+  "emojis": [
+   "🐙",
+   "🩸",
+   "🔵",
+   "❤️",
+   "👉"
+  ]
+ },
+ {
+  "id": "weltall-stille",
+  "title": "Warum ist es im Weltall still?",
+  "lines": [
+   "Warum ist es im Weltall eigentlich komplett still?",
+   "Schall ist nichts anderes als schwingende Teilchen, zum Beispiel Luftmoleküle.",
+   "Im Weltall gibt es aber fast keine Teilchen.",
+   "Ohne etwas, das schwingen kann, kann sich auch kein Ton ausbreiten.",
+   "Die Explosionen in Science-Fiction-Filmen? Wären in echt lautlos.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "weltall",
+   "physik"
+  ],
+  "emojis": [
+   "🚀",
+   "🔊",
+   "🌌",
+   "🔇",
+   "💥",
+   "👉"
+  ]
+ },
+ {
+  "id": "banane-radioaktiv",
+  "title": "Warum ist die Banane radioaktiv?",
+  "lines": [
+   "Warum ist eine Banane eigentlich radioaktiv?",
+   "Bananen enthalten viel Kalium.",
+   "Ein winziger Teil davon ist natürlich radioaktiv.",
+   "Keine Sorge: Die Strahlung ist so gering, dass sie völlig harmlos ist. Auch dein eigener Körper strahlt ein bisschen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "essen",
+   "physik"
+  ],
+  "emojis": [
+   "🍌",
+   "⚛️",
+   "☢️",
+   "😌",
+   "👉"
+  ]
+ },
+ {
+  "id": "regen-geruch",
+  "title": "Warum riecht Regen?",
+  "lines": [
+   "Warum riecht Regen eigentlich so besonders?",
+   "Der Geruch hat sogar einen Namen: Petrichor.",
+   "Ein großer Teil davon stammt von Bakterien im Boden, die einen Stoff namens Geosmin bilden.",
+   "Regentropfen schleudern ihn in die Luft.",
+   "Unsere Nase ist darauf extrem empfindlich. Schon winzigste Mengen reichen.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "natur"
+  ],
+  "emojis": [
+   "🌧️",
+   "👃",
+   "🦠",
+   "💧",
+   "🐽",
+   "👉"
+  ]
+ },
+ {
+  "id": "mond-tag",
+  "title": "Warum sieht man den Mond am Tag?",
+  "lines": [
+   "Warum sieht man den Mond eigentlich auch am Tag?",
+   "Der Mond leuchtet nicht selbst, er wirft Sonnenlicht zurück.",
+   "Und er ist so hell, dass er sich oft gegen den blauen Taghimmel durchsetzt.",
+   "Der Mond ist an den meisten Tagen des Monats auch tagsüber am Himmel, wir achten nur selten darauf.",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "weltall",
+   "himmel"
+  ],
+  "emojis": [
+   "🌙",
+   "☀️",
+   "🌤️",
+   "👀",
+   "👉"
+  ]
+ },
+ {
+  "id": "gaehnen",
+  "title": "Warum steckt Gähnen an?",
+  "lines": [
+   "Warum steckt Gähnen eigentlich an?",
+   "Ganz geklärt ist das bis heute nicht.",
+   "Forscher vermuten einen sozialen Grund: Gähnen steckt bei vertrauten Menschen besonders stark an.",
+   "Auch Hunde können sich von ihren Menschen anstecken lassen.",
+   "Und? Hast du gerade gegähnt?",
+   "Folge für mehr Warum-eigentlich-Fragen."
+  ],
+  "tags": [
+   "wissen",
+   "körper",
+   "gehirn"
+  ],
+  "emojis": [
+   "🥱",
+   "❓",
+   "👥",
+   "🐶",
+   "😮",
+   "👉"
+  ]
+ }
 ]
