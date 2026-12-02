@@ -42,6 +42,6 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 
 ## Qualitätsregeln für neue Skripte
 - Nur Fakten, die sicher stimmen. Bei Unsicherheit: „Forscher vermuten …“ oder anderes Thema.
-- Erste Zeile = die Frage „Warum … eigentlich …?“, letzte Zeile = „Folge für mehr Warum-eigentlich-Fragen.“
+- Erste Zeile = die Frage „Warum … eigentlich …?“, letzte Zeile = „Folge für mehr Warum-eigentlich-Fragen.“ (wird nicht gesprochen, sondern als Abschluss eingeblendet). Die vorletzte Zeile soll eine überraschende Pointe sein.
 - 4–6 Zeilen, Video 15–30 Sekunden, einfache Sprache, kein Thema doppelt.
 - Keine Politik, Gesundheitsratschläge, Marken oder echte Personen.

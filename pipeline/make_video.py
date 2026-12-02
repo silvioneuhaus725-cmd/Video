@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Rendert ein Kurzvideo (1080x1920, 30 fps) aus einem Skript in content/scripts.json.
 
-Pro Satz: Sprachausgabe (Piper „Thorsten“ high, CC0) + große animierte Illustration
-(Noto Color Emoji, OFL) + Untertitel mit Wort-Hervorhebung.
-Ton: selbst erzeugte Hintergrundmusik + Whoosh/Pop-Effekte (keine Urheberrechtsrisiken).
+Version 3 – Stil viraler Shorts:
+- Hook: Frage knallt Wort für Wort ins Bild (Zoom-Punch, leichter Wackler, Bass-Schlag)
+- Untertitel in 1–3-Wort-Häppchen, riesig, mit Kontur; aktives Wort farbig + größer
+- Wort-genaues Timing über Spracherkennung (faster-whisper) der erzeugten Stimme
+- große Illustration pro Satz mit Federeffekt + leichtem Wackeln
+- Abschluss ohne gesprochenen Aufruf: kurzer „Folgen“-Hinweis, dann sauberer Loop
+- Stimme: Piper „Thorsten“ high (CC0) · Illustrationen: Noto Color Emoji (OFL)
+- Ton: selbst erzeugte Musik + Effekte (keine Urheberrechtsrisiken)
 
 Nutzung:
     python3 pipeline/make_video.py <script-id> [ausgabe.mp4]
@@ -14,6 +19,7 @@ import json
 import math
 import os
 import random
+import re
 import subprocess
 import sys
 import tempfile
@@ -28,30 +34,46 @@ STATE = ROOT / "content" / "state.json"
 OUT_DIR = ROOT / "output"
 VOICE_DIR = Path(os.environ.get("VOICE_DIR", "/tmp/claude-0/voices"))
 VOICE = VOICE_DIR / "de_DE-thorsten-high.onnx"
+WHISPER_DIR = os.environ.get("WHISPER_DIR", "/tmp/claude-0/whisper")
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
-GAP = 0.32
-LEAD = 0.25
-TAIL = 1.0
+GAP = 0.22          # Pause zwischen Sätzen
+LEAD = 0.15         # Stille vor dem ersten Wort
+CTA_LEN = 1.6       # Länge des „Folgen“-Abschlusses
+SPEED = 0.92        # <1 = schneller sprechen
 HANDLE = "@warum.eigentlichnicht"
+CTA_RE = re.compile(r"^folge für mehr", re.I)
 
-FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
+if not Path(FONT_BOLD).exists():
+    FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 FONT_SEMI = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
 if not Path(FONT_BOLD).exists():
     FONT_BOLD = FONT_SEMI = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 
-WHITE = (250, 250, 255)
-UPCOMING = (165, 160, 195)
-DARK = (20, 14, 40)
+WHITE = (255, 255, 255)
+DIM = (175, 170, 205)
+BLACK = (0, 0, 0)
 
 # Farbthemen: (oben, unten, Glow A, Glow B, Akzent)
 THEMES = [
-    ((10, 12, 40), (40, 18, 80), (110, 70, 255), (255, 80, 170), (255, 205, 60)),
-    ((6, 22, 38), (10, 60, 80), (40, 200, 220), (90, 120, 255), (255, 220, 90)),
-    ((30, 8, 30), (80, 20, 50), (255, 90, 120), (255, 170, 60), (120, 230, 255)),
-    ((8, 24, 18), (18, 60, 50), (60, 220, 150), (60, 140, 255), (255, 210, 80)),
+    ((10, 12, 40), (40, 18, 80), (110, 70, 255), (255, 80, 170), (255, 214, 10)),
+    ((6, 22, 38), (10, 60, 80), (40, 200, 220), (90, 120, 255), (255, 214, 10)),
+    ((30, 8, 30), (80, 20, 50), (255, 90, 120), (255, 170, 60), (90, 235, 255)),
+    ((8, 24, 18), (18, 60, 50), (60, 220, 150), (60, 140, 255), (255, 214, 10)),
+    ((35, 14, 6), (85, 30, 10), (255, 120, 40), (255, 60, 90), (120, 240, 255)),
 ]
+
+_font_cache = {}
+
+
+def font(path, size):
+    key = (path, size)
+    if key not in _font_cache:
+        _font_cache[key] = ImageFont.truetype(path, size)
+    return _font_cache[key]
 
 
 # ---------------------------------------------------------------- Hilfen
@@ -65,21 +87,32 @@ def load_state():
     return {"used": []}
 
 
-def ease_out_back(x):
-    x = max(0.0, min(1.0, x))
-    c1, c3 = 1.70158, 2.70158
-    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+def clamp01(x):
+    return max(0.0, min(1.0, x))
+
+
+def ease_out_back(x, s=1.9):
+    x = clamp01(x)
+    return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2
 
 
 def ease_out(x):
-    x = max(0.0, min(1.0, x))
+    x = clamp01(x)
     return 1 - (1 - x) ** 3
 
 
+def spring(x):
+    """Gedämpfte Feder 0→1 mit Überschwingen."""
+    if x <= 0:
+        return 0.0
+    return 1 - math.exp(-7 * x) * math.cos(14 * x)
+
+
+# ---------------------------------------------------------------- Stimme + Timing
 def tts(text, wav_path):
     subprocess.run(
         [sys.executable, "-m", "piper", "-m", str(VOICE), "-f", str(wav_path),
-         "--length-scale", "0.98", "--sentence-silence", "0.0"],
+         "--length-scale", str(SPEED), "--sentence-silence", "0.0"],
         input=text.encode("utf-8"), check=True, capture_output=True,
     )
     raw = subprocess.run(
@@ -87,89 +120,144 @@ def tts(text, wav_path):
         check=True, capture_output=True,
     ).stdout
     audio = np.frombuffer(raw, dtype=np.float32).copy()
-    # Stille am Anfang/Ende abschneiden
     idx = np.where(np.abs(audio) > 0.01)[0]
     if len(idx):
-        audio = audio[max(0, idx[0] - 600): idx[-1] + 2000]
+        audio = audio[max(0, idx[0] - 400): idx[-1] + 1500]
     return audio
+
+
+_whisper = None
+
+
+def word_times(audio, words):
+    """Start/Ende je Skript-Wort (Sekunden relativ zum Satzbeginn).
+
+    Spracherkennung liefert Zeiten für die erkannten Wörter; diese werden über den
+    Zeichen-Fortschritt auf die Skript-Wörter abgebildet (robust gegen abweichende
+    Schreibweisen). Ohne Spracherkennung: Verteilung nach Wortlänge.
+    """
+    global _whisper
+    dur = len(audio) / SR
+    weights = [len(w) + 1 for w in words]
+    cum = np.cumsum([0] + weights) / sum(weights)
+    try:
+        from faster_whisper import WhisperModel
+        if _whisper is None:
+            _whisper = WhisperModel("base", device="cpu", compute_type="int8", download_root=WHISPER_DIR)
+        a16 = audio[:: max(1, SR // 16000)] if SR % 16000 == 0 else np.interp(
+            np.arange(0, len(audio), SR / 16000), np.arange(len(audio)), audio).astype(np.float32)
+        segs, _ = _whisper.transcribe(a16, language="de", word_timestamps=True, beam_size=1)
+        ww = [w for s in segs for w in s.words]
+        if len(ww) < 2:
+            raise ValueError("zu wenig Wörter erkannt")
+        wl = [len(w.word.strip()) + 1 for w in ww]
+        wcum = np.cumsum([0] + wl) / sum(wl)
+        # Zeitpunkte an den Wortgrenzen der Erkennung
+        bounds_t = [ww[0].start] + [ (ww[i].end + ww[i + 1].start) / 2 for i in range(len(ww) - 1)] + [ww[-1].end]
+        tpoints = np.interp(cum, wcum, bounds_t)
+    except Exception as exc:  # Fallback
+        print(f"[timing] Fallback: {exc}", file=sys.stderr)
+        tpoints = cum * dur
+    return [(float(tpoints[i]), float(tpoints[i + 1])) for i in range(len(words))]
 
 
 # ---------------------------------------------------------------- Ton
 def synth_music(total, seed):
-    """Ruhiger Synth-Teppich: Akkordfolge mit weichen Übergängen."""
     rng = np.random.default_rng(seed)
     progressions = [
-        [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)],   # Am F C G
-        [(50, 53, 57), (46, 50, 53), (53, 57, 60), (48, 52, 55)],   # Dm Bb F C
-        [(52, 55, 59), (48, 52, 55), (55, 59, 62), (50, 54, 57)],   # Em C G D
+        [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)],
+        [(50, 53, 57), (46, 50, 53), (53, 57, 60), (48, 52, 55)],
+        [(52, 55, 59), (48, 52, 55), (55, 59, 62), (50, 54, 57)],
     ]
     prog = progressions[seed % len(progressions)]
     n = int(total * SR)
     t = np.arange(n) / SR
     out = np.zeros(n, dtype=np.float32)
-    chord_len = 3.2
+    chord_len = 2.4
     for ci in range(int(total / chord_len) + 2):
         notes = prog[ci % len(prog)]
         s0 = int(ci * chord_len * SR)
-        s1 = min(n, int((ci + 1) * chord_len * SR + 1.2 * SR))
         if s0 >= n:
             break
+        s1 = min(n, int((ci + 1) * chord_len * SR + 1.0 * SR))
         tt = t[s0:s1] - ci * chord_len
-        env = np.minimum(1, tt / 0.8) * np.clip(1 - (tt - chord_len) / 1.2, 0, 1)
+        env = np.minimum(1, tt / 0.5) * np.clip(1 - (tt - chord_len) / 1.0, 0, 1)
         for m in notes + (notes[0] - 12,):
             f = 440 * 2 ** ((m - 69) / 12)
             det = 1 + rng.uniform(-0.002, 0.002)
             tone = (np.sin(2 * np.pi * f * det * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)
                     + 0.12 * np.sin(2 * np.pi * 3 * f * det * tt))
-            out[s0:s1] += (tone * env * 0.06).astype(np.float32)
-    # leichtes Tremolo + sanfter Tiefpass
-    out *= (0.85 + 0.15 * np.sin(2 * np.pi * 0.25 * t)).astype(np.float32)
-    k = np.ones(24) / 24
-    out = np.convolve(out, k, mode="same").astype(np.float32)
-    fade = np.minimum(1, np.minimum(t / 1.0, (total - t) / 1.2)).astype(np.float32)
-    return out * np.clip(fade, 0, 1)
+            out[s0:s1] += (tone * env * 0.05).astype(np.float32)
+    # leiser Puls (Kick) für Tempo, 100 BPM
+    beat = 60 / 100
+    for k in range(int(total / beat) + 1):
+        s = int(k * beat * SR)
+        d = int(0.18 * SR)
+        if s + d >= n:
+            break
+        tt = np.arange(d) / SR
+        out[s:s + d] += (np.sin(2 * np.pi * (55 + 90 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 18) * 0.10).astype(np.float32)
+    out = np.convolve(out, np.ones(16) / 16, mode="same").astype(np.float32)
+    fade = np.clip(np.minimum(t / 0.6, (total - t) / 0.8), 0, 1).astype(np.float32)
+    return out * fade
 
 
-def whoosh(rng):
-    d = 0.45
+def whoosh(rng, d=0.32, gain=0.08):
     n = int(d * SR)
     t = np.arange(n) / SR
     noise = rng.standard_normal(n).astype(np.float32)
-    # gleitender Tiefpass für ein „Rauschen“, das anschwillt und abebbt
-    smooth = np.convolve(noise, np.ones(6) / 6, mode="same")
-    env = np.sin(np.pi * t / d) ** 2
-    return (smooth * env * 0.10).astype(np.float32)
+    smooth = np.convolve(noise, np.ones(5) / 5, mode="same")
+    return (smooth * np.sin(np.pi * t / d) ** 2 * gain).astype(np.float32)
 
 
-def pop():
-    d = 0.12
+def pop(gain=0.16):
+    d = 0.10
     t = np.arange(int(d * SR)) / SR
-    f = 900 * np.exp(-t * 18) + 300
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 35) * 0.18).astype(np.float32)
+    f = 1000 * np.exp(-t * 20) + 320
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 38) * gain).astype(np.float32)
 
 
-def build_audio(segments, voices, total, seed, out_wav):
+def boom():
+    d = 0.7
+    t = np.arange(int(d * SR)) / SR
+    f = 38 + 110 * np.exp(-t * 9)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4.5)
+    click = np.random.default_rng(1).standard_normal(len(t)) * np.exp(-t * 60) * 0.3
+    return ((body + click) * 0.55).astype(np.float32)
+
+
+def ding():
+    d = 0.6
+    t = np.arange(int(d * SR)) / SR
+    tone = np.sin(2 * np.pi * 1318 * t) + 0.5 * np.sin(2 * np.pi * 1976 * t)
+    return (tone * np.exp(-t * 7) * 0.10).astype(np.float32)
+
+
+def build_audio(segments, total, seed, cta_start, out_wav):
     rng = np.random.default_rng(seed)
     n = int(total * SR) + SR
     voice = np.zeros(n, dtype=np.float32)
     sfx = np.zeros(n, dtype=np.float32)
-    for i, (seg, v) in enumerate(zip(segments, voices)):
-        s = int(seg["start"] * SR)
-        voice[s:s + len(v)] += v
-        if i > 0:
-            w = whoosh(rng)
-            ws = max(0, s - int(0.30 * SR))
-            sfx[ws:ws + len(w)] += w[: n - ws]
-        p = pop()
-        sfx[s:s + len(p)] += p[: n - s]
+
+    def add(buf, sig, at):
+        s = max(0, int(at * SR))
+        e = min(n, s + len(sig))
+        buf[s:e] += sig[: e - s]
+
+    for i, seg in enumerate(segments):
+        add(voice, seg["audio"], seg["start"])
+        if i == 0:
+            add(sfx, boom(), seg["start"])
+        else:
+            add(sfx, whoosh(rng), seg["start"] - 0.22)
+            add(sfx, pop(), seg["start"])
+    add(sfx, ding(), cta_start)
     music = np.zeros(n, dtype=np.float32)
     m = synth_music(total, seed)
     music[: len(m)] = m
-    # Musik unter der Stimme absenken (Ducking)
-    env = np.convolve(np.abs(voice), np.ones(4410) / 4410, mode="same")
-    duck = 1 - 0.55 * np.clip(env / 0.05, 0, 1)
-    mix = voice * 1.0 + music * duck + sfx
-    mix = mix[: int(total * SR)]
+    env = np.convolve(np.abs(voice), np.ones(3000) / 3000, mode="same")
+    duck = 1 - 0.6 * np.clip(env / 0.04, 0, 1)
+    mix = (voice + music * duck + sfx)[: int(total * SR)]
     mix /= max(1e-6, np.max(np.abs(mix))) / 0.9
     tmp = out_wav.with_suffix(".raw")
     tmp.write_bytes(mix.astype(np.float32).tobytes())
@@ -180,22 +268,19 @@ def build_audio(segments, voices, total, seed, out_wav):
     )
 
 
-# ---------------------------------------------------------------- Bild
+# ---------------------------------------------------------------- Bild-Bausteine
 def emoji_image(char, size):
-    f = ImageFont.truetype(FONT_EMOJI, 109)
-    im = Image.new("RGBA", (220, 220), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((30, 30), char, font=f, embedded_color=True)
+    im = Image.new("RGBA", (240, 240), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((40, 40), char, font=font(FONT_EMOJI, 109), embedded_color=True)
     im = im.crop(im.getbbox())
     scale = size / max(im.size)
     im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
-    # weicher Schatten/Glow hinter der Illustration
-    pad = 60
+    pad = 70
     canvas = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
     shadow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-    alpha = im.split()[3].point(lambda a: int(a * 0.55))
-    shadow.paste((0, 0, 0, 255), (pad + 10, pad + 22), alpha)
-    shadow = shadow.filter(ImageFilter.GaussianBlur(18))
-    canvas.alpha_composite(shadow)
+    alpha = im.split()[3].point(lambda a: int(a * 0.6))
+    shadow.paste((0, 0, 0, 255), (pad + 12, pad + 26), alpha)
+    canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(20)))
     canvas.alpha_composite(im, (pad, pad))
     return canvas
 
@@ -204,7 +289,12 @@ def make_background(theme):
     top, bottom = theme[0], theme[1]
     col = np.linspace(0, 1, H)[:, None]
     arr = (np.array(top)[None, :] * (1 - col) + np.array(bottom)[None, :] * col).astype(np.uint8)
-    return Image.fromarray(np.repeat(arr[:, None, :], W, axis=1), "RGB")
+    img = Image.fromarray(np.repeat(arr[:, None, :], W, axis=1), "RGB")
+    # Vignette
+    yy, xx = np.mgrid[0:H, 0:W]
+    d = np.sqrt(((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2)
+    v = np.clip(1 - 0.45 * d ** 2, 0.45, 1)[..., None]
+    return Image.fromarray((np.asarray(img) * v).astype(np.uint8), "RGB")
 
 
 def make_glow(color, radius, alpha=120):
@@ -215,15 +305,42 @@ def make_glow(color, radius, alpha=120):
     return glow.filter(ImageFilter.GaussianBlur(radius // 3))
 
 
-def wrap(draw, text, font, max_w):
+def text_sprite(word, size, color, stroke):
+    f = font(FONT_BOLD, size)
+    l, t, r, b = f.getbbox(word, stroke_width=stroke)
+    im = Image.new("RGBA", (r - l + 20, b - t + 30), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    # weicher Schlagschatten
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((10 - l + 6, 15 - t + 10), word, font=f, fill=(0, 0, 0, 170),
+                            stroke_width=stroke, stroke_fill=(0, 0, 0, 170))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+    d.text((10 - l, 15 - t), word, font=f, fill=color, stroke_width=stroke, stroke_fill=BLACK)
+    return im
+
+
+def chunk_words(words, times):
+    """Gruppiert Wörter in Häppchen von max. 3 Wörtern / ~16 Zeichen."""
+    chunks, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        text_len = sum(len(words[j]) + 1 for j in cur)
+        nxt = words[i + 1] if i + 1 < len(words) else ""
+        if (len(cur) >= 3 or re.search(r"[.,!?:;]$", w) or text_len + len(nxt) > 17 or not nxt):
+            chunks.append(cur)
+            cur = []
+    return [{"idx": c, "start": times[c[0]][0], "end": times[c[-1]][1]} for c in chunks]
+
+
+def wrap_words(words, f, max_w):
     lines, cur = [], []
-    for word in text.split():
-        trial = " ".join(cur + [word])
-        if cur and draw.textlength(trial, font=font) > max_w:
+    for w in words:
+        trial = " ".join(cur + [w])
+        if cur and f.getlength(trial) > max_w:
             lines.append(cur)
-            cur = [word]
+            cur = [w]
         else:
-            cur.append(word)
+            cur.append(w)
     if cur:
         lines.append(cur)
     return lines
@@ -234,129 +351,176 @@ def render(script, out_path):
     seed = int(hashlib.md5(script["id"].encode()).hexdigest(), 16) % 10_000
     theme = THEMES[seed % len(THEMES)]
     accent = theme[4]
-    emojis = script.get("emojis") or ["🤔"] * len(script["lines"])
+    lines = list(script["lines"])
+    emojis = list(script.get("emojis") or ["🤔"] * len(lines))
+    cta_text = "Folge für mehr 👉"
+    if lines and CTA_RE.match(lines[-1]):
+        lines, emojis = lines[:-1], emojis[:-1]
 
     with tempfile.TemporaryDirectory() as wd:
         wd = Path(wd)
-        segments, voices, t = [], [], LEAD
-        for i, line in enumerate(script["lines"]):
-            v = tts(line, wd / f"l{i}.wav")
-            dur = len(v) / SR
-            segments.append({"text": line, "start": t, "end": t + dur, "emoji": emojis[i]})
-            voices.append(v)
+        segments, t = [], LEAD
+        for i, line in enumerate(lines):
+            audio = tts(line, wd / f"l{i}.wav")
+            words = line.split()
+            wt = word_times(audio, words)
+            dur = len(audio) / SR
+            seg = {"text": line, "words": words, "audio": audio, "start": t, "end": t + dur,
+                   "emoji": emojis[i] if i < len(emojis) else "🤔",
+                   "times": [(t + a, t + b) for a, b in wt]}
+            seg["chunks"] = chunk_words(words, seg["times"])
+            segments.append(seg)
             t += dur + GAP
-        total = t - GAP + TAIL
-        audio = wd / "mix.wav"
-        build_audio(segments, voices, total, seed, audio)
+        cta_start = t - GAP + 0.25
+        total = cta_start + CTA_LEN
+        audio_path = wd / "mix.wav"
+        build_audio(segments, total, seed, cta_start, audio_path)
 
+        # Vorbereitungen
         bg = make_background(theme)
-        glow_a, glow_b = make_glow(theme[2], 520), make_glow(theme[3], 440)
+        glow_a, glow_b = make_glow(theme[2], 540), make_glow(theme[3], 460)
         rnd = random.Random(seed)
         stars = [(rnd.randrange(W), rnd.randrange(H), rnd.uniform(1.5, 3.5), rnd.uniform(0, 6.28),
-                  rnd.uniform(0.6, 1.6)) for _ in range(70)]
-        f_hook = ImageFont.truetype(FONT_BOLD, 92)
-        f_cap = ImageFont.truetype(FONT_BOLD, 72)
-        f_small = ImageFont.truetype(FONT_SEMI, 38)
-        measure = ImageDraw.Draw(bg)
-        title_lines = wrap(measure, script["title"], f_small, W - 200)
-
+                  rnd.uniform(0.6, 1.6)) for _ in range(80)]
         for i, seg in enumerate(segments):
-            hook = i == 0
-            font = f_hook if hook else f_cap
-            seg["font"] = font
-            seg["line_h"] = 108 if hook else 90
-            seg["wrapped"] = wrap(measure, seg["text"], font, W - 150)
-            words = seg["text"].split()
-            weights = [len(w) + 2 for w in words]
-            tot = sum(weights)
-            acc, bounds = 0, []
-            for wgt in weights:
-                acc += wgt
-                bounds.append(acc / tot)
-            seg["bounds"] = bounds
-            seg["emoji_img"] = emoji_image(seg["emoji"], 380 if hook else 330)
+            seg["emoji_img"] = emoji_image(seg["emoji"], 420 if i == 0 else 360)
+        hook = segments[0]
+        hook_size = 112
+        hook_lines = wrap_words(hook["words"], font(FONT_BOLD, hook_size), W - 120)
+        f_small = font(FONT_SEMI, 40)
+        title = script["title"]
+        sprite_cache = {}
+
+        def sprite(word, size, color, stroke):
+            key = (word, size, color, stroke)
+            if key not in sprite_cache:
+                sprite_cache[key] = text_sprite(word, size, color, stroke)
+            return sprite_cache[key]
+
+        def paste_center(frame, img, cx, cy, scale=1.0, rot=0.0):
+            if scale <= 0.02:
+                return
+            if scale != 1.0:
+                img = img.resize((max(1, int(img.width * scale)), max(1, int(img.height * scale))), Image.BILINEAR)
+            if rot:
+                img = img.rotate(rot, resample=Image.BILINEAR, expand=True)
+            frame.paste(img, (int(cx - img.width / 2), int(cy - img.height / 2)), img)
 
         n_frames = int(total * FPS)
         proc = subprocess.Popen(
             ["ffmpeg", "-y", "-loglevel", "error",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-             "-i", str(audio),
+             "-i", str(audio_path),
              "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
              "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out_path)],
             stdin=subprocess.PIPE,
         )
 
-        for f in range(n_frames):
-            t = f / FPS
+        for fi in range(n_frames):
+            t = fi / FPS
             frame = bg.copy()
-            ax = int(W * 0.5 + 320 * math.sin(t * 0.33)) - 520
-            ay = int(H * 0.30 + 240 * math.cos(t * 0.26)) - 520
-            bx = int(W * 0.5 + 300 * math.cos(t * 0.29 + 1)) - 440
-            by = int(H * 0.72 + 200 * math.sin(t * 0.21 + 2)) - 440
+            ax = int(W * 0.5 + 320 * math.sin(t * 0.5)) - 540
+            ay = int(H * 0.30 + 240 * math.cos(t * 0.37)) - 540
+            bx = int(W * 0.5 + 300 * math.cos(t * 0.41 + 1)) - 460
+            by = int(H * 0.72 + 200 * math.sin(t * 0.31 + 2)) - 460
             frame.paste(glow_a, (ax, ay), glow_a)
             frame.paste(glow_b, (bx, by), glow_b)
             d = ImageDraw.Draw(frame)
             for sx, sy, r, ph, sp in stars:
-                b = 0.35 + 0.65 * (0.5 + 0.5 * math.sin(t * sp + ph))
-                c = tuple(int(v * b + bgc * (1 - b)) for v, bgc in zip((230, 230, 255), theme[0]))
-                yy = (sy - t * 12 * sp) % H
+                b = 0.35 + 0.65 * (0.5 + 0.5 * math.sin(t * sp * 1.5 + ph))
+                c = tuple(int(v * b + bgc * (1 - b)) for v, bgc in zip((235, 235, 255), theme[0]))
+                yy = (sy - t * 18 * sp) % H
                 d.ellipse((sx - r, yy - r, sx + r, yy + r), fill=c)
 
-            # aktueller Abschnitt (letzter bleibt bis zum Ende stehen)
-            cur = None
-            for seg in segments:
-                if t >= seg["start"] - 0.05:
-                    cur = seg
-            if cur is not None:
-                is_hook = cur is segments[0]
+            # Wackler beim Hook-Schlag
+            shake = 0.0
+            if t < hook["start"] + 0.35:
+                shake = 14 * (1 - clamp01((t - hook["start"]) / 0.35))
+            ox = shake * math.sin(t * 90)
+            oy = shake * math.cos(t * 77)
+
+            if t < cta_start:
+                cur = segments[0]
+                for seg in segments:
+                    if t >= seg["start"] - 0.06:
+                        cur = seg
                 local = t - cur["start"]
-                # Illustration: Pop-in + sanftes Schweben
-                em = cur["emoji_img"]
-                sc = ease_out_back(local / 0.40)
-                if sc > 0.01:
-                    ew, eh = max(1, int(em.width * sc)), max(1, int(em.height * sc))
-                    e2 = em.resize((ew, eh), Image.BILINEAR) if sc != 1 else em
-                    cy = (560 if is_hook else 640) + 14 * math.sin(t * 2.0)
-                    frame.paste(e2, (int(W / 2 - ew / 2), int(cy - eh / 2)), e2)
+                is_hook = cur is hook
 
-                # Untertitel
-                font, lh = cur["font"], cur["line_h"]
-                appear = ease_out(local / 0.25)
-                y0 = (1000 if is_hook else 1020) + (1 - appear) * 50
-                prog = local / max(0.01, cur["end"] - cur["start"])
-                idx = 0
-                for wl in cur["wrapped"]:
-                    lw = d.textlength(" ".join(wl), font=font)
-                    x = (W - lw) / 2
-                    for word in wl:
-                        ww = d.textlength(word, font=font)
-                        w_start = cur["bounds"][idx - 1] if idx else 0
-                        w_end = cur["bounds"][idx]
-                        active = w_start <= prog < w_end
-                        done = prog >= w_end
-                        if is_hook:
-                            color = accent if active else WHITE
-                        elif active:
-                            d.rounded_rectangle((x - 7, y0 - 2, x + ww + 7, y0 + lh - 14), radius=16, fill=accent)
-                            color = DARK
-                        else:
-                            color = WHITE if done else UPCOMING
-                        if color != DARK:
-                            d.text((x + 3, y0 + 5), word, font=font, fill=(0, 0, 0))
-                        d.text((x, y0), word, font=font, fill=color)
-                        x += ww + d.textlength(" ", font=font)
-                        idx += 1
-                    y0 += lh
+                # Illustration
+                sc = spring(local / 0.55) if local > -0.06 else 0
+                wob = 4 * math.sin(t * 2.4)
+                ey = (520 if is_hook else 640) + 16 * math.sin(t * 2.0)
+                paste_center(frame, cur["emoji_img"], W / 2 + ox, ey + oy, sc, wob)
 
-            if t >= segments[0]["end"]:
-                y = 150
-                for wl in title_lines:
-                    s = " ".join(wl)
-                    d.text(((W - d.textlength(s, font=f_small)) / 2, y), s, font=f_small, fill=UPCOMING)
-                    y += 48
+                if is_hook:
+                    # Frage Wort für Wort mit Zoom-Punch
+                    f = font(FONT_BOLD, hook_size)
+                    y = 1000 - (len(hook_lines) * 128) / 2 + 60
+                    k = 0
+                    for wl in hook_lines:
+                        widths = [f.getlength(w) for w in wl]
+                        sp_w = f.getlength(" ")
+                        x = (W - (sum(widths) + sp_w * (len(wl) - 1))) / 2
+                        for w, wdt in zip(wl, widths):
+                            ws, we = hook["times"][k]
+                            p = (t - ws + 0.04) / 0.22
+                            if p > 0:
+                                s = 1 + 0.6 * (1 - ease_out(p))
+                                active = ws <= t < we + 0.05
+                                col = accent if active or w.lower().startswith("eigentlich") else WHITE
+                                spr = sprite(w, hook_size, col, 9)
+                                paste_center(frame, spr, x + wdt / 2 + ox, y + 64 + oy, s)
+                            x += wdt + sp_w
+                            k += 1
+                        y += 128
+                else:
+                    # Häppchen-Untertitel
+                    ch = None
+                    for c in cur["chunks"]:
+                        if t >= c["start"] - 0.04:
+                            ch = c
+                    if ch is not None:
+                        size = 118
+                        f = font(FONT_BOLD, size)
+                        words = [cur["words"][j] for j in ch["idx"]]
+                        lines_w = wrap_words(words, f, W - 160)
+                        cp = (t - ch["start"] + 0.04) / 0.14
+                        cs = 0.82 + 0.18 * ease_out_back(cp)
+                        y = 1120 - (len(lines_w) - 1) * 70
+                        k = 0
+                        for wl in lines_w:
+                            widths = [f.getlength(w) for w in wl]
+                            sp_w = f.getlength(" ") * 1.6
+                            x = (W - (sum(widths) + sp_w * (len(wl) - 1)) * cs) / 2
+                            for w, wdt in zip(wl, widths):
+                                j = ch["idx"][k]
+                                ws, we = cur["times"][j]
+                                active = ws - 0.02 <= t < we - 0.03
+                                col = accent if active else WHITE
+                                s = cs * (1.06 if active else 1.0)
+                                paste_center(frame, sprite(w, size, col, 10), x + wdt * cs / 2, y, s)
+                                x += (wdt + sp_w) * cs
+                                k += 1
+                            y += 140
+            else:
+                # Abschluss: Folgen-Hinweis
+                p = (t - cta_start) / 0.35
+                s = ease_out_back(p)
+                emo = segments[-1]["emoji_img"]
+                paste_center(frame, emo, W / 2, 640 + 16 * math.sin(t * 2.0), 1.0)
+                spr = sprite(cta_text.replace(" 👉", ""), 104, accent, 10)
+                paste_center(frame, spr, W / 2, 1080, s)
+                hand = emoji_image("👉", 230) if "hand" not in sprite_cache else sprite_cache["hand"]
+                sprite_cache["hand"] = hand
+                paste_center(frame, hand, W / 2 + 22 * math.sin(t * 12), 1290, s)
 
-            d.rectangle((0, H - 12, int(W * t / total), H), fill=accent)
-            d.text(((W - d.textlength(HANDLE, font=f_small)) / 2, H - 260), HANDLE, font=f_small, fill=UPCOMING)
+            # Kopfzeile (nach dem Hook), Absender, Fortschritt
+            if t >= hook["end"]:
+                tw = d.textlength(title, font=f_small)
+                d.text(((W - tw) / 2, 150), title, font=f_small, fill=DIM)
+            d.text(((W - d.textlength(HANDLE, font=f_small)) / 2, H - 300), HANDLE, font=f_small, fill=DIM)
+            d.rectangle((0, H - 14, int(W * t / total), H), fill=accent)
             proc.stdin.write(frame.tobytes())
 
         proc.stdin.close()
