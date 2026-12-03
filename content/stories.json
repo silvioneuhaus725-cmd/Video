@@ -1299,5 +1299,654 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ueberleben-4-erdbeben",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 4,
+  "hook": [
+   "Teil 4:",
+   "Würdest du",
+   "das überleben?"
+  ],
+  "cards": {
+   "baer": [
+    "Wegrennen, so schnell du kannst",
+    "Auf den nächsten Baum klettern",
+    "Flach auf den Bauch, tot stellen"
+   ],
+   "beben": [
+    "In den Türrahmen stellen",
+    "So schnell wie möglich raus",
+    "Unter einen stabilen Tisch, festhalten"
+   ]
+  },
+  "beats": [
+   {
+    "say": "Teil drei: Ein Grizzlybär greift dich an. Was machst du?",
+    "scene": "forest",
+    "cards": "baer",
+    "tag": "AUFLÖSUNG TEIL 3"
+   },
+   {
+    "say": "Richtig ist C: flach auf den Bauch legen und tot stellen.",
+    "scene": "forest",
+    "cards": "baer",
+    "reveal": true,
+    "correct": 2,
+    "hot": [
+     "c:",
+     "bauch"
+    ]
+   },
+   {
+    "say": "Wegrennen bringt nichts. Bären schaffen kurze Sprints mit über 50 Kilometern pro Stunde.",
+    "scene": "forest",
+    "boom": true,
+    "big": "50+ km/h",
+    "big_size": 160,
+    "sub": "Bär im Sprint",
+    "actors": [
+     [
+      "🐻",
+      520,
+      1080,
+      320,
+      "left"
+     ]
+    ],
+    "hot": [
+     "nichts."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und auf Bäume klettern können auch Grizzlys.",
+    "scene": "forest",
+    "actors": [
+     [
+      "🌲",
+      420,
+      1060,
+      360,
+      "pop"
+     ],
+     [
+      "🐻",
+      640,
+      1160,
+      220,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "grizzlys."
+    ]
+   },
+   {
+    "say": "Also: Bauch nach unten, Hände in den Nacken, Beine leicht auseinander, Rucksack auf.",
+    "scene": "forest",
+    "tag": "SO GEHT'S",
+    "actors": [
+     [
+      "🙇",
+      520,
+      1080,
+      320,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "nacken,"
+    ]
+   },
+   {
+    "say": "So kann dich der Bär schwer umdrehen. Bleib still liegen, bis er weg ist.",
+    "scene": "forest",
+    "actors": [
+     [
+      "🤫",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "still"
+    ]
+   },
+   {
+    "say": "Laut dem US-Nationalpark-Service gilt aber: Bei einem Schwarzbären ist es genau umgekehrt.",
+    "scene": "danger",
+    "tag": "ACHTUNG",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🐻",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "umgekehrt."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Da wehrst du dich mit allem, was du hast.",
+    "scene": "danger",
+    "boom": true,
+    "big": "WEHREN",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "👊",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "boom": true,
+    "tag": "TEIL 4",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🏠",
+      520,
+      1080,
+      320,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du sitzt abends allein in deiner Küche.",
+    "scene": "room",
+    "actors": [
+     [
+      "🍽️",
+      520,
+      1120,
+      260,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Plötzlich wackelt alles. Ein starkes Erdbeben!",
+    "scene": "room",
+    "boom": true,
+    "big": "ERDBEBEN",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🫨",
+      520,
+      1080,
+      340,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "erdbeben!"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Gläser fallen aus dem Schrank, die Lampe schwingt hin und her.",
+    "scene": "room",
+    "boom": true,
+    "actors": [
+     [
+      "🥛",
+      380,
+      900,
+      180,
+      "fall"
+     ],
+     [
+      "🍷",
+      660,
+      880,
+      170,
+      "fall"
+     ],
+     [
+      "💡",
+      520,
+      1150,
+      200,
+      "shake"
+     ]
+    ]
+   },
+   {
+    "say": "Du hast nur Sekunden. Was machst du?",
+    "scene": "room",
+    "actors": [
+     [
+      "😰",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "sekunden."
+    ]
+   },
+   {
+    "say": "A: Du stellst dich in den Türrahmen.",
+    "scene": "room",
+    "cards": "beben",
+    "card_in": 1
+   },
+   {
+    "say": "B: Du rennst so schnell wie möglich nach draußen.",
+    "scene": "room",
+    "cards": "beben",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Du gehst unter einen stabilen Tisch und hältst dich fest.",
+    "scene": "room",
+    "cards": "beben",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "beben"
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 5. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "cards": "beben",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-weltall",
+  "format": "knaller",
+  "hook": [
+   "Ohne Raumanzug",
+   "im Weltall.",
+   "Was passiert?"
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn du ohne Raumanzug im Weltall bist?",
+    "scene": "space",
+    "actors": [
+     [
+      "🧑‍🚀",
+      520,
+      1060,
+      380,
+      "float"
+     ]
+    ]
+   },
+   {
+    "say": "Keine Luft, kein Druck und eine Sonne ohne Filter.",
+    "scene": "space",
+    "actors": [
+     [
+      "☀️",
+      520,
+      1060,
+      320,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "keine",
+     "kein",
+     "ohne"
+    ]
+   },
+   {
+    "say": "Sekunde eins. Die Luft schießt aus deiner Lunge.",
+    "scene": "danger",
+    "boom": true,
+    "tag": "SEKUNDE 1",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "💨",
+      520,
+      1080,
+      340,
+      "left"
+     ]
+    ],
+    "hot": [
+     "lunge."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hältst du jetzt die Luft an, kann deine Lunge reißen. Also: ausatmen!",
+    "scene": "danger",
+    "big": "AUSATMEN!",
+    "big_size": 140,
+    "actors": [
+     [
+      "🫁",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "reißen.",
+     "ausatmen!"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sekunde fünf. Das Wasser auf deiner Zunge fängt an zu sprudeln.",
+    "scene": "space",
+    "tag": "SEKUNDE 5",
+    "actors": [
+     [
+      "👅",
+      520,
+      1060,
+      300,
+      "shake"
+     ],
+     [
+      "🫧",
+      400,
+      880,
+      140,
+      "rise"
+     ],
+     [
+      "🫧",
+      650,
+      860,
+      120,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "sprudeln."
+    ]
+   },
+   {
+    "say": "Denn ohne Luftdruck kocht Wasser schon bei Körpertemperatur.",
+    "scene": "space",
+    "boom": true,
+    "big": "37 °C",
+    "sub": "Wasser kocht",
+    "actors": [
+     [
+      "♨️",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "körpertemperatur."
+    ]
+   },
+   {
+    "say": "Deine Haut schwillt an. Aber keine Sorge: Du platzt nicht.",
+    "scene": "space",
+    "actors": [
+     [
+      "🎈",
+      520,
+      1080,
+      300,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "platzt"
+    ]
+   },
+   {
+    "say": "Und du erfrierst auch nicht sofort. Im Vakuum verlierst du Wärme nur langsam.",
+    "scene": "space",
+    "actors": [
+     [
+      "🥶",
+      520,
+      1080,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "nicht",
+     "langsam."
+    ]
+   },
+   {
+    "say": "Sekunde fünfzehn. Dein Gehirn bekommt keinen Sauerstoff mehr. Du wirst bewusstlos.",
+    "scene": "danger",
+    "boom": true,
+    "tag": "SEKUNDE 15",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "big": "~15 s",
+    "actors": [
+     [
+      "😵",
+      520,
+      1080,
+      340,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "bewusstlos."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Genau das ist 1965 bei einem Test der NASA passiert.",
+    "scene": "space",
+    "tag": "WAHRE GESCHICHTE",
+    "big": "1965",
+    "actors": [
+     [
+      "🧪",
+      520,
+      1080,
+      280,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "In einer Vakuumkammer verlor ein Techniker plötzlich den Druck in seinem Anzug.",
+    "scene": "danger",
+    "boom": true,
+    "actors": [
+     [
+      "🧑‍🚀",
+      520,
+      1080,
+      340,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "druck"
+    ]
+   },
+   {
+    "say": "Später erinnerte er sich: Das Wasser auf seiner Zunge begann zu kochen.",
+    "scene": "space",
+    "actors": [
+     [
+      "👅",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "kochen."
+    ]
+   },
+   {
+    "say": "Nach 12 bis 15 Sekunden war er ohnmächtig.",
+    "scene": "space",
+    "big": "12–15 s",
+    "actors": [
+     [
+      "⏱️",
+      520,
+      1080,
+      280,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Die Kammer wurde sofort wieder mit Luft gefüllt. Und er überlebte.",
+    "scene": "space",
+    "boom": true,
+    "big": "ÜBERLEBT",
+    "big_size": 140,
+    "big_color": [
+     52,
+     211,
+     110
+    ],
+    "actors": [
+     [
+      "🙌",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "überlebte."
+    ]
+   },
+   {
+    "say": "Minute eins bis zwei. Ohne Rettung wird es jetzt tödlich.",
+    "scene": "danger",
+    "tag": "MINUTE 1",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "💀",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "tödlich."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Wer davor zurück in Luft kommt, hat noch eine echte Chance.",
+    "scene": "space",
+    "actors": [
+     [
+      "🚀",
+      520,
+      1080,
+      300,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "chance."
+    ]
+   },
+   {
+    "say": "Deine Rettung hängt also an wenigen Sekunden.",
+    "scene": "space",
+    "actors": [
+     [
+      "⏳",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "sekunden."
+    ]
+   },
+   {
+    "say": "Was glaubst du: Wie lange würdest du durchhalten? Schreib es in die Kommentare!",
+    "scene": "space",
+    "big": "WIE LANGE?",
+    "big_size": 130,
+    "actors": [
+     [
+      "🧑‍🚀",
+      520,
+      1100,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "kommentare!"
+    ]
+   }
+  ]
  }
 ]

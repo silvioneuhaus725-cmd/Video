@@ -213,6 +213,33 @@ def scene_image(name):
             ImageDraw.Draw(mask).ellipse((0, 0, 2 * r, 2 * r), fill=255)
             img.paste(pl, (int(cx - r), int(cy - r)), mask)
         return img.convert("RGB")
+    if name == "room":
+        floor_y = int(SH * 0.68)
+        arr = _grad((72, 62, 80), (40, 34, 46))
+        arr[floor_y:] = _grad((96, 66, 44), (52, 34, 22), h=SH - floor_y)
+        img = Image.fromarray(_vignette(arr, 0.55).astype(np.uint8)).convert("RGBA")
+        d = ImageDraw.Draw(img)
+        for i in range(-6, 7):  # Dielen
+            d.line((SW / 2 + i * 60, floor_y, SW / 2 + i * 260, SH), fill=(40, 26, 16), width=4)
+        d.rectangle((0, floor_y - 18, SW, floor_y), fill=(30, 24, 30))
+        d.rounded_rectangle((120, 380, 520, 900), radius=10, fill=(20, 30, 70), outline=(200, 190, 180), width=16)
+        d.line((320, 380, 320, 900), fill=(200, 190, 180), width=10)
+        d.line((120, 640, 520, 640), fill=(200, 190, 180), width=10)
+        for k in range(30):  # Sterne im Fenster
+            x, y = rng.uniform(140, 500), rng.uniform(400, 880)
+            d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=(240, 240, 255))
+        d.rectangle((700, 420, 1180, 440), fill=(110, 80, 60))  # Regal
+        d.rectangle((700, 640, 1180, 660), fill=(110, 80, 60))
+        for k in range(6):
+            x = 720 + k * 75
+            d.rounded_rectangle((x, 350, x + 50, 420), radius=10, fill=(170, 200, 230, 255))
+        light = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ImageDraw.Draw(light).ellipse((SW / 2 - 700, -500, SW / 2 + 700, 700), fill=(255, 220, 160, 60))
+        img.alpha_composite(light.filter(ImageFilter.GaussianBlur(120)))
+        d = ImageDraw.Draw(img)
+        d.line((SW / 2, 0, SW / 2, 160), fill=(20, 20, 20), width=6)
+        d.ellipse((SW / 2 - 80, 140, SW / 2 + 80, 230), fill=(255, 230, 170))
+        return img.convert("RGB")
     if name == "danger":
         arr = _vignette(_grad((70, 8, 12), (12, 2, 4)), 0.8)
         return Image.fromarray(arr.astype(np.uint8))
