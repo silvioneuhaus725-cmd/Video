@@ -311,7 +311,7 @@ def card_sprite(letter, text, idx, state):
     mark = {"right": "✅", "wrong": "❌"}.get(state)
     if mark:
         e = emoji_sized(mark, 70)
-        im.alpha_composite(e, (cw - 70 - 40, int(20 + ch / 2 - e.height / 2)))
+        im.alpha_composite(e, (cw - 70 - 75, int(20 + ch / 2 - e.height / 2)))
     if state in ("wrong", "dim"):
         a = np.asarray(im).copy()
         a[..., 3] = (a[..., 3] * 0.75).astype(np.uint8)
@@ -601,13 +601,14 @@ def render(script, out_path):
                 paste_center(frame, big_sprite(b["sub"], 66, WHITE), W // 2 - 20, b.get("big_y", 560) + 150,
                              spring((lt - 0.15) / 0.4))
 
+        hook_on = bool(hook) and t < 2.2
         # --- Etikett (z. B. "SEKUNDE 1", "AUFLÖSUNG TEIL 1")
-        if b.get("tag"):
+        if b.get("tag") and not hook_on:
             paste_center(frame, pill(b["tag"], 50, tuple(b.get("tag_bg", YELLOW))), W // 2 - 20, 400,
                          spring(lt / 0.4))
 
         # --- Karten
-        if card_set is not None:
+        if card_set is not None and not hook_on:
             texts = cards[card_set]
             n_in = b.get("card_in", 3)
             correct = b.get("correct")
@@ -621,6 +622,8 @@ def render(script, out_path):
                 elif b.get("cta"):
                     state = "normal"
                 ent = 1.0 if (k < n_in - 1 or b.get("card_in") is None) else spring(lt / 0.4)
+                if hook and bi == 0:
+                    ent = clamp01(spring((t - 2.2 - k * 0.12) / 0.4))
                 cy0 = 640 + k * 210
                 sc = 1.0
                 if state == "right":
