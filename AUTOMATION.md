@@ -45,6 +45,10 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 | 1 | Notwasserung: wann Schwimmweste aufblasen? | B (erst draußen) | FAA/NTSB (Hudson 2009), Flug 961 (1996) |
 | 2 | Rippströmung | B (parallel zum Strand) | NOAA / National Weather Service |
 | 3 | Grizzly greift an | C (flach auf den Bauch, Hände in den Nacken; Schwarzbär: wehren) | US National Park Service |
+| 4 | Erdbeben in der Küche | C (unter stabilen Tisch, festhalten; Türrahmen ist ein Mythos, nicht rausrennen) | Great ShakeOut / USGS |
+
+Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
+9.12 Knaller Sonne, 10.12 Teil 4. Nächstes: 11.12 Knaller (z. B. Mond verschwindet), 12.12 Teil 5 (Auflösung Erdbeben + neue Situation).
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
