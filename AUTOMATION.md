@@ -21,7 +21,9 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
    ACHTUNG: Es gibt ältere Posts des Besitzers („Alltagswissen“-Reihe, z. B. Rauchmelder, Mikrowellen-Drehteller,
    Zwiebel; oft nur TikTok oder als YouTube-Entwurf). Diese NIE ändern oder löschen. Ein Platz, auf dem
    irgendein Post (außer Entwürfen mit draft=true) für TikTok oder YouTube liegt, gilt als belegt.
-   Kein Thema posten, das einer dieser Posts schon behandelt. Keine freien Plätze → fertig.
+   Kein Thema posten, das einer dieser Posts schon behandelt. Bekannte ältere Themen des Besitzers:
+   Himmel blau, Reifen-Zahlen, Reifenprofil, Streusalz, Schnee weiß, Autoscheibe beschlägt,
+   Rauchmelder, Mikrowellen-Drehteller, Zwiebel, Standby-Strom (vor neuen Skripten gegenprüfen). Keine freien Plätze → fertig.
    Für jeden freien Platz die Schritte 4–8 wiederholen (IDs der gerade erstellten Videos zu `--used` hinzufügen).
 4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
