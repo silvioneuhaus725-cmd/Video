@@ -1,0 +1,1303 @@
+[
+ {
+  "id": "ueberleben-1-flugzeug",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 1,
+  "hook": [
+   "Flugzeug im Meer.",
+   "Würdest du",
+   "das überleben?"
+  ],
+  "cards": {
+   "weste": [
+    "Sofort – noch auf dem Sitz",
+    "Erst, wenn du draußen bist",
+    "Gar nicht – Weste ausziehen"
+   ]
+  },
+  "beats": [
+   {
+    "say": "Dein Flugzeug muss im Meer notwassern. Würdest du das überleben?",
+    "scene": "storm",
+    "actors": [
+     [
+      "✈️",
+      520,
+      1000,
+      420,
+      "shake"
+     ]
+    ],
+    "no_caps": false
+   },
+   {
+    "say": "Januar 2009, New York.",
+    "scene": "sky",
+    "tag": "WAHRE GESCHICHTE",
+    "actors": [
+     [
+      "✈️",
+      520,
+      1000,
+      380,
+      "right"
+     ]
+    ]
+   },
+   {
+    "say": "Kurz nach dem Start fliegt ein Passagierflugzeug in einen Schwarm Gänse.",
+    "scene": "sky",
+    "actors": [
+     [
+      "🪿",
+      300,
+      880,
+      200,
+      "left"
+     ],
+     [
+      "🪿",
+      560,
+      1060,
+      240,
+      "left"
+     ],
+     [
+      "🪿",
+      760,
+      900,
+      190,
+      "left"
+     ]
+    ],
+    "hot": [
+     "gänse."
+    ]
+   },
+   {
+    "say": "Und dann: Beide Triebwerke fallen aus.",
+    "scene": "storm",
+    "boom": true,
+    "big": "2 von 2",
+    "sub": "Triebwerke aus",
+    "actors": [
+     [
+      "💥",
+      520,
+      1080,
+      360,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "beide",
+     "triebwerke"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Bis zur Notwasserung auf dem Fluss vergehen nur dreieinhalb Minuten.",
+    "scene": "sea",
+    "big": "3:30",
+    "sub": "Minuten bis zum Wasser",
+    "actors": [
+     [
+      "⏱️",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "dreieinhalb"
+    ]
+   },
+   {
+    "say": "Die Luft hat minus sieben Grad, das Wasser nur etwa fünf.",
+    "scene": "sea",
+    "big": "5 °C",
+    "big_color": [
+     120,
+     200,
+     255
+    ],
+    "sub": "Wassertemperatur",
+    "actors": [
+     [
+      "🥶",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "minus",
+     "sieben",
+     "fünf."
+    ]
+   },
+   {
+    "say": "Und trotzdem überleben alle 155 Menschen an Bord.",
+    "scene": "sea",
+    "boom": true,
+    "big": "155",
+    "big_color": [
+     52,
+     211,
+     110
+    ],
+    "sub": "von 155 überleben",
+    "actors": [
+     [
+      "🛟",
+      520,
+      1080,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "alle"
+    ]
+   },
+   {
+    "say": "Fähren und Rettungsboote holen alle innerhalb weniger Minuten aus dem eiskalten Wasser.",
+    "scene": "sea",
+    "actors": [
+     [
+      "⛴️",
+      520,
+      1060,
+      340,
+      "right"
+     ]
+    ],
+    "hot": [
+     "minuten"
+    ]
+   },
+   {
+    "say": "Jetzt stell dir vor: Du sitzt selbst in so einem Flugzeug.",
+    "scene": "cabin",
+    "actors": [
+     [
+      "😨",
+      520,
+      1060,
+      320,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Durchsage: Wir müssen notwassern. Schwimmwesten anlegen!",
+    "scene": "cabin",
+    "boom": true,
+    "tag": "NOTWASSERUNG",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🦺",
+      520,
+      1060,
+      340,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "schwimmwesten"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Gleich schlägt das Flugzeug auf dem Wasser auf. Du hast nur Sekunden.",
+    "scene": "storm",
+    "actors": [
+     [
+      "✈️",
+      520,
+      900,
+      360,
+      "fall"
+     ],
+     [
+      "🌊",
+      520,
+      1250,
+      360,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "sekunden."
+    ]
+   },
+   {
+    "say": "Du überlebst den Aufprall. Aber jetzt läuft Wasser in die Kabine.",
+    "scene": "underwater",
+    "boom": true,
+    "actors": [
+     [
+      "🌊",
+      520,
+      1080,
+      360,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "wasser"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die Frage ist: Wann bläst du deine Schwimmweste auf?",
+    "scene": "cabin",
+    "actors": [
+     [
+      "🦺",
+      520,
+      1060,
+      380,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "wann"
+    ]
+   },
+   {
+    "say": "A: Sofort, noch auf deinem Sitz.",
+    "scene": "cabin",
+    "cards": "weste",
+    "card_in": 1
+   },
+   {
+    "say": "B: Erst, wenn du aus dem Flugzeug draußen bist.",
+    "scene": "cabin",
+    "cards": "weste",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Gar nicht. Du ziehst die Weste wieder aus.",
+    "scene": "cabin",
+    "cards": "weste",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "cabin",
+    "cards": "weste"
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 2. Folg mir, damit du sie nicht verpasst.",
+    "scene": "cabin",
+    "cards": "weste",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-2-stroemung",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 2,
+  "hook": [
+   "Teil 2:",
+   "Würdest du",
+   "das überleben?"
+  ],
+  "cards": {
+   "weste": [
+    "Sofort – noch auf dem Sitz",
+    "Erst, wenn du draußen bist",
+    "Gar nicht – Weste ausziehen"
+   ],
+   "strom": [
+    "Direkt zurück zum Strand kämpfen",
+    "Parallel zum Strand schwimmen",
+    "Unter der Strömung durchtauchen"
+   ]
+  },
+  "beats": [
+   {
+    "say": "Teil eins: Dein Flugzeug landet im Meer. Wann bläst du die Schwimmweste auf?",
+    "scene": "cabin",
+    "cards": "weste",
+    "tag": "AUFLÖSUNG TEIL 1"
+   },
+   {
+    "say": "Richtig ist B: erst, wenn du draußen bist.",
+    "scene": "cabin",
+    "cards": "weste",
+    "reveal": true,
+    "correct": 1,
+    "hot": [
+     "b:",
+     "draußen"
+    ]
+   },
+   {
+    "say": "Denn wenn Wasser in die Kabine läuft, drückt dich eine aufgeblasene Weste nach oben.",
+    "scene": "underwater",
+    "actors": [
+     [
+      "🦺",
+      520,
+      1150,
+      320,
+      "rise"
+     ],
+     [
+      "🫧",
+      300,
+      1250,
+      160,
+      "rise"
+     ],
+     [
+      "🫧",
+      760,
+      1300,
+      130,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "oben."
+    ]
+   },
+   {
+    "say": "Bis an die Decke. Und der Weg zum Ausgang ist versperrt.",
+    "scene": "underwater",
+    "boom": true,
+    "big": "GEFANGEN",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🚪",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "decke.",
+     "versperrt."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "1996 musste ein entführtes Flugzeug vor den Komoren im Indischen Ozean notwassern.",
+    "scene": "sea",
+    "big": "1996",
+    "sub": "Flug 961",
+    "actors": [
+     [
+      "✈️",
+      520,
+      1060,
+      330,
+      "fall"
+     ]
+    ],
+    "hot": [
+     "komoren"
+    ]
+   },
+   {
+    "say": "Von 175 Menschen an Bord überlebten nur 50.",
+    "scene": "storm",
+    "boom": true,
+    "big": "50",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "von 175 überleben",
+    "actors": [
+     [
+      "🌊",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Überlebende berichteten: Viele hatten ihre Westen schon in der Kabine aufgeblasen.",
+    "scene": "cabin",
+    "actors": [
+     [
+      "🦺",
+      380,
+      1050,
+      260,
+      "float"
+     ],
+     [
+      "🦺",
+      680,
+      1100,
+      240,
+      "float"
+     ]
+    ],
+    "hot": [
+     "kabine"
+    ]
+   },
+   {
+    "say": "Deshalb gilt bis heute: Schwimmweste erst draußen aufblasen.",
+    "scene": "sea",
+    "tag": "MERK DIR DAS",
+    "actors": [
+     [
+      "🛟",
+      520,
+      1060,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "draußen"
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "beach",
+    "boom": true,
+    "tag": "TEIL 2",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🏖️",
+      520,
+      1080,
+      340,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du bist im Urlaub am Meer und gehst schwimmen. Die Wellen sind klein.",
+    "scene": "beach",
+    "actors": [
+     [
+      "🏊",
+      520,
+      1050,
+      260,
+      "float"
+     ]
+    ]
+   },
+   {
+    "say": "Plötzlich merkst du: Der Strand wird immer kleiner.",
+    "scene": "beach",
+    "actors": [
+     [
+      "🏊",
+      520,
+      900,
+      220,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "kleiner."
+    ]
+   },
+   {
+    "say": "Eine Strömung zieht dich aufs offene Meer hinaus.",
+    "scene": "beach",
+    "boom": true,
+    "big": "RIPPSTRÖMUNG",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🏊",
+      520,
+      800,
+      200,
+      "rise"
+     ],
+     [
+      "⬆️",
+      520,
+      1180,
+      170,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "strömung"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Du hast Angst und deine Arme werden schwer. Was machst du?",
+    "scene": "beach",
+    "actors": [
+     [
+      "😰",
+      520,
+      1060,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "was"
+    ]
+   },
+   {
+    "say": "A: Du kämpfst dich mit aller Kraft direkt zurück zum Strand.",
+    "scene": "beach",
+    "cards": "strom",
+    "card_in": 1
+   },
+   {
+    "say": "B: Du schwimmst parallel zum Strand, also seitlich.",
+    "scene": "beach",
+    "cards": "strom",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Du tauchst unter der Strömung hindurch.",
+    "scene": "beach",
+    "cards": "strom",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "beach",
+    "cards": "strom"
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 3. Folg mir, damit du sie nicht verpasst.",
+    "scene": "beach",
+    "cards": "strom",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-3-baer",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 3,
+  "hook": [
+   "Teil 3:",
+   "Würdest du",
+   "das überleben?"
+  ],
+  "cards": {
+   "strom": [
+    "Direkt zurück zum Strand kämpfen",
+    "Parallel zum Strand schwimmen",
+    "Unter der Strömung durchtauchen"
+   ],
+   "baer": [
+    "Wegrennen, so schnell du kannst",
+    "Auf den nächsten Baum klettern",
+    "Flach auf den Bauch, tot stellen"
+   ]
+  },
+  "beats": [
+   {
+    "say": "Teil zwei: Eine Strömung zieht dich aufs Meer hinaus. Was machst du?",
+    "scene": "beach",
+    "cards": "strom",
+    "tag": "AUFLÖSUNG TEIL 2"
+   },
+   {
+    "say": "Richtig ist B: parallel zum Strand schwimmen.",
+    "scene": "beach",
+    "cards": "strom",
+    "reveal": true,
+    "correct": 1,
+    "hot": [
+     "b:",
+     "parallel"
+    ]
+   },
+   {
+    "say": "Laut der US-Ozeanbehörde können Rippströmungen bis zu zwei Komma vier Meter pro Sekunde schnell sein.",
+    "scene": "beach",
+    "big": "2,4 m/s",
+    "sub": "Quelle: NOAA",
+    "actors": [
+     [
+      "🌊",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "zwei",
+     "komma",
+     "vier"
+    ]
+   },
+   {
+    "say": "Das ist schneller als ein Olympia-Schwimmer.",
+    "scene": "beach",
+    "boom": true,
+    "big": "SCHNELLER",
+    "big_size": 140,
+    "sub": "als ein Olympia-Schwimmer",
+    "actors": [
+     [
+      "🏊",
+      520,
+      1080,
+      300,
+      "left"
+     ]
+    ],
+    "hot": [
+     "schneller"
+    ]
+   },
+   {
+    "say": "Wer direkt dagegen anschwimmt, ist schnell völlig erschöpft.",
+    "scene": "beach",
+    "actors": [
+     [
+      "😵",
+      520,
+      1060,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "erschöpft."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Aber: Die meisten Rippströmungen sind schmaler als 25 Meter.",
+    "scene": "beach",
+    "big": "< 25 m",
+    "sub": "meist so schmal",
+    "actors": [
+     [
+      "↔️",
+      520,
+      1080,
+      260,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "schmaler"
+    ]
+   },
+   {
+    "say": "Also: seitlich raus aus der Strömung und dann schräg zurück zum Strand.",
+    "scene": "beach",
+    "actors": [
+     [
+      "🏊",
+      360,
+      1000,
+      230,
+      "right"
+     ],
+     [
+      "➡️",
+      700,
+      1180,
+      150,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "seitlich",
+     "schräg"
+    ]
+   },
+   {
+    "say": "Und wenn du nicht mehr kannst: treiben lassen, winken und um Hilfe rufen.",
+    "scene": "beach",
+    "tag": "MERK DIR DAS",
+    "actors": [
+     [
+      "🙋",
+      520,
+      1060,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "treiben",
+     "winken"
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "forest",
+    "boom": true,
+    "tag": "TEIL 3",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🌲",
+      520,
+      1080,
+      340,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du wanderst allein durch einen Wald in Nordamerika.",
+    "scene": "forest",
+    "actors": [
+     [
+      "🥾",
+      520,
+      1100,
+      260,
+      "right"
+     ]
+    ]
+   },
+   {
+    "say": "Hinter einer Kurve steht plötzlich ein Grizzlybär.",
+    "scene": "forest",
+    "boom": true,
+    "actors": [
+     [
+      "🐻",
+      520,
+      1060,
+      420,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "grizzlybär."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er hat dich gesehen. Und er rennt auf dich zu.",
+    "scene": "forest",
+    "actors": [
+     [
+      "🐻",
+      520,
+      1060,
+      300,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "rennt"
+    ]
+   },
+   {
+    "say": "Dein Bärenspray ist weg. Er greift an. Was machst du?",
+    "scene": "danger",
+    "boom": true,
+    "big": "ANGRIFF",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🐻",
+      520,
+      1100,
+      380,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "was"
+    ]
+   },
+   {
+    "say": "A: Du rennst weg, so schnell du kannst.",
+    "scene": "forest",
+    "cards": "baer",
+    "card_in": 1
+   },
+   {
+    "say": "B: Du kletterst auf den nächsten Baum.",
+    "scene": "forest",
+    "cards": "baer",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Du legst dich flach auf den Bauch, Hände in den Nacken, und stellst dich tot.",
+    "scene": "forest",
+    "cards": "baer",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "forest",
+    "cards": "baer"
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 4. Folg mir, damit du sie nicht verpasst.",
+    "scene": "forest",
+    "cards": "baer",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-erde-stopp",
+  "format": "knaller",
+  "hook": [
+   "Die Erde stoppt.",
+   "Was passiert",
+   "mit dir?"
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn die Erde plötzlich aufhört, sich zu drehen?",
+    "scene": "earth",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1060,
+      420,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Genau jetzt rast du mit dem Boden unter deinen Füßen im Kreis.",
+    "scene": "earth",
+    "actors": [
+     [
+      "🧍",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ]
+   },
+   {
+    "say": "Am Äquator mit rund 1670 Kilometern pro Stunde.",
+    "scene": "earth",
+    "big": "1670 km/h",
+    "big_size": 160,
+    "sub": "am Äquator",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1100,
+      300,
+      "grow"
+     ]
+    ]
+   },
+   {
+    "say": "Und in Deutschland immer noch mit über 1000.",
+    "scene": "earth",
+    "big": "1000+ km/h",
+    "big_size": 150,
+    "sub": "in Deutschland",
+    "actors": [
+     [
+      "🇩🇪",
+      520,
+      1080,
+      260,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Sekunde eins. Die Erde stoppt. Aber du nicht.",
+    "scene": "danger",
+    "boom": true,
+    "tag": "SEKUNDE 1",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "big": "STOPP",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "😱",
+      520,
+      1080,
+      340,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "stoppt.",
+     "nicht."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Du, die Luft und das Wasser fliegen mit über 1000 Kilometern pro Stunde weiter nach Osten.",
+    "scene": "storm",
+    "actors": [
+     [
+      "🧍",
+      300,
+      1000,
+      220,
+      "left"
+     ],
+     [
+      "💨",
+      700,
+      1080,
+      300,
+      "left"
+     ]
+    ],
+    "hot": [
+     "osten."
+    ]
+   },
+   {
+    "say": "Die stärkste je gemessene Windböe an Land hatte 408 Kilometer pro Stunde.",
+    "scene": "storm",
+    "big": "408 km/h",
+    "big_size": 160,
+    "sub": "Rekord-Böe",
+    "actors": [
+     [
+      "🌪️",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ]
+   },
+   {
+    "say": "Dieser Sturm ist mehr als doppelt so schnell.",
+    "scene": "storm",
+    "boom": true,
+    "big": "x 2,5",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🌪️",
+      520,
+      1080,
+      420,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "doppelt"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Minute eins. Häuser, Bäume und Autos werden einfach weggerissen.",
+    "scene": "storm",
+    "tag": "MINUTE 1",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🏠",
+      300,
+      980,
+      200,
+      "left"
+     ],
+     [
+      "🌳",
+      560,
+      1120,
+      220,
+      "left"
+     ],
+     [
+      "🚗",
+      780,
+      980,
+      180,
+      "left"
+     ]
+    ],
+    "hot": [
+     "weggerissen."
+    ]
+   },
+   {
+    "say": "Und die Ozeane schwappen mit voller Wucht über die Küsten.",
+    "scene": "sea",
+    "boom": true,
+    "actors": [
+     [
+      "🌊",
+      520,
+      1060,
+      420,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "ozeane"
+    ]
+   },
+   {
+    "say": "Tag eins. Die Sonne bewegt sich kaum noch am Himmel.",
+    "scene": "sky",
+    "tag": "TAG 1",
+    "actors": [
+     [
+      "☀️",
+      520,
+      1040,
+      340,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Denn ein Tag dauert jetzt ein ganzes Jahr.",
+    "scene": "sky",
+    "boom": true,
+    "big": "1 Tag = 1 Jahr",
+    "big_size": 130,
+    "actors": [
+     [
+      "📅",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "jahr."
+    ]
+   },
+   {
+    "say": "Ein halbes Jahr lang ist es hell, ein halbes Jahr lang dunkel.",
+    "scene": "space",
+    "actors": [
+     [
+      "☀️",
+      340,
+      1060,
+      260,
+      "pop"
+     ],
+     [
+      "🌙",
+      700,
+      1060,
+      240,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Auf der Tagseite wird es glühend heiß, auf der Nachtseite eiskalt.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🥵",
+      340,
+      1060,
+      250,
+      "shake"
+     ],
+     [
+      "🥶",
+      700,
+      1060,
+      250,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "heiß,",
+     "eiskalt."
+    ]
+   },
+   {
+    "say": "Jahre später. Durch die Drehung ist die Erde am Äquator 21 Kilometer dicker als an den Polen.",
+    "scene": "earth",
+    "tag": "JAHRE SPÄTER",
+    "big": "21 km",
+    "sub": "Bauch am Äquator",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1100,
+      300,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Ohne Drehung fließt das Wasser zu den Polen.",
+    "scene": "sea",
+    "actors": [
+     [
+      "🌊",
+      520,
+      960,
+      260,
+      "rise"
+     ],
+     [
+      "🧊",
+      520,
+      1200,
+      200,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Am Äquator taucht ein riesiger Kontinent auf, einmal um die ganze Erde.",
+    "scene": "earth",
+    "boom": true,
+    "actors": [
+     [
+      "🗺️",
+      520,
+      1080,
+      340,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "kontinent"
+    ]
+   },
+   {
+    "say": "Und Deutschland liegt laut einer Modellrechnung unter einem neuen Ozean im Norden.",
+    "scene": "underwater",
+    "actors": [
+     [
+      "🇩🇪",
+      520,
+      1080,
+      260,
+      "sink"
+     ],
+     [
+      "🫧",
+      360,
+      1250,
+      140,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "ozean"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die gute Nachricht: Die Erde wird nur winzig langsam langsamer. Ein plötzlicher Stopp passiert nicht.",
+    "scene": "earth",
+    "tag": "ENTWARNUNG",
+    "tag_bg": [
+     52,
+     211,
+     110
+    ],
+    "actors": [
+     [
+      "😮‍💨",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ]
+   },
+   {
+    "say": "Aber was glaubst du: Wo auf der Erde hättest du die besten Chancen? Schreib es in die Kommentare!",
+    "scene": "earth",
+    "big": "WO?",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1100,
+      320,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "wo",
+     "kommentare!"
+    ]
+   }
+  ]
+ }
+]
