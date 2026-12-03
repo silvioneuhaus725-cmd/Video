@@ -273,19 +273,19 @@
     ]
    },
    {
-    "say": "A: Sofort, noch auf deinem Sitz.",
+    "say": "Antwort A: Sofort, noch auf deinem Sitz.",
     "scene": "cabin",
     "cards": "weste",
     "card_in": 1
    },
    {
-    "say": "B: Erst, wenn du aus dem Flugzeug draußen bist.",
+    "say": "Antwort B: Erst, wenn du aus dem Flugzeug draußen bist.",
     "scene": "cabin",
     "cards": "weste",
     "card_in": 2
    },
    {
-    "say": "Oder C: Gar nicht. Du ziehst die Weste wieder aus.",
+    "say": "Oder Antwort C: Gar nicht. Du ziehst die Weste wieder aus.",
     "scene": "cabin",
     "cards": "weste",
     "card_in": 3
@@ -336,7 +336,7 @@
     "tag": "AUFLÖSUNG TEIL 1"
    },
    {
-    "say": "Richtig ist B: erst, wenn du draußen bist.",
+    "say": "Richtig ist Antwort B: erst, wenn du draußen bist.",
     "scene": "cabin",
     "cards": "weste",
     "reveal": true,
@@ -578,19 +578,19 @@
     ]
    },
    {
-    "say": "A: Du kämpfst dich mit aller Kraft direkt zurück zum Strand.",
+    "say": "Antwort A: Du kämpfst dich mit aller Kraft direkt zurück zum Strand.",
     "scene": "beach",
     "cards": "strom",
     "card_in": 1
    },
    {
-    "say": "B: Du schwimmst parallel zum Strand, also seitlich.",
+    "say": "Antwort B: Du schwimmst parallel zum Strand, also seitlich.",
     "scene": "beach",
     "cards": "strom",
     "card_in": 2
    },
    {
-    "say": "Oder C: Du tauchst unter der Strömung hindurch.",
+    "say": "Oder Antwort C: Du tauchst unter der Strömung hindurch.",
     "scene": "beach",
     "cards": "strom",
     "card_in": 3
@@ -641,7 +641,7 @@
     "tag": "AUFLÖSUNG TEIL 2"
    },
    {
-    "say": "Richtig ist B: parallel zum Strand schwimmen.",
+    "say": "Richtig ist Antwort B: parallel zum Strand schwimmen.",
     "scene": "beach",
     "cards": "strom",
     "reveal": true,
@@ -859,19 +859,19 @@
     ]
    },
    {
-    "say": "A: Du rennst weg, so schnell du kannst.",
+    "say": "Antwort A: Du rennst weg, so schnell du kannst.",
     "scene": "forest",
     "cards": "baer",
     "card_in": 1
    },
    {
-    "say": "B: Du kletterst auf den nächsten Baum.",
+    "say": "Antwort B: Du kletterst auf den nächsten Baum.",
     "scene": "forest",
     "cards": "baer",
     "card_in": 2
    },
    {
-    "say": "Oder C: Du legst dich flach auf den Bauch, Hände in den Nacken, und stellst dich tot.",
+    "say": "Oder Antwort C: Du legst dich flach auf den Bauch, Hände in den Nacken, und stellst dich tot.",
     "scene": "forest",
     "cards": "baer",
     "card_in": 3
@@ -1329,7 +1329,7 @@
     "tag": "AUFLÖSUNG TEIL 3"
    },
    {
-    "say": "Richtig ist C: flach auf den Bauch legen und tot stellen.",
+    "say": "Richtig ist Antwort C: flach auf den Bauch legen und tot stellen.",
     "scene": "forest",
     "cards": "baer",
     "reveal": true,
@@ -1562,19 +1562,19 @@
     ]
    },
    {
-    "say": "A: Du stellst dich in den Türrahmen.",
+    "say": "Antwort A: Du stellst dich in den Türrahmen.",
     "scene": "room",
     "cards": "beben",
     "card_in": 1
    },
    {
-    "say": "B: Du rennst so schnell wie möglich nach draußen.",
+    "say": "Antwort B: Du rennst so schnell wie möglich nach draußen.",
     "scene": "room",
     "cards": "beben",
     "card_in": 2
    },
    {
-    "say": "Oder C: Du gehst unter einen stabilen Tisch und hältst dich fest.",
+    "say": "Oder Antwort C: Du gehst unter einen stabilen Tisch und hältst dich fest.",
     "scene": "room",
     "cards": "beben",
     "card_in": 3
@@ -1941,6 +1941,333 @@
       1100,
       300,
       "float"
+     ]
+    ],
+    "hot": [
+     "kommentare!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-sonne",
+  "format": "knaller",
+  "hook": [
+   "Die Sonne",
+   "verschwindet.",
+   "Was passiert?"
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn die Sonne plötzlich verschwindet?",
+    "scene": "sky",
+    "actors": [
+     [
+      "☀️",
+      520,
+      1060,
+      420,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Das Verrückte: Du merkst erst mal gar nichts.",
+    "scene": "sky",
+    "actors": [
+     [
+      "😎",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "nichts."
+    ]
+   },
+   {
+    "say": "Denn ihr Licht braucht 8 Minuten und 20 Sekunden bis zur Erde.",
+    "scene": "space",
+    "big": "8:20",
+    "sub": "Minuten Licht-Laufzeit",
+    "actors": [
+     [
+      "⏱️",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Und auch ihre Schwerkraft kommt nicht schneller bei uns an.",
+    "scene": "space",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1080,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "schwerkraft"
+    ]
+   },
+   {
+    "say": "Minute acht. Schlagartig wird es dunkel. Überall auf der Tagseite der Erde.",
+    "scene": "danger",
+    "boom": true,
+    "tag": "MINUTE 8",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "big": "DUNKEL",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🌑",
+      520,
+      1080,
+      340,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "dunkel."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Auch der Mond geht aus. Denn er leuchtet nur, weil die Sonne ihn anstrahlt.",
+    "scene": "space",
+    "actors": [
+     [
+      "🌕",
+      520,
+      1060,
+      320,
+      "shrink"
+     ]
+    ],
+    "hot": [
+     "mond"
+    ]
+   },
+   {
+    "say": "Und die Erde fliegt aus ihrer Bahn. Mit rund 107000 Kilometern pro Stunde geradeaus ins All.",
+    "scene": "space",
+    "boom": true,
+    "big": "107.000 km/h",
+    "big_size": 130,
+    "sub": "geradeaus ins All",
+    "actors": [
+     [
+      "🌍",
+      520,
+      1080,
+      300,
+      "right"
+     ]
+    ],
+    "hot": [
+     "geradeaus"
+    ]
+   },
+   {
+    "say": "Stunde eins. Jupiter leuchtet noch am Himmel. Sein Licht ist schon über eine Stunde unterwegs.",
+    "scene": "space",
+    "tag": "STUNDE 1",
+    "actors": [
+     [
+      "🪐",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "jupiter"
+    ]
+   },
+   {
+    "say": "Dann geht auch er aus. Nur die Sterne bleiben.",
+    "scene": "space",
+    "actors": [
+     [
+      "✨",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "sterne"
+    ]
+   },
+   {
+    "say": "Woche eins. Es wird kalt. Richtig kalt.",
+    "scene": "space",
+    "boom": true,
+    "tag": "WOCHE 1",
+    "big": "KALT",
+    "big_color": [
+     120,
+     200,
+     255
+    ],
+    "actors": [
+     [
+      "🥶",
+      520,
+      1080,
+      340,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "kalt."
+    ]
+   },
+   {
+    "say": "Je nach Berechnung fällt die Durchschnittstemperatur der Erde nach ein bis drei Wochen unter null Grad.",
+    "scene": "space",
+    "big": "< 0 °C",
+    "big_color": [
+     120,
+     200,
+     255
+    ],
+    "sub": "nach 1–3 Wochen",
+    "actors": [
+     [
+      "🌡️",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "null"
+    ]
+   },
+   {
+    "say": "Pflanzen bekommen kein Licht mehr. Sie können keine Nahrung mehr herstellen.",
+    "scene": "forest",
+    "actors": [
+     [
+      "🥀",
+      520,
+      1080,
+      300,
+      "sink"
+     ]
+    ],
+    "hot": [
+     "licht"
+    ]
+   },
+   {
+    "say": "Jahre später. Die Meere frieren an der Oberfläche zu.",
+    "scene": "sea",
+    "tag": "JAHRE SPÄTER",
+    "actors": [
+     [
+      "🧊",
+      520,
+      1080,
+      320,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "frieren"
+    ]
+   },
+   {
+    "say": "Aber unter dem dicken Eis bleibt das Wasser noch sehr lange flüssig.",
+    "scene": "underwater",
+    "actors": [
+     [
+      "🌊",
+      520,
+      1080,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "flüssig."
+    ]
+   },
+   {
+    "say": "Und tief am Meeresboden, an heißen Quellen, könnte Leben sogar weiter existieren.",
+    "scene": "underwater",
+    "boom": true,
+    "actors": [
+     [
+      "🦐",
+      420,
+      1100,
+      220,
+      "float"
+     ],
+     [
+      "🌋",
+      660,
+      1150,
+      240,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "leben"
+    ]
+   },
+   {
+    "say": "Die gute Nachricht: Die Sonne kann nicht einfach verschwinden.",
+    "scene": "sky",
+    "tag": "ENTWARNUNG",
+    "tag_bg": [
+     52,
+     211,
+     110
+    ],
+    "actors": [
+     [
+      "😮‍💨",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ]
+   },
+   {
+    "say": "Aber was glaubst du: Was würdest du in den letzten 8 Minuten machen? Schreib es in die Kommentare!",
+    "scene": "sky",
+    "big": "8 MINUTEN",
+    "big_size": 130,
+    "actors": [
+     [
+      "☀️",
+      520,
+      1100,
+      320,
+      "pulse"
      ]
     ],
     "hot": [

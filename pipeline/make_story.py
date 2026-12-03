@@ -383,6 +383,28 @@ def glitch_sfx(rng, gain=0.07):
     return (x * np.exp(-np.arange(n) / SR * 25) * gain).astype(np.float32)
 
 
+_EINER = ["", "ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf",
+          "dreizehn", "vierzehn", "fünfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn"]
+_ZEHNER = ["", "", "zwanzig", "dreißig", "vierzig", "fünfzig", "sechzig", "siebzig", "achtzig", "neunzig"]
+
+
+def _year(m):
+    """Jahreszahlen 1100–1999 so, wie man sie spricht (1996 → neunzehnhundertsechsundneunzig)."""
+    y = int(m.group(0))
+    h, r = divmod(y, 100)
+    if r < 20:
+        rest = _EINER[r]
+    else:
+        e, z = r % 10, r // 10
+        rest = (_EINER[e] + "und" if e else "") + _ZEHNER[z]
+    return _EINER[h] + "hundert" + rest
+
+
+def spoken_text(say):
+    t = re.sub(r"\bC:", "Zeh:", say)
+    return re.sub(r"\b1[1-9]\d\d\b", _year, t)
+
+
 # ---------------------------------------------------------------- Timeline
 def build_timeline(script, tmp):
     """Erzeugt Stimme je Beat und eine Zeitleiste mit Start/Ende je Beat."""
@@ -395,7 +417,8 @@ def build_timeline(script, tmp):
             b["audio"] = None
             t = b["end"] + 0.15
         else:
-            audio = tts(b["say"], tmp / f"b{i:02d}.wav")
+            spoken = spoken_text(b["say"])
+            audio = tts(spoken, tmp / f"b{i:02d}.wav")
             words = b["say"].split()
             times = word_times(audio, words)
             b["audio"] = audio
@@ -460,8 +483,13 @@ def build_audio(beats, total, seed, out_wav):
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
+    meas = subprocess.run(["ffmpeg", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json",
+                           "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = json.loads(meas[meas.rfind("{"):])
+    af = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
+          "measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}").format(**m)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
-                    "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", str(out_wav)], check=True)
+                    "-af", af, "-ar", "48000", "-ac", "2", str(out_wav)], check=True)
 
 
 # ---------------------------------------------------------------- Bild
@@ -493,6 +521,8 @@ def actor_state(anim, x, y, size, lt, dur, seed):
         y += math.cos(lt * 47) * 10 * max(0, 1 - lt / 1.5)
     elif anim == "pulse":
         sc *= 1 + 0.06 * math.sin(lt * 9)
+    elif anim == "shrink":
+        sc *= 1 - 0.65 * ease_out(lt / max(dur, 0.1))
     elif anim == "grow":
         sc *= 0.7 + 0.5 * ease_out(lt / max(dur, 0.1))
     return x, y, sc
@@ -648,7 +678,7 @@ def render(script, out_path):
                         gi = cur["idx"][wi]
                         ws, we = b["times"][gi]
                         active = ws - 0.03 <= t
-                        hot = bool(re.search(r"\d", w)) or w.strip(".,!?:;").lower() in b.get("hot", [])
+                        hot = bool(re.search(r"\d", w)) or w.strip(".,!?:;").lower() in [h.strip(".,!?:;") for h in b.get("hot", [])]
                         col = YELLOW if (active and (hot or (ws <= t < we + 0.1))) else WHITE
                         if hot and active:
                             col = (255, 90, 70) if b.get("hot_red") else YELLOW
