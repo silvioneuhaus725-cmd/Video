@@ -56,4 +56,4 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 - TikTok-Text: `<Titel> <Emoji> (ausführlich erklärt)` + Leerzeile + Teaser + „Folge für mehr Alltagswissen!“ + Leerzeile
   + Frage mit 👇 + Hashtags (#alltagswissen #wusstestduschon … #warumeigentlich #fyp #lernen #erklärt).
 - YouTube: Text = Teaser + Hashtags (#shorts), Frage als firstCommentText, title = Titel + Emoji.
-- In Drive als `<id>.mp4` (lange Fassung) archivieren, damit die ID als benutzt gilt.
+- Drive-Archiv entfällt (Dateien > 7,5 MB zu groß für den Connector); Archiv = `media/` im Repo. Bereits gepostet (Dez. 2026): alle 10 Skripte in alltag.json.
