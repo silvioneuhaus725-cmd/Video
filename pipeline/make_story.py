@@ -483,11 +483,8 @@ def build_audio(beats, total, seed, out_wav):
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
-    meas = subprocess.run(["ffmpeg", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json",
-                           "-f", "null", "-"], capture_output=True, text=True).stderr
-    m = json.loads(meas[meas.rfind("{"):])
-    af = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:"
-          "measured_LRA={input_lra}:measured_thresh={input_thresh}:offset={target_offset}").format(**m)
+    af = ("acompressor=threshold=-20dB:ratio=3:attack=5:release=120:makeup=2,"
+          "alimiter=limit=0.7:level=false,loudnorm=I=-14:TP=-1.5:LRA=11")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                     "-af", af, "-ar", "48000", "-ac", "2", str(out_wav)], check=True)
 
