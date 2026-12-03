@@ -23,7 +23,8 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
    irgendein Post (außer Entwürfen mit draft=true) für TikTok oder YouTube liegt, gilt als belegt.
    Kein Thema posten, das einer dieser Posts schon behandelt. Bekannte ältere Themen des Besitzers:
    Himmel blau, Reifen-Zahlen, Reifenprofil, Streusalz, Schnee weiß, Autoscheibe beschlägt,
-   Rauchmelder, Mikrowellen-Drehteller, Zwiebel, Standby-Strom (vor neuen Skripten gegenprüfen). Keine freien Plätze → fertig.
+   Rauchmelder, Mikrowellen-Drehteller, Zwiebel, Standby-Strom, MHD/haltbar bis, Umluft vs. Ober-/Unterhitze,
+   Loch im Flugzeugfenster, schrumpelige Finger, Klotz am Ladekabel (vor neuen Skripten gegenprüfen). Keine freien Plätze → fertig.
    Für jeden freien Platz die Schritte 4–8 wiederholen (IDs der gerade erstellten Videos zu `--used` hinzufügen).
 4. Video rendern: `python3 pipeline/make_video.py --next --used <id1,id2,...>`
    - Exit-Code 2 (`KEINE_SKRIPTE_MEHR`): ein NEUES Skript in `content/scripts.json` ergänzen
@@ -47,3 +48,12 @@ sondern erledige alles. Halte dich an die Qualitätsregeln unten.
 - Erste Zeile = die Frage „Warum … eigentlich …?“, letzte Zeile = „Folge für mehr Warum-eigentlich-Fragen.“ (wird nicht gesprochen, sondern als Abschluss eingeblendet). Die vorletzte Zeile soll eine überraschende Pointe sein.
 - 4–6 Zeilen, Video 15–30 Sekunden, einfache Sprache, kein Thema doppelt.
 - Keine Politik, Gesundheitsratschläge, Marken oder echte Personen.
+
+## Alltagswissen-Reihe „ausführlich erklärt“ (Stil der älteren Besitzer-Videos)
+- Skripte: `content/alltag.json` (lines, scenes = [ab_Zeile, Emojis, Label], yt_end, teaser, question, tags).
+- Rendern: `python3 pipeline/make_long.py <id>` (TikTok, ~80 s) und `python3 pipeline/make_long.py <id> --yt` (YouTube-Kurzfassung).
+- Dateien: `media/<id>-lang.mp4` (TikTok) und `media/<id>-yt.mp4` (YouTube) – zwei getrennte Posts im selben Platz.
+- TikTok-Text: `<Titel> <Emoji> (ausführlich erklärt)` + Leerzeile + Teaser + „Folge für mehr Alltagswissen!“ + Leerzeile
+  + Frage mit 👇 + Hashtags (#alltagswissen #wusstestduschon … #warumeigentlich #fyp #lernen #erklärt).
+- YouTube: Text = Teaser + Hashtags (#shorts), Frage als firstCommentText, title = Titel + Emoji.
+- In Drive als `<id>.mp4` (lange Fassung) archivieren, damit die ID als benutzt gilt.

@@ -1,0 +1,705 @@
+[
+ {
+  "id": "kuehlschrank-temperatur",
+  "title": "Welche Temperatur ist im Kühlschrank richtig?",
+  "emoji": "🧊",
+  "teaser": "Die meisten Kühlschränke sind falsch eingestellt – und im Kühlschrank ist es nicht überall gleich kalt.",
+  "question": "Weißt du, auf welcher Stufe dein Kühlschrank gerade steht?",
+  "tags": [
+   "kühlschrank",
+   "haushalt",
+   "lebensmittel",
+   "stromsparen"
+  ],
+  "lines": [
+   "Welche Temperatur ist im Kühlschrank eigentlich richtig?",
+   "Die Antwort: etwa sieben Grad reichen völlig aus.",
+   "Viele stellen ihren Kühlschrank aber viel kälter ein.",
+   "Nach dem Motto: kälter ist sicherer.",
+   "Doch das kostet jeden Tag Strom.",
+   "Jedes Grad kälter braucht ungefähr sechs Prozent mehr Energie.",
+   "Und es gibt noch etwas, das kaum jemand weiß.",
+   "Im Kühlschrank ist es nicht überall gleich kalt.",
+   "Kalte Luft ist schwerer und sinkt nach unten.",
+   "Am kältesten ist es deshalb ganz unten, direkt über dem Gemüsefach.",
+   "Dort gehören Fleisch, Fisch und Wurst hin.",
+   "In der Mitte liegen Milchprodukte wie Joghurt und Käse genau richtig.",
+   "Oben ist es am wärmsten.",
+   "Perfekt für Reste und Dinge, die schnell gegessen werden.",
+   "Die Tür ist der wärmste Platz im ganzen Kühlschrank.",
+   "Jedes Öffnen bringt warme Luft hinein.",
+   "Deshalb kommen dort nur Getränke, Butter und Soßen hin.",
+   "Milch in der Tür wird schneller schlecht.",
+   "Ein einfacher Trick hilft dir beim Einstellen.",
+   "Stell ein Glas Wasser mit einem Thermometer in die Mitte.",
+   "Nach ein paar Stunden siehst du die echte Temperatur.",
+   "Zeigt es sieben Grad oder etwas weniger, ist alles perfekt.",
+   "So bleibt dein Essen frisch und deine Stromrechnung kleiner."
+  ],
+  "scenes": [
+   [
+    0,
+    "🧊🥕🧀",
+    "7 °C"
+   ],
+   [
+    4,
+    "⚡🌡️",
+    "+6 % Strom"
+   ],
+   [
+    8,
+    "🥩🐟🥦",
+    "kälteste Zone"
+   ],
+   [
+    11,
+    "🧀🥛🍲",
+    "Mitte"
+   ],
+   [
+    14,
+    "🧃🧈🥫",
+    "wärmster Platz"
+   ],
+   [
+    18,
+    "🌡️🥛",
+    "Thermometer"
+   ]
+  ],
+  "yt_end": 10
+ },
+ {
+  "id": "kipplueften",
+  "title": "Warum ist ein gekipptes Fenster im Winter keine gute Idee?",
+  "emoji": "🪟",
+  "teaser": "Das gekippte Fenster fühlt sich nach frischer Luft an – bringt aber fast nichts und kann teuer werden.",
+  "question": "Lüftest du im Winter mit gekipptem Fenster oder richtig auf?",
+  "tags": [
+   "lüften",
+   "heizen",
+   "schimmel",
+   "winter",
+   "haushalt"
+  ],
+  "lines": [
+   "Warum ist ein gekipptes Fenster im Winter eigentlich keine gute Idee?",
+   "Es fühlt sich an, als würde dauernd frische Luft hereinkommen.",
+   "Aber durch den kleinen Spalt tauscht sich die Luft nur sehr langsam aus.",
+   "Die verbrauchte Luft im Raum bleibt also größtenteils da.",
+   "Gleichzeitig strömt ständig kalte Luft am Fenster vorbei.",
+   "Dabei kühlen vor allem die Wand und der Sturz rund um das Fenster aus.",
+   "Und genau das ist das Problem.",
+   "Warme Raumluft enthält viel Feuchtigkeit.",
+   "Trifft sie auf eine kalte Wand, wird sie zu Wasser.",
+   "So entstehen feuchte Ecken, und dort fühlt sich Schimmel richtig wohl.",
+   "Dazu kommt die Heizung unter dem Fenster.",
+   "Sie heizt den ganzen Tag, und die Wärme verschwindet direkt nach draußen.",
+   "Du bezahlst also dafür, die Straße zu heizen.",
+   "Besser ist Stoßlüften.",
+   "Mach die Fenster mehrmals am Tag ganz auf.",
+   "Im Winter reichen dafür schon fünf bis zehn Minuten.",
+   "Noch schneller geht es mit Durchzug, also gegenüberliegende Fenster gleichzeitig öffnen.",
+   "Dreh die Heizung währenddessen herunter.",
+   "Die Luft ist dann komplett ausgetauscht.",
+   "Die Wände bleiben aber warm, weil sie gar keine Zeit haben auszukühlen.",
+   "Danach wärmt sich der Raum schnell wieder auf.",
+   "Frische Luft, keine Schimmelecken, und die Heizkosten bleiben niedrig."
+  ],
+  "scenes": [
+   [
+    0,
+    "🪟❄️🏠",
+    "gekippt"
+   ],
+   [
+    4,
+    "🌬️🧱",
+    "kalte Wand"
+   ],
+   [
+    7,
+    "💧🦠",
+    "Schimmel"
+   ],
+   [
+    10,
+    "♨️💸",
+    "Heizung"
+   ],
+   [
+    13,
+    "🪟🌬️",
+    "Stoßlüften"
+   ],
+   [
+    17,
+    "🌡️⏱️",
+    "5–10 Min."
+   ]
+  ],
+  "yt_end": 10
+ },
+ {
+  "id": "eco-programm",
+  "title": "Warum dauert das Eco-Programm so lange?",
+  "emoji": "🍽️",
+  "teaser": "Drei Stunden für einmal Geschirr? Genau deshalb spart das Eco-Programm so viel Energie.",
+  "question": "Nutzt du das Eco-Programm oder lieber das schnelle?",
+  "tags": [
+   "spülmaschine",
+   "waschmaschine",
+   "stromsparen",
+   "haushalt"
+  ],
+  "lines": [
+   "Warum dauert das Eco-Programm der Spülmaschine eigentlich so lange?",
+   "Manchmal läuft es drei Stunden oder sogar länger.",
+   "Das wirkt total verrückt.",
+   "Ein Kurzprogramm ist doch nach einer halben Stunde fertig.",
+   "Trotzdem spart das lange Programm am meisten Energie.",
+   "Das Geheimnis: Der meiste Strom geht gar nicht in den Motor.",
+   "Er geht ins Aufheizen des Wassers.",
+   "Je heißer das Wasser, desto mehr Strom wird verbraucht.",
+   "Das Eco-Programm wäscht deshalb mit niedrigerer Temperatur.",
+   "Damit das Geschirr trotzdem sauber wird, braucht es etwas anderes.",
+   "Und das ist Zeit.",
+   "Das Wasser weicht den Schmutz langsam auf, fast wie beim Einweichen.",
+   "Auch das Spülmittel hat länger Zeit zu wirken.",
+   "Es löst Fett und Eiweiß Stück für Stück.",
+   "Dazu kommt eine lange Trockenphase ohne extra Heizen.",
+   "Die Restwärme lässt das Wasser einfach verdunsten.",
+   "Zeit ersetzt also Hitze.",
+   "Bei der Waschmaschine funktioniert das genauso.",
+   "Das Kurzprogramm muss in wenig Zeit mit viel Hitze und Strom arbeiten.",
+   "Wichtig ist nur: Die Maschine sollte voll sein.",
+   "Das Eco-Programm lohnt sich am meisten, wenn du die Zeit nicht brauchst.",
+   "Zum Beispiel über Nacht oder während du arbeitest.",
+   "Länger laufen lassen und trotzdem Strom sparen."
+  ],
+  "scenes": [
+   [
+    0,
+    "🍽️⏳",
+    "3 Stunden"
+   ],
+   [
+    4,
+    "🔥💧",
+    "Aufheizen"
+   ],
+   [
+    8,
+    "🫧🍽️",
+    "weniger Hitze"
+   ],
+   [
+    12,
+    "✨🍽️",
+    "Restwärme"
+   ],
+   [
+    17,
+    "👕🫧",
+    "Eco"
+   ],
+   [
+    20,
+    "🌙🍽️",
+    "über Nacht"
+   ]
+  ],
+  "yt_end": 11
+ },
+ {
+  "id": "autobatterie-winter",
+  "title": "Warum springt das Auto im Winter schlechter an?",
+  "emoji": "🔋",
+  "teaser": "Kälte macht der Autobatterie gleich doppelt zu schaffen – und viele machen es mit Kurzstrecken noch schlimmer.",
+  "question": "Ist dein Auto schon mal im Winter nicht angesprungen?",
+  "tags": [
+   "auto",
+   "batterie",
+   "winter",
+   "autowissen"
+  ],
+  "lines": [
+   "Warum springt das Auto im Winter eigentlich schlechter an?",
+   "Schuld ist vor allem die Batterie.",
+   "In ihr läuft eine chemische Reaktion ab, die den Strom liefert.",
+   "Und chemische Reaktionen werden langsamer, wenn es kalt ist.",
+   "Bei Frost kann die Batterie deshalb nur noch einen Teil ihrer Kraft abgeben.",
+   "Bei starkem Frost ist es teilweise nur noch die Hälfte.",
+   "Gleichzeitig braucht der Motor beim Start mehr Kraft als im Sommer.",
+   "Das Öl ist bei Kälte dickflüssiger.",
+   "Der Anlasser muss also stärker drehen.",
+   "Weniger Kraft trifft auf mehr Arbeit.",
+   "Dazu kommen im Winter viele Stromfresser.",
+   "Licht, Heizung, Scheibenheizung, Sitzheizung und Gebläse laufen oft gleichzeitig.",
+   "Und dann gibt es noch die Kurzstrecken.",
+   "Nach jedem Start muss die Lichtmaschine die Batterie wieder aufladen.",
+   "Bei kurzen Fahrten schafft sie das nicht.",
+   "Die Batterie wird so jeden Tag ein bisschen leerer.",
+   "Bis sie eines kalten Morgens einfach aufgibt.",
+   "Du kannst aber viel dagegen tun.",
+   "Schalte Verbraucher wie Licht und Heizung erst nach dem Start ein.",
+   "Fahr ab und zu eine längere Strecke, damit die Batterie voll lädt.",
+   "Ist die Batterie schon älter, lass sie vor dem Winter testen.",
+   "Dann startet dein Auto auch bei Frost zuverlässig."
+  ],
+  "scenes": [
+   [
+    0,
+    "🚗❄️",
+    "Frost"
+   ],
+   [
+    2,
+    "🔋🥶",
+    "Batterie"
+   ],
+   [
+    6,
+    "🛢️⚙️",
+    "dickes Öl"
+   ],
+   [
+    10,
+    "💡♨️💺",
+    "Stromfresser"
+   ],
+   [
+    12,
+    "🚗🏘️",
+    "Kurzstrecke"
+   ],
+   [
+    17,
+    "🛣️🔋",
+    "lange Fahrt"
+   ]
+  ],
+  "yt_end": 10
+ },
+ {
+  "id": "wasserkocher-kalk",
+  "title": "Warum verkalkt der Wasserkocher?",
+  "emoji": "🫖",
+  "teaser": "Der weiße Belag im Wasserkocher kostet dich Strom – und beim Entkalken machen viele einen Fehler.",
+  "question": "Wie oft entkalkst du deinen Wasserkocher?",
+  "tags": [
+   "kalk",
+   "haushalt",
+   "wasserkocher",
+   "putzen"
+  ],
+  "lines": [
+   "Warum verkalkt der Wasserkocher eigentlich?",
+   "Leitungswasser ist nicht einfach nur Wasser.",
+   "Darin sind Mineralien gelöst, vor allem Calcium und Magnesium.",
+   "Im kalten Wasser sind sie unsichtbar.",
+   "Beim Erhitzen passiert aber etwas.",
+   "Ein Teil der gelösten Stoffe wird zu festem Kalk.",
+   "Und der setzt sich am Boden und an den Wänden ab.",
+   "Je härter dein Wasser, desto schneller geht das.",
+   "Das sieht nicht nur unschön aus.",
+   "Kalk ist ein schlechter Wärmeleiter, fast wie eine Isolierschicht.",
+   "Die Hitze muss erst durch den Kalk hindurch.",
+   "Das Wasser braucht länger zum Kochen.",
+   "Und das kostet jedes Mal zusätzlichen Strom.",
+   "Zum Glück lässt sich Kalk ganz einfach lösen.",
+   "Kalk reagiert mit Säure.",
+   "Zitronensäure aus der Drogerie funktioniert besonders gut.",
+   "Aber Achtung: Zitronensäure sollte man nicht kochen.",
+   "Sonst kann sich ein neuer, schwer löslicher Belag bilden.",
+   "Nimm lauwarmes Wasser und lass es eine Weile einwirken.",
+   "Danach gut ausspülen und einmal frisches Wasser aufkochen und wegschütten.",
+   "Und wenn du das Wasser nicht im Kocher stehen lässt, kommt der Kalk langsamer wieder.",
+   "So kocht dein Wasser schneller und mit weniger Strom."
+  ],
+  "scenes": [
+   [
+    0,
+    "🫖♨️",
+    "Kalk?"
+   ],
+   [
+    1,
+    "🚰💧",
+    "Calcium"
+   ],
+   [
+    4,
+    "🫖⬜",
+    "Kalk"
+   ],
+   [
+    9,
+    "🔥🧱",
+    "Isolierschicht"
+   ],
+   [
+    14,
+    "🍋🧪",
+    "Zitronensäure"
+   ],
+   [
+    18,
+    "🫖✨",
+    "lauwarm"
+   ]
+  ],
+  "yt_end": 13
+ },
+ {
+  "id": "ein-grad-weniger",
+  "title": "Was bringt ein Grad weniger Heizung?",
+  "emoji": "🌡️",
+  "teaser": "Ein einziges Grad merkt man kaum – auf der Heizkostenabrechnung aber schon.",
+  "question": "Auf wie viel Grad heizt du dein Wohnzimmer?",
+  "tags": [
+   "heizen",
+   "heizkosten",
+   "energiesparen",
+   "winter"
+  ],
+  "lines": [
+   "Was bringt eigentlich ein Grad weniger Heizung?",
+   "Ein Grad klingt nach fast nichts.",
+   "Den Unterschied zwischen einundzwanzig und zwanzig Grad spürt man kaum.",
+   "Und trotzdem lohnt es sich richtig.",
+   "Als Faustregel gilt: Jedes Grad weniger spart etwa sechs Prozent Heizenergie.",
+   "Warum so viel?",
+   "Deine Wohnung verliert ständig Wärme nach draußen.",
+   "Durch Wände, Fenster und das Dach.",
+   "Wie schnell das passiert, hängt vom Unterschied zwischen drinnen und draußen ab.",
+   "Je wärmer es drinnen ist, desto schneller fließt die Wärme ab.",
+   "Die Heizung muss also immer mehr nachliefern.",
+   "Ein Grad weniger heißt: Es geht weniger Wärme verloren.",
+   "Bei einer Heizkostenrechnung von tausend Euro sind das grob sechzig Euro im Jahr.",
+   "Mit zwei Grad weniger sogar über hundert.",
+   "Aber nicht jedes Zimmer braucht die gleiche Temperatur.",
+   "Im Wohnzimmer sind rund zwanzig Grad angenehm.",
+   "In der Küche reichen meist achtzehn Grad, weil Herd und Backofen mitheizen.",
+   "Im Schlafzimmer schlafen viele bei siebzehn oder achtzehn Grad sogar besser.",
+   "Ganz auskühlen sollte aber kein Raum.",
+   "Sonst steigt das Risiko für Feuchtigkeit und Schimmel.",
+   "Ein dicker Pulli statt eines extra Grads.",
+   "Das spürst du am Ende auf deinem Konto."
+  ],
+  "scenes": [
+   [
+    0,
+    "🌡️🛋️",
+    "−1 °C"
+   ],
+   [
+    4,
+    "💰🐷",
+    "≈ 6 %"
+   ],
+   [
+    6,
+    "🏠♨️❄️",
+    "Wärmeverlust"
+   ],
+   [
+    12,
+    "🧾💶",
+    "≈ 60 €"
+   ],
+   [
+    14,
+    "🛋️🍳🛏️",
+    "20 / 18 / 17 °C"
+   ],
+   [
+    20,
+    "🧶☕",
+    "Pulli"
+   ]
+  ],
+  "yt_end": 5
+ },
+ {
+  "id": "heizung-gluckert",
+  "title": "Warum gluckert die Heizung?",
+  "emoji": "♨️",
+  "teaser": "Wenn die Heizung gluckert und oben kalt bleibt, ist Luft im Spiel – und das kostet Wärme.",
+  "question": "Gluckert deine Heizung auch manchmal?",
+  "tags": [
+   "heizung",
+   "entlüften",
+   "heizen",
+   "haushalt"
+  ],
+  "lines": [
+   "Warum gluckert die Heizung eigentlich?",
+   "Dieses Blubbern hat fast immer denselben Grund.",
+   "Im Heizkörper ist Luft.",
+   "Eigentlich sollte dort nur heißes Wasser fließen.",
+   "Aber mit der Zeit gelangt Luft in das System.",
+   "Zum Beispiel, wenn Wasser nachgefüllt wurde.",
+   "Luft ist leichter als Wasser.",
+   "Deshalb sammelt sie sich ganz oben im Heizkörper.",
+   "Dort strömt das Wasser an den Luftblasen vorbei, und es gluckert.",
+   "Das ist aber nicht nur nervig.",
+   "Wo Luft ist, kann kein heißes Wasser sein.",
+   "Der Heizkörper wird oben nicht mehr richtig warm.",
+   "Der Raum heizt sich schlechter auf, und du drehst höher.",
+   "Die Lösung heißt Entlüften.",
+   "Du brauchst nur einen Entlüftungsschlüssel, ein Tuch und ein Glas.",
+   "Dreh die Heizung vorher auf und warte, bis sie warm ist.",
+   "Am Rand des Heizkörpers sitzt ein kleines Ventil.",
+   "Öffne es langsam, dann zischt die Luft heraus.",
+   "Sobald Wasser kommt, drehst du es wieder zu.",
+   "Bei einer Zentralheizung danach den Druck an der Anlage prüfen.",
+   "Ist er zu niedrig, muss Wasser nachgefüllt werden.",
+   "Dann ist Ruhe, und die Wärme kommt wieder dort an, wo sie hin soll."
+  ],
+  "scenes": [
+   [
+    0,
+    "♨️🔊",
+    "blubb"
+   ],
+   [
+    2,
+    "🫧💧",
+    "Luft"
+   ],
+   [
+    9,
+    "♨️🥶",
+    "oben kalt"
+   ],
+   [
+    13,
+    "🔑🧻🥛",
+    "Entlüften"
+   ],
+   [
+    16,
+    "🔧💦",
+    "Ventil"
+   ],
+   [
+    19,
+    "⏲️✅",
+    "Druck prüfen"
+   ]
+  ],
+  "yt_end": 12
+ },
+ {
+  "id": "akku-100-prozent",
+  "title": "Warum sollte man den Handyakku nicht immer auf 100 % laden?",
+  "emoji": "📱",
+  "teaser": "Dauernd 100 Prozent und viel Wärme lassen deinen Akku schneller altern – mit einem Trick hält er länger.",
+  "question": "Lädst du dein Handy immer über Nacht auf 100 %?",
+  "tags": [
+   "handy",
+   "akku",
+   "technik",
+   "smartphone"
+  ],
+  "lines": [
+   "Warum sollte man den Handyakku eigentlich nicht immer auf hundert Prozent laden?",
+   "In fast jedem Handy steckt ein Lithium-Ionen-Akku.",
+   "Und der hat zwei große Feinde.",
+   "Der erste ist ein sehr voller Ladestand.",
+   "Bei hundert Prozent steht der Akku unter hoher Spannung.",
+   "Das stresst die Materialien im Inneren.",
+   "Je länger er so bleibt, desto schneller altert er.",
+   "Der zweite Feind ist Hitze.",
+   "Wärme beschleunigt die chemischen Prozesse, die den Akku verschleißen lassen.",
+   "Richtig schlecht ist die Kombination aus beidem.",
+   "Zum Beispiel ein volles Handy, das in der Sonne liegt.",
+   "Oder ein Handy, das die ganze Nacht voll am Ladekabel hängt.",
+   "Auch ganz leer ist nicht gut für den Akku.",
+   "Am wohlsten fühlt er sich ungefähr zwischen zwanzig und achtzig Prozent.",
+   "Das heißt nicht, dass du nie voll laden darfst.",
+   "Für einen langen Tag ist hundert Prozent völlig in Ordnung.",
+   "Es geht nur darum, es nicht dauerhaft zu machen.",
+   "Viele Handys haben dafür eine Funktion für optimiertes Laden.",
+   "Dann wartet das Handy nachts bei achtzig Prozent und lädt erst kurz vor dem Aufstehen fertig.",
+   "Und lade es nicht unter dem Kissen oder in der prallen Sonne.",
+   "Schon diese kleinen Gewohnheiten können deinen Akku deutlich länger fit halten.",
+   "So musst du nicht so schnell einen neuen kaufen."
+  ],
+  "scenes": [
+   [
+    0,
+    "📱🔋",
+    "100 %"
+   ],
+   [
+    1,
+    "🔋⚗️",
+    "Lithium-Ionen"
+   ],
+   [
+    3,
+    "🔋⚡",
+    "Stress"
+   ],
+   [
+    7,
+    "📱☀️🔥",
+    "Hitze"
+   ],
+   [
+    13,
+    "📱✅",
+    "20–80 %"
+   ],
+   [
+    17,
+    "🌙📱⏰",
+    "optimiert"
+   ]
+  ],
+  "yt_end": 14
+ },
+ {
+  "id": "brot-kuehlschrank",
+  "title": "Warum gehört Brot nicht in den Kühlschrank?",
+  "emoji": "🍞",
+  "teaser": "Im Kühlschrank wird Brot schneller altbacken als auf der Küchentheke – das steckt dahinter.",
+  "question": "Wo bewahrst du dein Brot auf?",
+  "tags": [
+   "brot",
+   "lebensmittel",
+   "küche",
+   "haushalt"
+  ],
+  "lines": [
+   "Warum gehört Brot eigentlich nicht in den Kühlschrank?",
+   "Viele denken, im Kühlschrank hält einfach alles länger.",
+   "Bei Brot ist es genau umgekehrt.",
+   "Dort wird es nämlich schneller altbacken.",
+   "Das hat mit der Stärke im Brot zu tun.",
+   "Beim Backen nimmt die Stärke Wasser auf und wird weich.",
+   "Dadurch ist frisches Brot so locker und saftig.",
+   "Nach dem Backen beginnt die Stärke aber, sich wieder zu ordnen.",
+   "Sie gibt dabei Wasser ab und wird hart und krümelig.",
+   "Das Brot schmeckt alt, obwohl es gar nicht schlecht ist.",
+   "Und jetzt kommt der Clou.",
+   "Am schnellsten passiert das bei Temperaturen knapp über null Grad.",
+   "Also genau im Kühlschrank.",
+   "Bei Zimmertemperatur geht es deutlich langsamer.",
+   "Und im Gefrierfach stoppt es fast komplett.",
+   "Am besten lagerst du Brot deshalb in einem Brotkasten aus Holz, Ton oder Steingut.",
+   "Er hält das Brot nicht zu feucht und nicht zu trocken.",
+   "Brot, das du nicht bald isst, frierst du am besten in Scheiben ein.",
+   "Dann kannst du einzelne Scheiben direkt im Toaster auftauen.",
+   "Und wenn das Brot doch mal altbacken ist?",
+   "Kurz mit etwas Wasser besprühen und ein paar Minuten in den heißen Ofen.",
+   "Dann ist es fast wieder wie frisch."
+  ],
+  "scenes": [
+   [
+    0,
+    "🍞🧊",
+    "Kühlschrank?"
+   ],
+   [
+    4,
+    "🥖✨",
+    "Stärke"
+   ],
+   [
+    7,
+    "🍞😖",
+    "altbacken"
+   ],
+   [
+    11,
+    "🌡️🧊",
+    "knapp über 0 °C"
+   ],
+   [
+    15,
+    "🍞📦",
+    "Brotkasten"
+   ],
+   [
+    17,
+    "🍞❄️🍞",
+    "einfrieren"
+   ]
+  ],
+  "yt_end": 13
+ },
+ {
+  "id": "waschmaschine-tuer-offen",
+  "title": "Warum sollte man die Waschmaschine nach dem Waschen offen lassen?",
+  "emoji": "🧺",
+  "teaser": "Eine geschlossene Waschmaschinentür ist ein Paradies für Schimmel und Gestank – das hilft dagegen.",
+  "question": "Lässt du die Tür deiner Waschmaschine offen?",
+  "tags": [
+   "waschmaschine",
+   "haushalt",
+   "schimmel",
+   "putzen"
+  ],
+  "lines": [
+   "Warum sollte man die Waschmaschine nach dem Waschen eigentlich offen lassen?",
+   "Nach jeder Wäsche bleibt Feuchtigkeit in der Maschine zurück.",
+   "In der Trommel, im Waschmittelfach und vor allem in der Gummidichtung.",
+   "Schließt du die Tür direkt, kann diese Feuchtigkeit nicht entweichen.",
+   "Drinnen ist es dann warm, dunkel und nass.",
+   "Für Bakterien und Schimmel ist das perfekt.",
+   "Sie ernähren sich von Waschmittelresten, Fusseln und Hautschuppen aus der Wäsche.",
+   "Mit der Zeit bildet sich ein schmieriger Belag.",
+   "Den erkennst du an dunklen Flecken in der Dichtung.",
+   "Und an einem muffigen Geruch.",
+   "Der kann sogar auf frisch gewaschene Wäsche übergehen.",
+   "Die Lösung ist zum Glück ganz einfach.",
+   "Lass nach dem Waschen die Tür einen Spalt offen.",
+   "Zieh auch das Waschmittelfach ein Stück heraus.",
+   "So kann alles in Ruhe trocknen.",
+   "Wisch ab und zu die Gummidichtung mit einem Tuch trocken.",
+   "Dort sammeln sich oft Wasser und kleine Fremdkörper.",
+   "Wenn du meistens mit niedrigen Temperaturen wäschst, hilft noch etwas.",
+   "Lass ab und zu eine Wäsche mit sechzig Grad laufen.",
+   "Das spült Rückstände heraus und hält die Maschine sauber.",
+   "Und nimm die nasse Wäsche zügig heraus.",
+   "Dann riecht deine Wäsche auch wirklich frisch."
+  ],
+  "scenes": [
+   [
+    0,
+    "🧺🚪",
+    "Tür auf?"
+   ],
+   [
+    1,
+    "💧🫧",
+    "Feuchtigkeit"
+   ],
+   [
+    4,
+    "🦠🌑",
+    "Bakterien"
+   ],
+   [
+    8,
+    "🤢💨",
+    "muffig"
+   ],
+   [
+    12,
+    "🚪🌬️",
+    "Spalt offen"
+   ],
+   [
+    15,
+    "🧽🌡️",
+    "60 °C"
+   ]
+  ],
+  "yt_end": 6
+ }
+]
