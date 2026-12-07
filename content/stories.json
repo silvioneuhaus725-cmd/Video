@@ -2298,7 +2298,12 @@
       380,
       "pulse"
      ]
-    ]
+    ],
+    "shot": "bed",
+    "ev": {},
+    "w": {
+     "clock": "03:47"
+    }
    },
    {
     "say": "Stunde 17. Du fühlst dich noch okay. Aber dein Gehirn ist es nicht.",
@@ -2315,7 +2320,12 @@
     ],
     "hot": [
      "gehirn"
-    ]
+    ],
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "00:00"
+    }
    },
    {
     "say": "Laut der US-Arbeitsschutzbehörde reagierst du jetzt ungefähr so wie mit null Komma fünf Promille.",
@@ -2338,7 +2348,12 @@
      "fünf",
      "promille."
     ],
-    "hot_red": true
+    "hot_red": true,
+    "shot": "desk",
+    "ev": {
+     "drunk": 0
+    },
+    "w": {}
    },
    {
     "say": "Stunde 24. Jetzt ist es schon so viel wie ein Promille.",
@@ -2368,7 +2383,14 @@
     "hot": [
      "promille."
     ],
-    "hot_red": true
+    "hot_red": true,
+    "shot": "clock",
+    "ev": {
+     "drunk": 0
+    },
+    "w": {
+     "clock": "07:00"
+    }
    },
    {
     "say": "Dein Gehirn schaltet sich für Sekunden einfach ab. Sekundenschlaf.",
@@ -2384,7 +2406,12 @@
     ],
     "hot": [
      "sekundenschlaf."
-    ]
+    ],
+    "shot": "desk",
+    "ev": {
+     "blink": 0
+    },
+    "w": {}
    },
    {
     "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde 28 Meter blind.",
@@ -2407,7 +2434,12 @@
     "hot_red": true,
     "tts": {
      "28 Meter": "achtundzwanzig Meter"
-    }
+    },
+    "shot": "window",
+    "ev": {
+     "blink": 0
+    },
+    "w": {}
    },
    {
     "say": "Tag drei. Dir wird übel und du vergisst ständig Dinge.",
@@ -2425,7 +2457,14 @@
     "hot": [
      "übel",
      "vergisst"
-    ]
+    ],
+    "shot": "calendar",
+    "ev": {
+     "nausea": 0
+    },
+    "w": {
+     "cal": "TAG 3"
+    }
    },
    {
     "say": "Genau das hat ein 17-jähriger Schüler aus den USA erlebt.",
@@ -2439,7 +2478,10 @@
       320,
       "pop"
      ]
-    ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "w": {}
    },
    {
     "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar 264 Stunden lang.",
@@ -2461,6 +2503,11 @@
     ],
     "tts": {
      "264 Stunden": "zweihundertvierundsechzig Stunden"
+    },
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 11"
     }
    },
    {
@@ -2484,7 +2531,15 @@
     "hot": [
      "konzentrieren,",
      "gereizt"
-    ]
+    ],
+    "shot": "notes",
+    "ev": {
+     "notes": 0,
+     "nausea": 0
+    },
+    "w": {
+     "cal": "TAG 11"
+    }
    },
    {
     "say": "Und dann? Schlief er gut 14 Stunden am Stück.",
@@ -2507,7 +2562,12 @@
     ],
     "hot": [
      "schlief"
-    ]
+    ],
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "w": {}
    },
    {
     "say": "Trotzdem: Nachmachen ist gefährlich. Solche Rekorde werden heute nicht mehr anerkannt.",
@@ -2530,7 +2590,14 @@
     "hot": [
      "gefährlich."
     ],
-    "hot_red": true
+    "hot_red": true,
+    "shot": "bed",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "clock": "21:10"
+    }
    },
    {
     "say": "Jahre später. Wer dauerhaft zu wenig schläft, hat ein höheres Risiko für Herzkrankheiten und Übergewicht.",
@@ -2548,7 +2615,12 @@
     "hot": [
      "herzkrankheiten",
      "übergewicht."
-    ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "day": 0
+    },
+    "w": {}
    },
    {
     "say": "Also: Schlaf ist kein Luxus. Er hält dein Gehirn am Laufen.",
@@ -2564,7 +2636,12 @@
     ],
     "hot": [
      "luxus."
-    ]
+    ],
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "w": {}
    },
    {
     "say": "Und jetzt du: Wie lange warst du schon mal am Stück wach? Schreib es in die Kommentare!",
@@ -2582,9 +2659,23 @@
     ],
     "hot": [
      "kommentare!"
-    ]
+    ],
+    "shot": "bed",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "clock": "07:00"
+    }
    }
-  ]
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "clock",
+  "hook_ev": {},
+  "hook_w": {
+   "clock": "03:47"
+  }
  },
  {
   "id": "ueberleben-5-fettbrand",
@@ -2967,6 +3058,7 @@
   "hook_ev": {
    "fire": 0,
    "smoke": 0
-  }
+  },
+  "samples": 8
  }
 ]

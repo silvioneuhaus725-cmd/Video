@@ -29,7 +29,7 @@ def main():
     S.cycles.use_denoising = True; S.cycles.denoiser = 'OPENIMAGEDENOISE'
     S.cycles.max_bounces = 4; S.cycles.diffuse_bounces = 2; S.cycles.glossy_bounces = 2
     S.cycles.transmission_bounces = 4; S.cycles.volume_bounces = 0; S.cycles.transparent_max_bounces = 4
-    S.cycles.volume_step_rate = 2.0
+    S.cycles.volume_step_rate = 4.0; S.cycles.volume_max_steps = 128
     S.render.use_persistent_data = True
     S.render.resolution_x, S.render.resolution_y = w, h
     S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Medium High Contrast'; S.view_settings.exposure = -0.9
@@ -49,7 +49,7 @@ def main():
         S.render.filepath = fp
         bpy.ops.render.render(write_still=True)
         done += 1
-        if done % 25 == 1:
+        if done % 25 == 1 or os.environ.get('VERBOSE'):
             el = time.time() - t0
             print('BLENDER %d/%d  %.1fs/Bild' % (i + 1, n, el / done), file=sys.stderr, flush=True)
 

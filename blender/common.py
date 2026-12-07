@@ -180,7 +180,7 @@ def fire_mat():
     mp = N.new('ShaderNodeMapping'); mp.name = 'map'; mp.inputs['Scale'].default_value = (5.0, 5.0, 1.8)
     L.new(tc.outputs['Generated'], mp.inputs['Vector'])
     ns = N.new('ShaderNodeTexNoise'); ns.name = 'noise'; ns.noise_dimensions = '4D'
-    ns.inputs['Scale'].default_value = 1.6; ns.inputs['Detail'].default_value = 8; ns.inputs['Roughness'].default_value = .6; ns.inputs['Distortion'].default_value = 1.2
+    ns.inputs['Scale'].default_value = 1.6; ns.inputs['Detail'].default_value = 3; ns.inputs['Roughness'].default_value = .6; ns.inputs['Distortion'].default_value = 1.2
     L.new(mp.outputs['Vector'], ns.inputs['Vector'])
     nn = N.new('ShaderNodeMapRange'); nn.inputs['From Min'].default_value = .38; nn.inputs['From Max'].default_value = .66
     L.new(ns.outputs['Fac'], nn.inputs['Value'])
@@ -209,13 +209,14 @@ def smoke_mat():
     mp = N.new('ShaderNodeMapping'); mp.name = 'map'; mp.inputs['Scale'].default_value = (2, 1.6, 1.4)
     L.new(tc.outputs['Generated'], mp.inputs['Vector'])
     ns = N.new('ShaderNodeTexNoise'); ns.name = 'noise'; ns.noise_dimensions = '4D'
-    ns.inputs['Scale'].default_value = 2.5; ns.inputs['Detail'].default_value = 5
+    ns.inputs['Scale'].default_value = 2.5; ns.inputs['Detail'].default_value = 2
     L.new(mp.outputs['Vector'], ns.inputs['Vector'])
     nr = N.new('ShaderNodeMapRange'); nr.inputs['From Min'].default_value = .42; nr.inputs['From Max'].default_value = .75
     L.new(ns.outputs['Fac'], nr.inputs['Value'])
     d = _math(N, 'MULTIPLY'); L.new(sh.outputs[0], d.inputs[0]); L.new(nr.outputs['Result'], d.inputs[1])
     dens = _math(N, 'MULTIPLY', None, 3.5, name='dens'); L.new(d.outputs[0], dens.inputs[0])
-    pv = N.new('ShaderNodeVolumePrincipled'); pv.inputs['Color'].default_value = (.16, .15, .15, 1)
+    # nur Absorption (kein Streulicht) – sieht bei dunklem Rauch fast gleich aus und ist viel schneller
+    pv = N.new('ShaderNodeVolumeAbsorption'); pv.inputs['Color'].default_value = (.12, .11, .11, 1)
     L.new(dens.outputs[0], pv.inputs['Density']); L.new(pv.outputs[0], N['Material Output'].inputs['Volume'])
     return m
 

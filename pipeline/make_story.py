@@ -664,11 +664,12 @@ def render(script, out_path):
         for i, b in enumerate(beats):
             end = beats[i + 1]["start"] if i + 1 < len(beats) else total + 1
             tl.append({"start": round(b["start"], 3), "end": round(end, 3), "shot": b.get("shot", "wide"),
-                       "ev": b.get("ev", {})})
+                       "ev": b.get("ev", {}), "w": b.get("w", {})})
         if script.get("hook") and script.get("hook_shot"):
             # Vorschaubild/Hook: eigene Einstellung (z. B. das Feuer), danach Beat 0
             tl[0]["start"] = 2.2
-            tl.insert(0, {"start": 0, "end": 2.2, "shot": script["hook_shot"], "ev": script.get("hook_ev", {})})
+            tl.insert(0, {"start": 0, "end": 2.2, "shot": script["hook_shot"], "ev": script.get("hook_ev", {}),
+                          "w": script.get("hook_w", {})})
         (tmp / "tl.json").write_text(json.dumps(tl))
         frames3d = tmp / "frames3d"
         if frames3d.exists():
