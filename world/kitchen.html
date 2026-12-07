@@ -3,21 +3,42 @@
 </head><body><script type="module">
 // Küche: Erdbeben (Wackeln, fallende Gläser, Tisch, Türrahmen) und Fettbrand (Pfanne, Feuer, Rauch, Deckel).
 // Ereignisse (ev im Beat): quake, under, run, turn, fire, smoke, scared, lid, water, sizzle
-import { THREE, setup, box, mesh, mat, put, makeGuy, makeFire, makeSmoke, timeline, shootCam, ease, clamp, lerp } from './common.js';
+import { THREE, setup, box, mesh, mat, put, makeGuy, makeFire, makeSmoke, timeline, shootCam, ease, clamp, lerp, woodTex, tileTex, speckleTex, plasterTex, texMat, blob } from './common.js';
 const { r, S, cam } = setup('#f3d9c4');
 const T = timeline();
 // Raum
-const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), mat('#c99a74')); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; S.add(floor);
-for (let i = -8; i < 9; i++) { const l = box(.03, .01, 40, '#b58763', .004); put(S, l, i * 1.1, .005, 0); }
-put(S, box(16, 8, .3, '#f6e7d8', .02), 0, 4, -3);
-const sideWall = put(S, box(.3, 8, 16, '#efd9c6', .02), -6, 4, 4);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), texMat(woodTex(8, 8), { roughness: .55 })); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; S.add(floor);
+const wallM = texMat(plasterTex(6, 3), { roughness: .95 });
+const back = put(S, box(16, 8, .3, '#ffffff', .02), 0, 4, -3); back.material = wallM;
+const sideWall = put(S, box(.3, 8, 16, '#ffffff', .02), -6, 4, 4); sideWall.material = texMat(plasterTex(6, 3, '#efd9c6'), { roughness: .95 });
+// Fliesenspiegel hinter Herd und Arbeitsfläche
+const tiles = put(S, new THREE.Mesh(new THREE.PlaneGeometry(8.2, 1.9), texMat(tileTex(10, 2.3, '#f7fbfb', '#cdd5d6'), { roughness: .25 })), 1, 2.95, -2.84); tiles.receiveShadow = true;
+// Hängeschränke
+[-1.2, 3.9].forEach(x => { put(S, box(2.4, 1.5, .8, '#e9f1ee', .06), x, 5.1, -2.55); put(S, box(.05, .5, .05, '#b9b2a6', .02), x + .5, 4.6, -2.12); });
+// Kühlschrank rechts
+put(S, box(1.7, 5, 1.7, '#e7ecef', .14), 5.9, 2.5, -2.0); put(S, box(.07, 1.2, .07, '#9aa3aa', .03), 5.2, 3.6, -1.1); put(S, box(.07, .8, .07, '#9aa3aa', .03), 5.2, 1.6, -1.1);
+put(S, box(1.66, .04, .04, '#c9d0d5', .01), 5.9, 2.6, -1.14);
+put(S, blob(2.4, 2.2, .35), 5.9, 0, -1.9);
+// Pflanze am Fenster
+const pot = put(S, mesh(new THREE.CylinderGeometry(.22, .17, .38, 20), '#d97b5b'), -4.2, 3.55, -2.6);
+for (let i = 0; i < 7; i++) { const lf = mesh(new THREE.SphereGeometry(.16, 12, 8), i % 2 ? '#4c9a5f' : '#5fb874'); lf.scale.set(.6, 1.6, .35);
+  lf.position.set(-4.2 + Math.sin(i * .9) * .16, 3.95 + (i % 3) * .08, -2.6 + Math.cos(i * .9) * .12); lf.rotation.set(Math.cos(i) * .5, i, Math.sin(i * .9) * .6); S.add(lf); }
+// Schneidebrett mit Pommes neben dem Herd
+put(S, box(1.1, .06, .7, '#d9a56f', .03), -0.6, 2.02, -1.8);
+for (let i = 0; i < 14; i++) { const f = box(.08, .07, .5, '#ffd46b', .02); f.position.set(-0.95 + (i % 7) * .1, 2.09 + Math.floor(i / 7) * .07, -1.8 + Math.sin(i) * .05); f.rotation.y = Math.sin(i * 1.7) * .15; S.add(f); }
 // Türrahmen links
 put(S, box(.5, 4.4, .22, '#ffffff', .06), -5.8, 2.2, 0.2); put(S, box(.5, 4.4, .22, '#ffffff', .06), -5.8, 2.2, 2.6);
 put(S, box(.5, .3, 2.6, '#ffffff', .06), -5.8, 4.3, 1.4); put(S, box(.1, 4.2, 2.2, '#f1c98f', .02), -5.86, 2.1, 1.4);
 // Fenster
-put(S, box(2.6, 2.2, .12, '#ffffff', .05), -2.6, 4.9, -2.8); put(S, box(2.3, 1.9, .1, '#9fd3ff', .03), -2.6, 4.9, -2.74); put(S, box(.08, 1.9, .12, '#ffffff', .02), -2.6, 4.9, -2.7);
+put(S, box(2.6, 2.2, .12, '#ffffff', .05), -2.6, 4.9, -2.8); { const c = document.createElement('canvas'); c.width = 256; c.height = 220; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 220); gr.addColorStop(0, '#7fc4f5'); gr.addColorStop(1, '#d8f0ff'); g.fillStyle = gr; g.fillRect(0, 0, 256, 220);
+  g.fillStyle = '#8fcf8a'; g.beginPath(); g.ellipse(70, 230, 170, 70, 0, 0, 7); g.fill(); g.fillStyle = '#6bb874'; g.beginPath(); g.ellipse(220, 240, 140, 80, 0, 0, 7); g.fill();
+  g.fillStyle = '#7a5236'; g.fillRect(186, 120, 10, 60); g.fillStyle = '#4f9a5a'; g.beginPath(); g.arc(191, 112, 34, 0, 7); g.fill();
+  g.fillStyle = 'rgba(255,255,255,.9)'; [[60, 50], [90, 46], [120, 52]].forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 18, 0, 7); g.fill(); });
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace;
+  put(S, new THREE.Mesh(new THREE.PlaneGeometry(2.3, 1.9), new THREE.MeshBasicMaterial({ map: tx })), -2.6, 4.9, -2.73); } put(S, box(.08, 1.9, .12, '#ffffff', .02), -2.6, 4.9, -2.7);
 // Küchenzeile
-put(S, box(8, 1.8, 1.6, '#5fa8a0'), 1, .9, -2); put(S, box(8.2, .18, 1.8, '#f4f1ea', .04), 1, 1.89, -1.95);
+put(S, box(8, 1.8, 1.6, '#5fa8a0'), 1, .9, -2); { const top = put(S, box(8.2, .18, 1.8, '#ffffff', .04), 1, 1.89, -1.95); top.material = texMat(speckleTex(4, 1), { roughness: .35 }); }
 for (let i = 0; i < 4; i++) put(S, box(.5, .06, .06, '#e9e2d6', .03), -1.6 + i * 2, 1.4, -1.18);
 put(S, box(2.2, .06, 1.3, '#2b2b33', .03), 1.4, 2.0, -1.95);
 const hotplate = put(S, mesh(new THREE.CircleGeometry(.55, 32), '#3a3a42', { emissive: '#ff3300', emissiveIntensity: 0 }), 1.4, 2.04, -1.85); hotplate.rotation.x = -Math.PI / 2;
@@ -29,9 +50,9 @@ const jars = ['#ffd166', '#ef476f', '#06d6a0', '#118ab2'].map((c, i) => { const 
 // Tisch + Stühle
 const table = new THREE.Group(); put(table, box(2.8, .16, 1.8, '#c98b5a', .05), 0, 1.9, 0);
 [[-1.1, -.6], [1.1, -.6], [-1.1, .6], [1.1, .6]].forEach(([x, z]) => put(table, box(.14, 1.85, .14, '#b07a55', .05), x, .93, z));
-table.position.set(-2.4, 0, 1.4); S.add(table);
+table.position.set(-2.4, 0, 1.4); S.add(table); put(S, blob(3.6, 2.6, .3), -2.4, 0, 1.4);
 const chair = (x, z, ry) => { const c = new THREE.Group(); put(c, box(.8, .1, .8, '#e07a5f', .04), 0, 1, 0); put(c, box(.8, .9, .1, '#e07a5f', .04), 0, 1.45, -.35);
-  [[-.33, -.33], [.33, -.33], [-.33, .33], [.33, .33]].forEach(([a, b]) => put(c, box(.08, 1, .08, '#b05a40', .03), a, .5, b)); c.position.set(x, 0, z); c.rotation.y = ry; S.add(c); return c; };
+  [[-.33, -.33], [.33, -.33], [-.33, .33], [.33, .33]].forEach(([a, b]) => put(c, box(.08, 1, .08, '#b05a40', .03), a, .5, b)); c.position.set(x, 0, z); c.rotation.y = ry; S.add(c); put(S, blob(1.2, 1.2, .3), x, 0, z); return c; };
 chair(-4.1, 1.4, Math.PI / 2); chair(-.7, 1.4, -Math.PI / 2);
 // Hängelampe über dem Tisch
 const lamp = new THREE.Group(); lamp.position.set(-2.4, 8.2, 1.4); S.add(lamp);
