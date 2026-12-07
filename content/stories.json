@@ -2612,7 +2612,11 @@
     "say": "Teil vier: Ein starkes Erdbeben, du bist in der Küche. Was machst du?",
     "scene": "room",
     "cards": "beben",
-    "tag": "AUFLÖSUNG TEIL 4"
+    "tag": "AUFLÖSUNG TEIL 4",
+    "shot": "wide",
+    "ev": {
+     "quake": 0
+    }
    },
    {
     "say": "Richtig ist Antwort C: unter einen stabilen Tisch und festhalten.",
@@ -2623,7 +2627,12 @@
     "hot": [
      "c:",
      "tisch"
-    ]
+    ],
+    "shot": "table",
+    "ev": {
+     "under": 0,
+     "quake": 0
+    }
    },
    {
     "say": "Der Türrahmen ist ein alter Mythos. Er schützt dich nicht vor herabfallenden Sachen.",
@@ -2647,7 +2656,9 @@
     "hot": [
      "mythos."
     ],
-    "hot_red": true
+    "hot_red": true,
+    "shot": "door",
+    "ev": {}
    },
    {
     "say": "Bei Erdbeben verletzen sich die meisten Menschen durch herabfallende Dinge: Lampen, Regale, Glas.",
@@ -2670,7 +2681,11 @@
     ],
     "hot": [
      "herabfallende"
-    ]
+    ],
+    "shot": "shelf",
+    "ev": {
+     "quake": 0
+    }
    },
    {
     "say": "Genau davor schützt dich der Tisch. Und halt ihn gut fest, denn er kann beim Beben wandern.",
@@ -2687,7 +2702,12 @@
     "hot": [
      "tisch.",
      "fest,"
-    ]
+    ],
+    "shot": "table",
+    "ev": {
+     "under": 0,
+     "quake": 0
+    }
    },
    {
     "say": "Und wer losrennt, kann bei starkem Beben leicht stürzen.",
@@ -2703,7 +2723,12 @@
     ],
     "hot": [
      "stürzen."
-    ]
+    ],
+    "shot": "run",
+    "ev": {
+     "run": 0,
+     "quake": 0
+    }
    },
    {
     "say": "Die Regel heißt deshalb: Runter, in Deckung, festhalten. Bis das Beben vorbei ist.",
@@ -2722,7 +2747,11 @@
      "runter,",
      "deckung,",
      "festhalten."
-    ]
+    ],
+    "shot": "table",
+    "ev": {
+     "under": 0
+    }
    },
    {
     "say": "Neue Situation.",
@@ -2742,7 +2771,9 @@
       320,
       "pop"
      ]
-    ]
+    ],
+    "shot": "wide",
+    "ev": {}
    },
    {
     "say": "Du willst Pommes machen. Das Öl in der Pfanne ist richtig heiß.",
@@ -2762,7 +2793,11 @@
       240,
       "pop"
      ]
-    ]
+    ],
+    "shot": "stove",
+    "ev": {
+     "sizzle": 0
+    }
    },
    {
     "say": "Du drehst dich nur kurz um. Und plötzlich: Flammen!",
@@ -2787,7 +2822,14 @@
     "hot": [
      "flammen!"
     ],
-    "hot_red": true
+    "hot_red": true,
+    "shot": "guy",
+    "ev": {
+     "turn": 0,
+     "fire": 1.6,
+     "scared": 1.6,
+     "sizzle": 0
+    }
    },
    {
     "say": "Die Flammen schlagen schon fast bis zur Dunstabzugshaube.",
@@ -2810,7 +2852,12 @@
     ],
     "hot": [
      "dunstabzugshaube."
-    ]
+    ],
+    "shot": "hood",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "say": "Der Rauch wird dicker und es wird richtig heiß in der Küche.",
@@ -2826,7 +2873,12 @@
     ],
     "hot": [
      "heiß"
-    ]
+    ],
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "say": "Du hast nur Sekunden. Was machst du?",
@@ -2842,30 +2894,56 @@
     ],
     "hot": [
      "sekunden."
-    ]
+    ],
+    "shot": "guy",
+    "ev": {
+     "fire": 0,
+     "smoke": 0,
+     "scared": 0
+    }
    },
    {
     "say": "Antwort A: Du kippst schnell ein Glas Wasser drüber.",
     "scene": "room",
     "cards": "fett",
-    "card_in": 1
+    "card_in": 1,
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "say": "Antwort B: Du schaltest den Herd aus und legst einen Metalldeckel drauf.",
     "scene": "room",
     "cards": "fett",
-    "card_in": 2
+    "card_in": 2,
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "say": "Oder Antwort C: Du trägst die Pfanne schnell zur Spüle.",
     "scene": "room",
     "cards": "fett",
-    "card_in": 3
+    "card_in": 3,
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "countdown": true,
     "scene": "room",
-    "cards": "fett"
+    "cards": "fett",
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    },
    {
     "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 6. Folg mir, damit du sie nicht verpasst.",
@@ -2875,9 +2953,20 @@
     "hot": [
      "kommentare.",
      "folg"
-    ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
    }
   ],
-  "hook_emoji": "🔥"
+  "hook_emoji": "🔥",
+  "world": "kitchen.html",
+  "hook_shot": "stove",
+  "hook_ev": {
+   "fire": 0,
+   "smoke": 0
+  }
  }
 ]

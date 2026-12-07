@@ -73,3 +73,12 @@ Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterfü
 - Teil 1 (Flugzeug) 228 Aufrufe / 5 Likes, Knaller Erde 217 / 5.
 - Folge: mehr Alltagsnähe (eigene Küche, eigener Körper) statt Weltall/Katastrophe.
   Teil 5 = Fettbrand, Knaller 11.12. = Schlafentzug.
+
+## 3D-Welten (neu, ab Teil 5)
+- `world/<welt>.html` (three.js, lokal in `world/lib`, MIT) wird von `world/shoot.js` headless gerendert
+  (Chromium + Software-WebGL, ca. 0,5 s pro Bild, ca. 20–30 min pro Video).
+- Script-Felder: `world` ("kitchen.html"), `hook_shot`/`hook_ev` (Einstellung für Sekunde 0–2,2 = Vorschaubild).
+  Je Beat: `shot` (Kameraeinstellung der Welt) und `ev` ({Ereignis: Start-Versatz | [Start, Ende]}).
+- Küche: Shots wide, table, door, shelf, stove, hood, guy, run. Ereignisse quake, under, run, turn,
+  sizzle, fire, smoke, scared, lid, water.
+- Texte, Karten, Countdown, Untertitel kommen weiter aus `make_story.py` als Ebene darüber.

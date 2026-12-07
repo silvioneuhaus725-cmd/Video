@@ -657,6 +657,26 @@ def render(script, out_path):
                 c["beat"] = b
                 caps.append(c)
 
+    world = script.get("world")            # z. B. "kitchen.html" -> 3D-Welt als Hintergrund
+    frames3d = None
+    if world:
+        tl = []
+        for i, b in enumerate(beats):
+            end = beats[i + 1]["start"] if i + 1 < len(beats) else total + 1
+            tl.append({"start": round(b["start"], 3), "end": round(end, 3), "shot": b.get("shot", "wide"),
+                       "ev": b.get("ev", {})})
+        if script.get("hook") and script.get("hook_shot"):
+            # Vorschaubild/Hook: eigene Einstellung (z. B. das Feuer), danach Beat 0
+            tl[0]["start"] = 2.2
+            tl.insert(0, {"start": 0, "end": 2.2, "shot": script["hook_shot"], "ev": script.get("hook_ev", {})})
+        (tmp / "tl.json").write_text(json.dumps(tl))
+        frames3d = tmp / "frames3d"
+        if frames3d.exists():
+            for f in frames3d.glob("*.jpg"):
+                f.unlink()
+        subprocess.run(["node", str(ROOT / "world" / "shoot.js"), world, str(tmp / "tl.json"), str(FPS),
+                        f"{total:.3f}", str(frames3d)], check=True)
+
     proc = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "21",
@@ -689,20 +709,32 @@ def render(script, out_path):
         cy = (SH - ch) / 2 + sy
         cx = int(np.clip(cx, 0, SW - cw))
         cy = int(np.clip(cy, 0, SH - ch))
-        scene = scene_np(b.get("scene", "quiz"), bool(quiz))
-        crop = scene[cy:cy + ch, cx:cx + cw]
-        frame = Image.fromarray(crop).resize((W, H), Image.BILINEAR).convert("RGBA")
+        if frames3d is not None:
+            fp = frames3d / f"{min(fi, nframes - 1):05d}.jpg"
+            img = Image.open(fp).convert("RGB")
+            z3 = 1.0 + 0.05 * (1 - ease_out(lt / 0.35))          # kleiner Zoom-Punch beim Schnitt
+            cw3, ch3 = int(W / z3), int(H / z3)
+            x3, y3 = (W - cw3) // 2, (H - ch3) // 2
+            img = img.crop((x3, y3, x3 + cw3, y3 + ch3)).resize((W, H), Image.BILINEAR)
+            if quiz and not (hook and t < 2.2):
+                img = Image.fromarray((np.asarray(img) * 0.45).astype(np.uint8))
+            frame = img.convert("RGBA")
+        else:
+            scene = scene_np(b.get("scene", "quiz"), bool(quiz))
+            crop = scene[cy:cy + ch, cx:cx + cw]
+            frame = Image.fromarray(crop).resize((W, H), Image.BILINEAR).convert("RGBA")
 
         hook_on = bool(hook) and t < 2.2
-        draw_particles(frame, b.get("scene", "quiz"), t, bool(quiz))
+        if frames3d is None:
+            draw_particles(frame, b.get("scene", "quiz"), t, bool(quiz))
         # --- Großes Hook-Emoji (nur wenn der erste Beat keine eigenen Darsteller zeigt)
-        if hook_on and (quiz or not b.get("actors")) and hook_emoji:
+        if hook_on and (quiz or not b.get("actors")) and hook_emoji and frames3d is None:
             hs = 1 + 0.05 * math.sin(t * 8)
             gcol = (255, 90, 40) if b.get("scene") == "danger" else (255, 220, 120)
             paste_center(frame, glow_sprite(420, gcol), W // 2 - 20, 1150, hs)
             paste_center(frame, emoji_sized(hook_emoji, 520), W // 2 - 20, 1130, hs * (0.88 + 0.12 * spring(t / 0.35)))
         # --- Darsteller
-        if not quiz:
+        if not quiz and (frames3d is None or b.get("actors3d")):
             for ai, a in enumerate(b.get("actors", [])):
                 ch_, x, y, size = a[0], a[1], a[2], int(a[3] * 1.15)
                 anim = a[4] if len(a) > 4 else "pop"

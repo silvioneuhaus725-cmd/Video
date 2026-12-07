@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}</script>
+</head><body><script type="module">
+// Küche: Erdbeben (Wackeln, fallende Gläser, Tisch, Türrahmen) und Fettbrand (Pfanne, Feuer, Rauch, Deckel).
+// Ereignisse (ev im Beat): quake, under, run, turn, fire, smoke, scared, lid, water, sizzle
+import { THREE, setup, box, mesh, mat, put, makeGuy, makeFire, makeSmoke, timeline, shootCam, ease, clamp, lerp } from './common.js';
+const { r, S, cam } = setup('#f3d9c4');
+const T = timeline();
+// Raum
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), mat('#c99a74')); floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; S.add(floor);
+for (let i = -8; i < 9; i++) { const l = box(.03, .01, 40, '#b58763', .004); put(S, l, i * 1.1, .005, 0); }
+put(S, box(16, 8, .3, '#f6e7d8', .02), 0, 4, -3);
+const sideWall = put(S, box(.3, 8, 16, '#efd9c6', .02), -6, 4, 4);
+// Türrahmen links
+put(S, box(.5, 4.4, .22, '#ffffff', .06), -5.8, 2.2, 0.2); put(S, box(.5, 4.4, .22, '#ffffff', .06), -5.8, 2.2, 2.6);
+put(S, box(.5, .3, 2.6, '#ffffff', .06), -5.8, 4.3, 1.4); put(S, box(.1, 4.2, 2.2, '#f1c98f', .02), -5.86, 2.1, 1.4);
+// Fenster
+put(S, box(2.6, 2.2, .12, '#ffffff', .05), -2.6, 4.9, -2.8); put(S, box(2.3, 1.9, .1, '#9fd3ff', .03), -2.6, 4.9, -2.74); put(S, box(.08, 1.9, .12, '#ffffff', .02), -2.6, 4.9, -2.7);
+// Küchenzeile
+put(S, box(8, 1.8, 1.6, '#5fa8a0'), 1, .9, -2); put(S, box(8.2, .18, 1.8, '#f4f1ea', .04), 1, 1.89, -1.95);
+for (let i = 0; i < 4; i++) put(S, box(.5, .06, .06, '#e9e2d6', .03), -1.6 + i * 2, 1.4, -1.18);
+put(S, box(2.2, .06, 1.3, '#2b2b33', .03), 1.4, 2.0, -1.95);
+const hotplate = put(S, mesh(new THREE.CircleGeometry(.55, 32), '#3a3a42', { emissive: '#ff3300', emissiveIntensity: 0 }), 1.4, 2.04, -1.85); hotplate.rotation.x = -Math.PI / 2;
+// Dunstabzug
+put(S, box(2.4, .5, 1.4, '#d9dde3', .08), 1.4, 4.6, -2.1); put(S, box(.8, 1.8, .8, '#cfd4da', .08), 1.4, 5.7, -2.4);
+// Regal + Gläser
+put(S, box(2.8, .12, .6, '#b07a55', .03), -2.6, 3.3, -2.6);
+const jars = ['#ffd166', '#ef476f', '#06d6a0', '#118ab2'].map((c, i) => { const j = mesh(new THREE.CylinderGeometry(.18, .18, .45, 24), c, { roughness: .35 }); put(S, j, -3.6 + i * .65, 3.6, -2.6); j.userData.x0 = j.position.x; return j; });
+// Tisch + Stühle
+const table = new THREE.Group(); put(table, box(2.8, .16, 1.8, '#c98b5a', .05), 0, 1.9, 0);
+[[-1.1, -.6], [1.1, -.6], [-1.1, .6], [1.1, .6]].forEach(([x, z]) => put(table, box(.14, 1.85, .14, '#b07a55', .05), x, .93, z));
+table.position.set(-2.4, 0, 1.4); S.add(table);
+const chair = (x, z, ry) => { const c = new THREE.Group(); put(c, box(.8, .1, .8, '#e07a5f', .04), 0, 1, 0); put(c, box(.8, .9, .1, '#e07a5f', .04), 0, 1.45, -.35);
+  [[-.33, -.33], [.33, -.33], [-.33, .33], [.33, .33]].forEach(([a, b]) => put(c, box(.08, 1, .08, '#b05a40', .03), a, .5, b)); c.position.set(x, 0, z); c.rotation.y = ry; S.add(c); return c; };
+chair(-4.1, 1.4, Math.PI / 2); chair(-.7, 1.4, -Math.PI / 2);
+// Hängelampe über dem Tisch
+const lamp = new THREE.Group(); lamp.position.set(-2.4, 8.2, 1.4); S.add(lamp);
+put(lamp, mesh(new THREE.CylinderGeometry(.02, .02, 3, 6), '#333'), 0, -1.5, 0);
+put(lamp, mesh(new THREE.ConeGeometry(.6, .5, 32, 1, true), '#ffd166', { side: THREE.DoubleSide }), 0, -3.2, 0);
+const bulb = put(lamp, mesh(new THREE.SphereGeometry(.15, 16, 12), '#fff7d6', { emissive: '#fff2c0', emissiveIntensity: 1.5 }), 0, -3.4, 0);
+// Pfanne mit Öl, Feuer, Rauch, Deckel
+const pan = new THREE.Group();
+const pbody = mesh(new THREE.CylinderGeometry(.62, .5, .18, 40, 1, true), '#3a3a44', { metalness: .5, roughness: .4, side: THREE.DoubleSide }); pan.add(pbody);
+const pb = mesh(new THREE.CircleGeometry(.5, 40), '#33333b'); pb.rotation.x = -Math.PI / 2; pb.position.y = -.09; pan.add(pb);
+const oil = mesh(new THREE.CircleGeometry(.56, 40), '#f2b632', { roughness: .15, metalness: .1, emissive: '#7a4a00', emissiveIntensity: .3 }); oil.rotation.x = -Math.PI / 2; oil.position.y = -.02; pan.add(oil);
+const handle = mesh(new THREE.CapsuleGeometry(.07, .9, 4, 12), '#2b2b33'); handle.rotation.z = Math.PI / 2; handle.position.set(1.05, .02, 0); pan.add(handle);
+pan.position.set(1.4, 2.13, -1.8); S.add(pan);
+const fire = makeFire(); pan.add(fire);
+const smoke = makeSmoke(); smoke.position.set(1.4, 3, -1.8); S.add(smoke);
+const lid = new THREE.Group(); put(lid, mesh(new THREE.SphereGeometry(.68, 32, 12, 0, Math.PI * 2, 0, Math.PI / 5), '#b8bec6', { metalness: .7, roughness: .3 }), 0, -.5, 0);
+put(lid, mesh(new THREE.SphereGeometry(.1, 16, 12), '#2b2b33'), 0, .06, 0); S.add(lid);
+// Wassertropfen-Explosion (Antwort A)
+const drops = []; for (let i = 0; i < 40; i++) { const d = mesh(new THREE.SphereGeometry(.07 + Math.random() * .06, 10, 8), '#ffb347', { emissive: '#ff6a00', emissiveIntensity: 1.2 }); d.userData = { v: [(Math.random() - .5) * 5, 3 + Math.random() * 4, (Math.random() - .2) * 4] }; S.add(d); drops.push(d); }
+// Figur
+const guy = makeGuy(); S.add(guy);
+
+const shots = {
+  wide: { from: [0.4, 4.7, 13.5], to: [0.1, 4.4, 12], look: [-0.4, 2.5, -0.5] },
+  table: { from: [-1.2, 2.1, 8.4], to: [-1.6, 2.0, 7.4], look: [-2.4, 1.3, 1.4] },
+  door: { from: [-1.6, 3.2, 6.5], to: [-2.2, 3.0, 5.6], look: [-5.8, 2.3, 1.4] },
+  shelf: { from: [-1.0, 4.3, 5.2], to: [-1.5, 4.0, 4.2], look: [-2.6, 3.0, -2.4] },
+  stove: { from: [2.2, 3.8, 4.6], to: [1.9, 3.5, 3.6], look: [1.3, 2.5, -1.8] },
+  hood: { from: [1.4, 3.2, 5.6], to: [1.4, 3.7, 4.8], look: [1.4, 3.7, -2] },
+  guy: { from: [0.9, 3.1, 3.8], to: [0.6, 3.0, 3.2], look: [-0.4, 2.6, -0.3] },
+  run: { from: [0.5, 3.4, 9], to: [-0.5, 3.2, 8.2], look: [-3.5, 1.4, 1.0] },
+};
+
+window.setTimeline = tl => T.set(tl);
+window.renderFrame = t => {
+  const b = T.beat(t);
+  const quake = T.k('quake', t, .2), under = T.k('under', t, .5), run = T.k('run', t, .1);
+  const fk = T.k('fire', t, .35), lidk = T.k('lid', t, .5), sm = T.k('smoke', t, 1.0), sc = T.k('scared', t, .25), turn = T.k('turn', t, .5);
+  const sh = quake * .09;
+  shootCam(cam, shots, b, t, sh);
+  // Erdbeben: Lampe schwingt, Gläser fallen
+  lamp.rotation.z = Math.sin(t * 5) * .35 * quake; lamp.rotation.x = Math.cos(t * 4.3) * .2 * quake;
+  const qs = T.since('quake', t);
+  jars.forEach((j, i) => { const ft = qs - .5 - i * .25; if (qs >= 0 && ft > 0) { const y = 3.6 - 9.8 * ft * ft / 2; j.position.y = Math.max(.25, y); j.position.z = -2.6 + Math.min(ft, .5) * 2.2; j.rotation.x = Math.min(ft * 6, Math.PI / 2); }
+    else { j.position.set(j.userData.x0 + Math.sin(t * 30 + i) * .03 * quake, 3.6, -2.6); j.rotation.x = 0; } });
+  // Fettbrand
+  hotplate.material.emissiveIntensity = T.k('sizzle', t, 1) * .6 + fk * .6;
+  oil.material.emissiveIntensity = .3 + T.k('sizzle', t, 1) * .4 + .1 * Math.sin(t * 13);
+  const fireK = fk * (1 - lidk * .98);
+  fire.update(t, fireK); smoke.update(t, Math.max(sm, fk * .4) * (1 - lidk * .6));
+  lid.visible = lidk > .01; lid.position.set(1.4, 2.3 + (1 - lidk) * 1.4, -1.8 + (1 - lidk) * .8);
+  const ws = T.since('water', t); drops.forEach(d => { d.visible = ws >= 0 && ws < 1.4; if (d.visible) { const u = d.userData.v; d.position.set(1.4 + u[0] * ws, 2.3 + u[1] * ws - 4.9 * ws * ws, -1.8 + u[2] * ws); } });
+  if (ws >= 0 && ws < 1.4) fire.update(t, Math.min(2.2, fireK + 1.6 * Math.sin(Math.min(ws, 1) * Math.PI)));
+  // Figur: an der Tafel/unter dem Tisch, rennend, am Herd
+  if (T.on('under', t)) { guy.position.set(-2.4, 0, 1.35); guy.rotation.y = 0; guy.pose(t, { duck: under, hold: under, scared: quake * .6 }); }
+  else if (T.on('run', t)) { const rs = T.since('run', t); const x = -0.5 - Math.min(rs, 1.4) * 2.6; guy.position.set(x, 0, 2.8); guy.rotation.y = -Math.PI / 2;
+    const fall = ease((rs - 1.4) / .35); guy.rotation.z = fall * 1.35; guy.position.y = fall * .4; guy.pose(t, { run: 1 - fall, scared: Math.max(.6, fall) }); }
+  else { guy.position.set(-0.4, 0, -0.3); guy.rotation.z = 0; guy.rotation.y = lerp(.35, -2.3, turn) + sc * .4 * (1 - turn);
+    guy.pose(t, { scared: Math.max(sc, quake * .7), look: turn ? 0 : 0 }); }
+  r.render(S, cam);
+};
+window.ready = true;
+</script></body></html>
