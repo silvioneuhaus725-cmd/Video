@@ -46,9 +46,11 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 | 2 | Rippströmung | B (parallel zum Strand) | NOAA / National Weather Service |
 | 3 | Grizzly greift an | C (flach auf den Bauch, Hände in den Nacken; Schwarzbär: wehren) | US National Park Service |
 | 4 | Erdbeben in der Küche | C (unter stabilen Tisch, festhalten; Türrahmen ist ein Mythos, nicht rausrennen) | Great ShakeOut / USGS |
+| 5 | Fettbrand in der Pfanne | B (Herd aus, Metalldeckel drauf, abkühlen lassen; nie Wasser) | Bayerisches Innenministerium / Feuerwehr |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
-9.12 Knaller Sonne, 10.12 Teil 4. Nächstes: 11.12 Knaller (z. B. Mond verschwindet), 12.12 Teil 5 (Auflösung Erdbeben + neue Situation).
+9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
+Nächstes: 13.12 Knaller (Alltag/Körper), 14.12 Teil 6 (Auflösung Fettbrand + neue Situation).
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
@@ -58,3 +60,10 @@ Sturz in ein Schwarzes Loch, 11 Tage ohne Schlaf.
 ## Auswertung
 Wöchentlich: Metricool `getAnalyticsDataByMetrics` (TKPO02, 05, 06, 07, 08, 09, 10, 15) und die
 Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterführen.
+
+### Woche 30.11.–07.12.
+- Fast jedes Video landet bei ca. 220–300 Aufrufen, 0 Kommentare, 0 Shares.
+- Bestes Video: Rauchmelder (Alltag) 701 Aufrufe, 48 Likes; Flamingo 444.
+- Teil 1 (Flugzeug) 228 Aufrufe / 5 Likes, Knaller Erde 217 / 5.
+- Folge: mehr Alltagsnähe (eigene Küche, eigener Körper) statt Weltall/Katastrophe.
+  Teil 5 = Fettbrand, Knaller 11.12. = Schlafentzug.

@@ -2275,5 +2275,544 @@
     ]
    }
   ]
+ },
+ {
+  "id": "knaller-schlaf",
+  "format": "knaller",
+  "hook": [
+   "Du schläfst",
+   "nicht mehr.",
+   "Was passiert?"
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn du einfach nicht mehr schläfst?",
+    "scene": "room",
+    "actors": [
+     [
+      "😳",
+      520,
+      1080,
+      380,
+      "pulse"
+     ]
+    ]
+   },
+   {
+    "say": "Stunde 17. Du fühlst dich noch okay. Aber dein Gehirn ist es nicht.",
+    "scene": "room",
+    "tag": "STUNDE 17",
+    "actors": [
+     [
+      "🧠",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "gehirn"
+    ]
+   },
+   {
+    "say": "Laut der US-Arbeitsschutzbehörde reagierst du jetzt ungefähr so wie mit null Komma fünf Promille.",
+    "scene": "room",
+    "boom": true,
+    "big": "0,5 ‰",
+    "sub": "ohne einen Schluck",
+    "actors": [
+     [
+      "🍺",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "null",
+     "komma",
+     "fünf",
+     "promille."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Stunde 24. Jetzt ist es schon so viel wie ein Promille.",
+    "scene": "danger",
+    "boom": true,
+    "tag": "STUNDE 24",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "big": "1,0 ‰",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🥴",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "promille."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Dein Gehirn schaltet sich für Sekunden einfach ab. Sekundenschlaf.",
+    "scene": "danger",
+    "actors": [
+     [
+      "😴",
+      520,
+      1080,
+      340,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "sekundenschlaf."
+    ]
+   },
+   {
+    "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde 28 Meter blind.",
+    "scene": "storm",
+    "boom": true,
+    "big": "28 m",
+    "sub": "blind pro Sekunde",
+    "actors": [
+     [
+      "🚗",
+      520,
+      1080,
+      300,
+      "left"
+     ]
+    ],
+    "hot": [
+     "blind."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag drei. Dir wird übel und du vergisst ständig Dinge.",
+    "scene": "room",
+    "tag": "TAG 3",
+    "actors": [
+     [
+      "🤢",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "übel",
+     "vergisst"
+    ]
+   },
+   {
+    "say": "Genau das hat ein 17-jähriger Schüler aus den USA erlebt.",
+    "scene": "room",
+    "tag": "WAHRE GESCHICHTE",
+    "actors": [
+     [
+      "🧑‍🎓",
+      520,
+      1080,
+      320,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar 264 Stunden lang.",
+    "scene": "room",
+    "boom": true,
+    "big": "264 h",
+    "sub": "über 11 Tage wach",
+    "actors": [
+     [
+      "⏰",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "wach."
+    ]
+   },
+   {
+    "say": "Am Ende konnte er sich kaum konzentrieren, war gereizt und vergesslich.",
+    "scene": "danger",
+    "tag": "TAG 11",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "😵‍💫",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "konzentrieren,",
+     "gereizt"
+    ]
+   },
+   {
+    "say": "Und dann? Schlief er gut 14 Stunden am Stück.",
+    "scene": "room",
+    "big": "14 h",
+    "big_color": [
+     120,
+     200,
+     255
+    ],
+    "sub": "Schlaf am Stück",
+    "actors": [
+     [
+      "🛌",
+      520,
+      1080,
+      320,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "schlief"
+    ]
+   },
+   {
+    "say": "Trotzdem: Nachmachen ist gefährlich. Solche Rekorde werden heute nicht mehr anerkannt.",
+    "scene": "danger",
+    "tag": "ACHTUNG",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🚫",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "gefährlich."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Jahre später. Wer dauerhaft zu wenig schläft, hat ein höheres Risiko für Herzkrankheiten und Übergewicht.",
+    "scene": "room",
+    "tag": "JAHRE SPÄTER",
+    "actors": [
+     [
+      "❤️‍🩹",
+      520,
+      1080,
+      300,
+      "pulse"
+     ]
+    ],
+    "hot": [
+     "herzkrankheiten",
+     "übergewicht."
+    ]
+   },
+   {
+    "say": "Also: Schlaf ist kein Luxus. Er hält dein Gehirn am Laufen.",
+    "scene": "room",
+    "actors": [
+     [
+      "🛏️",
+      520,
+      1080,
+      320,
+      "float"
+     ]
+    ],
+    "hot": [
+     "luxus."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie lange warst du schon mal am Stück wach? Schreib es in die Kommentare!",
+    "scene": "room",
+    "big": "DEIN REKORD?",
+    "big_size": 120,
+    "actors": [
+     [
+      "🦉",
+      520,
+      1100,
+      300,
+      "float"
+     ]
+    ],
+    "hot": [
+     "kommentare!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-5-fettbrand",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 5,
+  "hook": [
+   "Teil 5:",
+   "Würdest du",
+   "das überleben?"
+  ],
+  "cards": {
+   "beben": [
+    "In den Türrahmen stellen",
+    "So schnell wie möglich raus",
+    "Unter einen stabilen Tisch, festhalten"
+   ],
+   "fett": [
+    "Ein Glas Wasser drüberkippen",
+    "Herd aus, Metalldeckel drauf",
+    "Pfanne schnell zur Spüle tragen"
+   ]
+  },
+  "beats": [
+   {
+    "say": "Teil vier: Ein starkes Erdbeben, du bist in der Küche. Was machst du?",
+    "scene": "room",
+    "cards": "beben",
+    "tag": "AUFLÖSUNG TEIL 4"
+   },
+   {
+    "say": "Richtig ist Antwort C: unter einen stabilen Tisch und festhalten.",
+    "scene": "room",
+    "cards": "beben",
+    "reveal": true,
+    "correct": 2,
+    "hot": [
+     "c:",
+     "tisch"
+    ]
+   },
+   {
+    "say": "Der Türrahmen ist ein alter Mythos. Er schützt dich nicht vor herabfallenden Sachen.",
+    "scene": "room",
+    "boom": true,
+    "big": "MYTHOS",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🚪",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "mythos."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und wer losrennt, kann bei starkem Beben leicht stürzen.",
+    "scene": "room",
+    "actors": [
+     [
+      "🏃",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "stürzen."
+    ]
+   },
+   {
+    "say": "Die Regel heißt deshalb: Runter, in Deckung, festhalten. Bis das Beben vorbei ist.",
+    "scene": "room",
+    "tag": "MERK DIR DAS",
+    "actors": [
+     [
+      "🛡️",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "runter,",
+     "deckung,",
+     "festhalten."
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "boom": true,
+    "tag": "TEIL 5",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🍳",
+      520,
+      1080,
+      320,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du willst Pommes machen. Das Öl in der Pfanne ist richtig heiß.",
+    "scene": "room",
+    "actors": [
+     [
+      "🍟",
+      420,
+      1080,
+      240,
+      "pop"
+     ],
+     [
+      "🍳",
+      660,
+      1120,
+      240,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du drehst dich nur kurz um. Und plötzlich: Flammen!",
+    "scene": "danger",
+    "boom": true,
+    "big": "FETTBRAND",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🔥",
+      520,
+      1080,
+      380,
+      "grow"
+     ]
+    ],
+    "hot": [
+     "flammen!"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die Flammen schlagen schon fast bis zur Dunstabzugshaube.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🔥",
+      400,
+      1050,
+      280,
+      "shake"
+     ],
+     [
+      "🔥",
+      640,
+      1000,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "dunstabzugshaube."
+    ]
+   },
+   {
+    "say": "Du hast nur Sekunden. Was machst du?",
+    "scene": "danger",
+    "actors": [
+     [
+      "😱",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "sekunden."
+    ]
+   },
+   {
+    "say": "Antwort A: Du kippst schnell ein Glas Wasser drüber.",
+    "scene": "room",
+    "cards": "fett",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Du schaltest den Herd aus und legst einen Metalldeckel drauf.",
+    "scene": "room",
+    "cards": "fett",
+    "card_in": 2
+   },
+   {
+    "say": "Oder Antwort C: Du trägst die Pfanne schnell zur Spüle.",
+    "scene": "room",
+    "cards": "fett",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "fett"
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 6. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "cards": "fett",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]
