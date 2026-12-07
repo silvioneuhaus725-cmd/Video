@@ -10,7 +10,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
   `https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/<id>.mp4`
 - Posting: 1–2 Posts pro Tag zwischen 18 und 21 Uhr; neue Formate um 20:00 (bzw. 20:30, wenn um
   18:30 schon ein Alltag-Video liegt). Nächster Überleben-Teil 1–2 Tage nach dem vorherigen.
-- tiktokData: privacyOption PUBLIC_TO_EVERYONE, **isAigc true** (immer als KI markieren).
+- tiktokData: privacyOption PUBLIC_TO_EVERYONE, **isAigc true** (immer als KI markieren), `title` = Beschreibung (Pflicht).
 - Beschreibung: Frage + 1 Satz + Frage an die Zuschauer + 3–5 genaue Hashtags, **kein #fyp**.
 
 ## Regeln des Besitzers
