@@ -2385,7 +2385,7 @@
     ]
    },
    {
-    "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde achtundzwanzig Meter blind.",
+    "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde 28 Meter blind.",
     "scene": "storm",
     "boom": true,
     "big": "28 m",
@@ -2402,7 +2402,10 @@
     "hot": [
      "blind."
     ],
-    "hot_red": true
+    "hot_red": true,
+    "tts": {
+     "28 Meter": "achtundzwanzig Meter"
+    }
    },
    {
     "say": "Tag drei. Dir wird übel und du vergisst ständig Dinge.",
@@ -2437,7 +2440,7 @@
     ]
    },
    {
-    "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar zweihundertvierundsechzig Stunden lang.",
+    "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar 264 Stunden lang.",
     "scene": "room",
     "boom": true,
     "big": "264 h",
@@ -2453,7 +2456,10 @@
     ],
     "hot": [
      "wach."
-    ]
+    ],
+    "tts": {
+     "264 Stunden": "zweihundertvierundsechzig Stunden"
+    }
    },
    {
     "say": "Am Ende konnte er sich kaum konzentrieren, war gereizt und vergesslich.",

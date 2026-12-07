@@ -418,6 +418,8 @@ def build_timeline(script, tmp):
             t = b["end"] + 0.15
         else:
             spoken = spoken_text(b["say"])
+            for k, v in b.get("tts", {}).items():   # nur gesprochen, Untertitel behalten Ziffern
+                spoken = spoken.replace(k, v)
             audio = tts(spoken, tmp / f"b{i:02d}.wav")
             words = b["say"].split()
             times = word_times(audio, words)

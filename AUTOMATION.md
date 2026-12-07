@@ -28,7 +28,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
   kommt in Teil N+1. Folg mir, damit du sie nicht verpasst.“
 - Beat-Felder: `say`, `scene` (sky, sea, storm, cabin, underwater, beach, forest, space, earth, danger, quiz),
   `actors` [[emoji, x, y, size, anim]], `big`/`sub`/`big_color`/`big_size`, `tag`/`tag_bg`, `boom`, `hot`,
-  `hot_red`, `cards`/`card_in`/`reveal`/`correct`/`cta`, `countdown`.
+  `hot_red`, `tts` ({"28 Meter": "achtundzwanzig Meter"}, nur Stimme), `cards`/`card_in`/`reveal`/`correct`/`cta`, `countdown`.
 - Wichtiges nicht ganz oben (TikTok-Leiste, y < 250) und nicht unten rechts (Buttons).
 
 ## Ablauf pro Video
