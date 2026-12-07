@@ -2385,7 +2385,7 @@
     ]
    },
    {
-    "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde 28 Meter blind.",
+    "say": "Bei Tempo 100 fährst du in einer einzigen Sekunde achtundzwanzig Meter blind.",
     "scene": "storm",
     "boom": true,
     "big": "28 m",
@@ -2437,7 +2437,7 @@
     ]
    },
    {
-    "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar 264 Stunden lang.",
+    "say": "Zum Jahreswechsel 1963 auf 1964 blieb er für ein Schulprojekt wach. Und zwar zweihundertvierundsechzig Stunden lang.",
     "scene": "room",
     "boom": true,
     "big": "264 h",
@@ -2642,6 +2642,46 @@
     "hot_red": true
    },
    {
+    "say": "Bei Erdbeben verletzen sich die meisten Menschen durch herabfallende Dinge: Lampen, Regale, Glas.",
+    "scene": "room",
+    "actors": [
+     [
+      "💡",
+      400,
+      1000,
+      220,
+      "fall"
+     ],
+     [
+      "🪟",
+      660,
+      1080,
+      220,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "herabfallende"
+    ]
+   },
+   {
+    "say": "Genau davor schützt dich der Tisch. Und halt ihn gut fest, denn er kann beim Beben wandern.",
+    "scene": "room",
+    "actors": [
+     [
+      "🛡️",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "tisch.",
+     "fest,"
+    ]
+   },
+   {
     "say": "Und wer losrennt, kann bei starkem Beben leicht stürzen.",
     "scene": "room",
     "actors": [
@@ -2762,6 +2802,22 @@
     ],
     "hot": [
      "dunstabzugshaube."
+    ]
+   },
+   {
+    "say": "Der Rauch wird dicker und es wird richtig heiß in der Küche.",
+    "scene": "danger",
+    "actors": [
+     [
+      "💨",
+      520,
+      1080,
+      320,
+      "rise"
+     ]
+    ],
+    "hot": [
+     "heiß"
     ]
    },
    {
