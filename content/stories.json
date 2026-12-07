@@ -617,9 +617,9 @@
   "header": "WÜRDEST DU DAS ÜBERLEBEN?",
   "part": 3,
   "hook": [
-   "Teil 3:",
-   "Würdest du",
-   "das überleben?"
+   "Teil 3: GRIZZLY!",
+   "Er rennt auf",
+   "dich zu."
   ],
   "cards": {
    "strom": [
@@ -891,7 +891,8 @@
      "folg"
     ]
    }
-  ]
+  ],
+  "hook_emoji": "🐻"
  },
  {
   "id": "knaller-erde-stopp",
@@ -1305,9 +1306,9 @@
   "header": "WÜRDEST DU DAS ÜBERLEBEN?",
   "part": 4,
   "hook": [
-   "Teil 4:",
-   "Würdest du",
-   "das überleben?"
+   "Teil 4: ERDBEBEN!",
+   "Wohin rettest",
+   "du dich?"
   ],
   "cards": {
    "baer": [
@@ -1594,7 +1595,8 @@
      "folg"
     ]
    }
-  ]
+  ],
+  "hook_emoji": "😱"
  },
  {
   "id": "knaller-weltall",
@@ -1954,7 +1956,7 @@
   "format": "knaller",
   "hook": [
    "Die Sonne",
-   "verschwindet.",
+   "ist plötzlich weg.",
    "Was passiert?"
   ],
   "beats": [
@@ -2280,8 +2282,8 @@
   "id": "knaller-schlaf",
   "format": "knaller",
   "hook": [
-   "Du schläfst",
-   "nicht mehr.",
+   "11 Tage",
+   "ohne Schlaf.",
    "Was passiert?"
   ],
   "beats": [
@@ -2589,9 +2591,9 @@
   "header": "WÜRDEST DU DAS ÜBERLEBEN?",
   "part": 5,
   "hook": [
-   "Teil 5:",
-   "Würdest du",
-   "das überleben?"
+   "Teil 5: FETTBRAND!",
+   "Ein falscher Griff",
+   "und es knallt."
   ],
   "cards": {
    "beben": [
@@ -2875,6 +2877,7 @@
      "folg"
     ]
    }
-  ]
+  ],
+  "hook_emoji": "🔥"
  }
 ]

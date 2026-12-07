@@ -29,6 +29,12 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 - Beat-Felder: `say`, `scene` (sky, sea, storm, cabin, underwater, beach, forest, space, earth, danger, quiz),
   `actors` [[emoji, x, y, size, anim]], `big`/`sub`/`big_color`/`big_size`, `tag`/`tag_bg`, `boom`, `hot`,
   `hot_red`, `tts` ({"28 Meter": "achtundzwanzig Meter"}, nur Stimme), `cards`/`card_in`/`reveal`/`correct`/`cta`, `countdown`.
+- Script-Felder: `hook` (3 Zeilen, Sekunde 0, wird automatisch auf Breite skaliert), `hook_emoji`
+  (großes 3D-Emoji im Hook; sonst erstes Darsteller-Emoji). Hook = die neue Situation zuspitzen
+  („Teil 5: FETTBRAND! / Ein falscher Griff / und es knallt.“), nicht „Teil 5: Würdest du …“.
+- Look: 3D-Emojis aus `assets/fluent3d` (Microsoft Fluent Emoji, MIT), Lichtkegel hinter dem
+  Hauptdarsteller, Partikel je Szene, Farbanhebung, Knall + Wackeln in Sekunde 0 (ohne Blitz, weil
+  Bild 1 das Vorschaubild ist).
 - Wichtiges nicht ganz oben (TikTok-Leiste, y < 250) und nicht unten rechts (Buttons).
 
 ## Ablauf pro Video

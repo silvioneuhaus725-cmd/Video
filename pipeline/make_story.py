@@ -251,15 +251,120 @@ def scene_image(name):
 @lru_cache(maxsize=None)
 def scene_np(name, dim=False):
     a = np.asarray(scene_image(name)).astype(np.float32)
+    m = a.mean(axis=2, keepdims=True)
+    a = np.clip((a - m) * 1.18 + m, 0, 255)            # mehr Sättigung
+    a = np.clip((a - 128) * 1.08 + 128, 0, 255)        # mehr Kontrast
     if dim:
         a = a * 0.42
     return a.astype(np.uint8)
 
 
 # ---------------------------------------------------------------- Sprites
+FLUENT = ROOT / "assets" / "fluent3d"     # Microsoft Fluent Emoji 3D (MIT), siehe LICENSE.txt
+
+
+def _fluent_path(ch):
+    k = "-".join(f"{ord(c):x}" for c in ch)
+    for c in (k, k.replace("-fe0f", ""), k + "-fe0f"):
+        p = FLUENT / f"{c}.webp"
+        if p.exists():
+            return p
+    return None
+
+
 @lru_cache(maxsize=512)
 def emoji_sized(ch, size):
-    return emoji_image(ch, size)
+    """3D-Emoji (scharf, plastisch) mit weichem Schatten; Fallback: Noto-Emoji."""
+    p = _fluent_path(ch)
+    if p is None:
+        return emoji_image(ch, size)
+    im = Image.open(p).convert("RGBA")
+    im = im.crop(im.getbbox())
+    s = size / max(im.size)
+    im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.LANCZOS)
+    pad = 70
+    canvas = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    shadow.paste((0, 0, 0, 255), (pad + 10, pad + 24), im.split()[3].point(lambda a: int(a * 0.55)))
+    canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(18)))
+    canvas.alpha_composite(im, (pad, pad))
+    return canvas
+
+
+@lru_cache(maxsize=32)
+def glow_sprite(radius, color):
+    """Weicher Lichtkegel hinter dem Hauptdarsteller."""
+    r = radius
+    yy, xx = np.mgrid[-r:r, -r:r]
+    d = np.sqrt(xx ** 2 + yy ** 2) / r
+    a = np.clip(1 - d, 0, 1) ** 2.2 * 150
+    arr = np.zeros((2 * r, 2 * r, 4), np.uint8)
+    arr[..., :3] = color
+    arr[..., 3] = a.astype(np.uint8)
+    return Image.fromarray(arr)
+
+
+# Partikel je Szene: (Anzahl, Farbe, Größe min/max, vx, vy, Form)
+PARTICLES = {
+    "danger": (46, (255, 150, 60), 4, 11, 0, -150, "dot"),
+    "storm": (70, (190, 210, 255), 2, 3, -60, 1300, "streak"),
+    "sea": (26, (255, 255, 255), 3, 6, 20, -25, "dot"),
+    "underwater": (40, (200, 240, 255), 5, 16, 0, -120, "ring"),
+    "room": (30, (255, 235, 190), 3, 6, 12, -14, "dot"),
+    "forest": (34, (255, 240, 170), 3, 6, 10, -20, "dot"),
+    "beach": (24, (255, 255, 255), 3, 5, 25, -10, "dot"),
+    "sky": (26, (255, 255, 255), 3, 5, 30, -5, "dot"),
+    "cabin": (26, (255, 235, 190), 3, 5, 8, -10, "dot"),
+    "space": (30, (255, 255, 255), 2, 4, 0, 30, "dot"),
+    "earth": (30, (255, 255, 255), 2, 4, 0, 30, "dot"),
+    "quiz": (24, (255, 214, 10), 3, 5, 0, -30, "dot"),
+}
+
+
+def draw_particles(frame, scene, t, dim=False):
+    spec = PARTICLES.get(scene)
+    if not spec:
+        return
+    n, col, smin, smax, vx, vy, shape = spec
+    rng = np.random.default_rng(abs(hash(scene)) % 10_000)
+    x0 = rng.uniform(0, W, n)
+    y0 = rng.uniform(0, H, n)
+    sz = rng.uniform(smin, smax, n)
+    sp = rng.uniform(0.6, 1.4, n)
+    ph = rng.uniform(0, 6.28, n)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    amul = 0.5 if dim else 1.0
+    for i in range(n):
+        x = (x0[i] + vx * sp[i] * t + 18 * math.sin(t * 1.3 + ph[i])) % W
+        y = (y0[i] + vy * sp[i] * t) % H
+        a = int((120 + 100 * math.sin(t * 2.5 + ph[i])) * amul)
+        s = sz[i]
+        if shape == "streak":
+            d.line((x, y, x + vx * 0.03, y + 46), fill=col + (int(a * 0.6),), width=int(s))
+        elif shape == "ring":
+            d.ellipse((x - s, y - s, x + s, y + s), outline=col + (a,), width=2)
+        else:
+            d.ellipse((x - s, y - s, x + s, y + s), fill=col + (a,))
+            d.ellipse((x - 2 * s, y - 2 * s, x + 2 * s, y + 2 * s), fill=col + (a // 5,))
+    frame.alpha_composite(layer)
+
+
+@lru_cache(maxsize=1)
+def hook_band():
+    """Dunkler Verlauf hinter dem Hook-Text, damit er auf jedem Hintergrund lesbar ist."""
+    h = 560
+    a = np.zeros((h, W, 4), np.uint8)
+    prof = np.sin(np.linspace(0, math.pi, h)) ** 0.6 * 170
+    a[..., 3] = prof[:, None].astype(np.uint8)
+    return Image.fromarray(a)
+
+
+def first_actor(script):
+    for b in script["beats"]:
+        if b.get("actors"):
+            return b["actors"][0][0]
+    return None
 
 
 @lru_cache(maxsize=256)
@@ -456,6 +561,8 @@ def build_audio(beats, total, seed, out_wav):
             add(sfx, glitch_sfx(rng), b["start"])
         if b.get("boom"):
             add(sfx, boom() * 0.9, b["start"])
+        elif b.get("hook_boom"):
+            add(sfx, boom() * 0.8, 0.0)
         if b.get("big"):
             add(sfx, pop(0.2), b["start"] + 0.05)
         if b.get("cards") is not None and b.get("card_in") is not None:
@@ -532,6 +639,8 @@ def render(script, out_path):
     tmp = OUT_DIR / f"_tmp_{script['id']}"
     tmp.mkdir(parents=True, exist_ok=True)
     beats, total = build_timeline(script, tmp)
+    if script.get("hook"):
+        beats[0]["hook_boom"] = True   # Knall + Wackeln in Sekunde 0 (ohne weißen Blitz: 1. Bild = Vorschaubild)
     print(f"[{script['id']}] Dauer {total:.1f}s, {len(beats)} Beats", file=sys.stderr)
     wav = tmp / "mix.wav"
     build_audio(beats, total, seed, wav)
@@ -540,6 +649,7 @@ def render(script, out_path):
     part = script.get("part")
     hook = script.get("hook")              # großer Text in Sekunde 0
     cards = script.get("cards", {})        # name -> [3 Texte]
+    hook_emoji = script.get("hook_emoji") or first_actor(script)
     caps = []
     for b in beats:
         if b.get("words"):
@@ -570,6 +680,8 @@ def render(script, out_path):
         shake = 0.0
         if b.get("boom"):
             shake = 26 * max(0, 1 - lt / 0.45)
+        elif b.get("hook_boom") and t < 0.5:
+            shake = 22 * max(0, 1 - t / 0.5)
         sx = rng.uniform(-shake, shake)
         sy = rng.uniform(-shake, shake)
         cw, ch = int(W / zoom * 1.0), int(H / zoom * 1.0)
@@ -581,12 +693,24 @@ def render(script, out_path):
         crop = scene[cy:cy + ch, cx:cx + cw]
         frame = Image.fromarray(crop).resize((W, H), Image.BILINEAR).convert("RGBA")
 
+        hook_on = bool(hook) and t < 2.2
+        draw_particles(frame, b.get("scene", "quiz"), t, bool(quiz))
+        # --- Großes Hook-Emoji (nur wenn der erste Beat keine eigenen Darsteller zeigt)
+        if hook_on and (quiz or not b.get("actors")) and hook_emoji:
+            hs = 1 + 0.05 * math.sin(t * 8)
+            gcol = (255, 90, 40) if b.get("scene") == "danger" else (255, 220, 120)
+            paste_center(frame, glow_sprite(420, gcol), W // 2 - 20, 1150, hs)
+            paste_center(frame, emoji_sized(hook_emoji, 520), W // 2 - 20, 1130, hs * (0.88 + 0.12 * spring(t / 0.35)))
         # --- Darsteller
         if not quiz:
             for ai, a in enumerate(b.get("actors", [])):
-                ch_, x, y, size = a[0], a[1], a[2], a[3]
+                ch_, x, y, size = a[0], a[1], a[2], int(a[3] * 1.15)
                 anim = a[4] if len(a) > 4 else "pop"
                 x2, y2, sc = actor_state(anim, x, y, size, lt - ai * 0.08, dur, ai + bi)
+                if ai == 0 and sc > 0.05:
+                    gcol = (255, 90, 40) if b.get("scene") == "danger" else (255, 225, 150)
+                    paste_center(frame, glow_sprite(max(120, int(size * 0.95)), gcol), x2, y2,
+                                 min(1.0, sc) * (1 + 0.06 * math.sin(t * 5)))
                 # Fallen/Shrink am Ende des Beats
                 sc *= 1 - 0.25 * clamp01((lt - (dur - 0.12)) / 0.12)
                 if sc > 0.02:
@@ -603,7 +727,6 @@ def render(script, out_path):
                 paste_center(frame, big_sprite(b["sub"], 66, WHITE), W // 2 - 20, b.get("big_y", 560) + 150,
                              spring((lt - 0.15) / 0.4))
 
-        hook_on = bool(hook) and t < 2.2
         # --- Etikett (z. B. "SEKUNDE 1", "AUFLÖSUNG TEIL 1")
         if b.get("tag") and not hook_on:
             paste_center(frame, pill(b["tag"], 50, tuple(b.get("tag_bg", YELLOW))), W // 2 - 20, 400,
@@ -648,12 +771,19 @@ def render(script, out_path):
         hook_t = 2.2
         if hook and t < hook_t:
             a = 1 - clamp01((t - (hook_t - 0.25)) / 0.25)
+            band = hook_band()
+            paste_center(frame, band, W // 2, 300 + band.height // 2 - 60, 1.0, a)
             yy = 360
             for li, ln in enumerate(hook):
-                col = YELLOW if li == len(hook) - 1 else WHITE
-                paste_center(frame, big_sprite(ln, 104 if li < len(hook) - 1 else 120, col), W // 2 - 20,
-                             yy, 1 + 0.03 * math.sin(t * 6), a)
-                yy += 128
+                last = li == len(hook) - 1
+                col = YELLOW if last else WHITE
+                punch = 1 + (0.10 if last else 0.06) * (1 - ease_out(clamp01((t - li * 0.12) / 0.3)))
+                wob = 1 + 0.03 * math.sin(t * 6 + li)
+                base = 112 if not last else 136
+                fsz = int(min(base, base * 780 / max(1, font(FONT_BOLD, base).getlength(ln))))
+                paste_center(frame, big_sprite(ln, fsz, col), W // 2 - 20,
+                             yy, punch * wob, a)
+                yy += 140
         elif header:
             paste_center(frame, pill(header + (f"  ·  TEIL {part}" if part else ""), 40, (255, 255, 255)),
                          W // 2 - 20, 300)
