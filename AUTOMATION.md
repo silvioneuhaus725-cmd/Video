@@ -82,3 +82,13 @@ Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterfü
 - Küche: Shots wide, table, door, shelf, stove, hood, guy, run. Ereignisse quake, under, run, turn,
   sizzle, fire, smoke, scared, lid, water.
 - Texte, Karten, Countdown, Untertitel kommen weiter aus `make_story.py` als Ebene darüber.
+
+## Fotorealistisch (Blender/Cycles, ab Teil 5)
+- `world: "blender:kitchen"` → `blender/render_world.py` rendert `blender/kitchen.py` (Ich-Perspektive, keine
+  Menschen) mit Cycles: 540x960, 16 Samples + OpenImageDenoise, 15 Bilder/s (ca. 8–10 s pro Bild, ca. 2–3 h pro
+  Video), danach ffmpeg minterpolate auf 30 Bilder/s und Hochskalierung auf 1080x1920.
+- Zwischenbilder liegen in `output/_tmp_<id>/frames_bl` (Abbruch → erneut starten setzt fort; bei geändertem
+  Skript den Ordner löschen).
+- Bausteine in `blender/common.py`: prozedurale Materialien (Holz, Fliesen, Stein, Stahl, Glas, Lack),
+  volumetrisches Feuer und Rauch, Zeitleiste. Shots/Ereignisse wie in der three.js-Küche.
+- Lange Renders über Nacht laufen lassen (geplanter Durchlauf startet sie früh genug vor dem Posttermin).

@@ -2962,7 +2962,7 @@
    }
   ],
   "hook_emoji": "🔥",
-  "world": "kitchen.html",
+  "world": "blender:kitchen",
   "hook_shot": "stove",
   "hook_ev": {
    "fire": 0,

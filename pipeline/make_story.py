@@ -674,8 +674,22 @@ def render(script, out_path):
         if frames3d.exists():
             for f in frames3d.glob("*.jpg"):
                 f.unlink()
-        subprocess.run(["node", str(ROOT / "world" / "shoot.js"), world, str(tmp / "tl.json"), str(FPS),
-                        f"{total:.3f}", str(frames3d)], check=True)
+        if world.startswith("blender:"):
+            # Fotorealistisch: Blender/Cycles mit 15 Bildern/s in 540x960, dann auf 30 Bilder/s
+            # interpoliert und auf 1080x1920 hochskaliert. Zwischenstand bleibt erhalten (Fortsetzen möglich).
+            raw = tmp / "frames_bl"
+            raw.mkdir(exist_ok=True)
+            subprocess.run([sys.executable, str(ROOT / "blender" / "render_world.py"), world.split(":", 1)[1],
+                            str(tmp / "tl.json"), "15", f"{total + 0.2:.3f}", str(raw),
+                            str(script.get("samples", 16))], check=True)
+            frames3d.mkdir(exist_ok=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "15", "-i", str(raw / "%05d.jpg"),
+                            "-vf", "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=fdiff,"
+                                   "scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",
+                            "-q:v", "2", "-start_number", "0", str(frames3d / "%05d.jpg")], check=True)
+        else:
+            subprocess.run(["node", str(ROOT / "world" / "shoot.js"), world, str(tmp / "tl.json"), str(FPS),
+                            f"{total:.3f}", str(frames3d)], check=True)
 
     proc = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
