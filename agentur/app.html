@@ -186,7 +186,7 @@ function vKunden(){
   $('#topExtra').innerHTML=`<input id="q" type="search" placeholder="Firma, Branche oder Ort suchen" value="${esc(S.q)}" aria-label="Suchen" style="margin-top:12px;background:#fff;color:#0d1530;border:0">`;
   const q=S.q.toLowerCase(),list=S.leads.filter(l=>(!S.filter||l.s===S.filter)&&(!q||[l.f,l.b,l.addr,l.n].join(' ').toLowerCase().includes(q)));
   $('#view').innerHTML=`<div class="filters" role="group" aria-label="Nach Status filtern"><button data-f="" aria-pressed="${!S.filter}">Alle ${S.leads.length}</button>${ST.map(s=>`<button data-f="${s[0]}" aria-pressed="${S.filter===s[0]}">${s[1]} ${cnt(s[0])}</button>`).join('')}</div>
-  <button class="btn a w" data-new style="margin-bottom:12px">+ Firma hinzufügen</button>
+  <div class="row" style="margin-bottom:12px"><button class="btn a" data-new>+ Firma hinzufügen</button><button class="btn g" data-import>Liste einfügen</button></div>
   ${list.length?list.map(leadCard).join(''):`<div class="card empty">${S.leads.length?'Keine Firma passt zur Suche.':'Noch keine Firmen. Tippe auf „Firma hinzufügen“.'}</div>`}`;
   const qi=$('#q');qi.addEventListener('input',()=>{S.q=qi.value;const pos=qi.selectionStart;vKunden();const n=$('#q');n.focus();n.setSelectionRange(pos,pos);});
 }
@@ -224,6 +224,18 @@ function leadSheet(id){
     if(t.dataset.rech!==undefined){await saveLead(read());closeSheet();S.view='geld';render();invSheet(l.id);}
     if(t.dataset.del!==undefined){if(t.dataset.sure){await delLead(l.id);closeSheet();toast('Gelöscht');}else{t.dataset.sure=1;t.textContent='Wirklich löschen? Nochmal tippen';}}
   };
+}
+function importSheet(){
+  $('#sheetBox').innerHTML=`<div class="hd"><h2>Liste einfügen</h2><button class="x" data-close aria-label="Schließen">×</button></div>
+  <p class="note" style="margin-top:0">Eine Firma pro Zeile: Firma | Branche | Adresse | Telefon | Aufhänger. So liefert dir auch die Montags-Suche ihre neuen Firmen. Firmen, die schon in der Liste sind, werden übersprungen.</p>
+  <textarea id="imp" style="min-height:200px" placeholder="Friseur Schnittig | Friseur | Hauptstraße 5, 32805 Horn-Bad Meinberg | 05234 1234 | hat nur eine Facebook-Seite"></textarea>
+  <button class="btn a w" data-doimport style="margin-top:12px">Firmen übernehmen</button>`;
+  $('#sheet').classList.add('on');
+  $('#sheetBox').onclick=async e=>{const t=e.target.closest('button');if(!t)return;if(t.dataset.close!==undefined)return closeSheet();
+    if(t.dataset.doimport!==undefined){const have=new Set(S.leads.map(l=>l.f.toLowerCase()));let n=0;t.disabled=true;
+      for(const line of $('#imp').value.split('\n')){const c=line.split('|').map(x=>x.trim());if(!c[0]||c[0].startsWith('Firma')||/^-+$/.test(c[0])||have.has(c[0].toLowerCase()))continue;
+        have.add(c[0].toLowerCase());await saveLead({id:uid(),f:c[0],b:c[1]||'',addr:c[2]||'',tel:(c[3]||'').replace(/[^\d +\/-]/g,''),hook:c[4]||'',s:'neu',w:990,n:'',next:today(),log:[],created:nowStamp()});n++;}
+      closeSheet();toast(n?n+' Firmen übernommen':'Keine neuen Firmen gefunden');}};
 }
 const closeSheet=()=>{$('#sheet').classList.remove('on');$('#sheetBox').innerHTML='';};
 
@@ -418,6 +430,7 @@ document.addEventListener('click',async e=>{
   const d=t.dataset;
   if(d.go){S.view=d.go;render();scrollTo(0,0);}
   else if(d.new!==undefined)leadSheet(null);
+  else if(d.import!==undefined)importSheet();
   else if(d.f!==undefined){S.filter=d.f;vKunden();}
   else if(d.tt){S.textType=d.tt;S.aiText=null;vTexte();}
   else if(d.copy!==undefined){const l=S.leads.find(x=>x.id===S.textLead);const tx=S.aiText||buildText(S.textType,l,S.textPk);try{await navigator.clipboard.writeText(tx.subject+'\n\n'+tx.body);toast('Text kopiert');}catch(_){toast('Kopieren nicht erlaubt. Bitte Text markieren.');}}
