@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Agentur-App</title>
+<meta name="claude:search" content="Handy-App zum Führen einer kleinen Webdesign-Agentur: Kundenliste mit Anruf-Knopf, Status und Wiedervorlage, Briefe und Angebote als PDF, Rechnungen mit Einnahmen-Übersicht und Kleinunternehmer-Grenze, KI-Hilfe für Antworten. Blaues Bauplan-Design mit Tab-Leiste unten; ähnlich einem einfachen CRM mit Rechnungsprogramm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, für unterwegs: groß, klar, mit einer Hand bedienbar
+   IDEA die Bauakte der eigenen Agentur in der Hosentasche
+   PICTURE auf "Heute" die große Umsatzzahl über der Liste der fälligen Anrufe
+   COLOUR Bauplan-Blau oben, helles Papier für Inhalte, Koralle für Aktionen, grün nur für bezahlt/gewonnen
+   TYPE Archivo 800 + Archivo
+   LAYOUT eine Spalte bis 640px, Tab-Leiste unten; breiter: Inhalt mittig mit 640px */
+:root{color-scheme:light dark;--bp:#1546c4;--bpd:#0c2f8a;--acc:#ff5a3c;--win:#14a06a;--bg:light-dark(#f4f6fb,#0b1430);--card:light-dark(#fff,#131f47);--ink:light-dark(#0d1530,#eef1fb);--mute:light-dark(#525d80,#a9b3d6);--rule:light-dark(#dfe3ef,#26346c);--soft:light-dark(#eaf0ff,#1a2a5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{background:var(--bp);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 18px max(16px,env(safe-area-inset-left,0px));background-image:linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);background-size:28px 28px}
+.top .in,.main{max-width:640px;margin:0 auto}
+.top h1{font-size:32px}
+.top .sub{opacity:.9;font-size:15px;margin-top:2px}
+.main{padding:16px 16px calc(96px + env(safe-area-inset-bottom,0px))}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--rule);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs button{flex:1;max-width:128px;min-height:62px;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:700;color:var(--mute);cursor:pointer}
+.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs button[aria-current=page]{color:var(--bp)}
+:root[data-theme=dark] .tabs button[aria-current=page]{color:#8fb0ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-current=page]{color:#8fb0ff}}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;margin-bottom:12px}
+.big{font-size:clamp(40px,12vw,56px);font-weight:800;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 4px}
+.kpis div{background:rgba(255,255,255,.14);border-radius:10px;padding:10px}
+.kpis b{display:block;font-size:22px;white-space:nowrap}
+.kpis span{font-size:13px;opacity:.9}
+.sec{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0 10px}
+.sec h2{font-size:22px}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;cursor:pointer}
+.lead h3{font-size:17px}
+.lead .meta{color:var(--mute);font-size:14px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.due{color:var(--acc);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border-radius:10px;border:0;background:var(--bp);color:#fff;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.a{background:var(--acc)}
+.btn.g{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.btn.w{width:100%}
+.btn.sm{min-height:40px;padding:0 14px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:default}
+.call{width:48px;height:48px;border-radius:50%;background:var(--win);display:grid;place-items:center;text-decoration:none;flex:none}
+.call svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.2}
+.btn:focus-visible,.call:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.tabs button:focus-visible,.lead:focus-visible,.filters button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font-size:16px}
+textarea{min-height:100px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1 1 140px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:10px 0}
+.filters button{flex:none;min-height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--rule);background:var(--card);font-size:14px;font-weight:700;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{text-align:center;color:var(--mute);padding:28px 12px}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(4,10,30,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .box{background:var(--bg);width:100%;max-width:640px;max-height:92%;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px calc(24px + env(safe-area-inset-bottom,0px))}
+.sheet .hd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.x{width:44px;height:44px;border:0;border-radius:10px;background:var(--soft);font-size:24px;cursor:pointer;flex:none}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.log{list-style:none;padding:0;margin:8px 0 0}
+.log li{padding:8px 0;border-top:1px solid var(--rule);font-size:14px;display:flex;gap:10px}
+.log time{color:var(--mute);white-space:nowrap}
+.paper{background:#fff;color:#111;border-radius:6px;padding:20px 18px;font-size:14px;line-height:1.55;white-space:pre-wrap;box-shadow:0 1px 0 var(--rule);min-height:200px}
+.inv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.inv .amt{font-weight:800;font-size:18px;text-align:right;white-space:nowrap}
+.paid{color:var(--win)}
+.bar{height:12px;border-radius:99px;background:var(--soft);overflow:hidden;margin:8px 0 4px}
+.bar span{display:block;height:100%;background:var(--bp)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.toast{position:fixed;left:50%;bottom:calc(80px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:30;display:none;max-width:90vw}
+.toast.on{display:block}
+.status{font-size:13px;opacity:.85;margin-top:6px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <h1 id="title">Heute</h1>
+  <p class="sub" id="sub">Deine Agentur auf einen Blick</p>
+  <div id="topExtra"></div>
+  <p class="status" id="sync">Daten werden geladen…</p>
+</div></header>
+<main class="main" id="view"></main>
+
+<nav class="tabs" id="tabs" aria-label="Bereiche">
+  <button data-v="heute" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Heute</button>
+  <button data-v="kunden"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M17 4a4 4 0 0 1 0 8M22 21c0-3-2-5-4-6"/></svg>Kunden</button>
+  <button data-v="texte"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg>Texte</button>
+  <button data-v="geld"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><circle cx="12" cy="12.5" r="3"/></svg>Geld</button>
+  <button data-v="profil"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg>Profil</button>
+</nav>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="box" id="sheetBox"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ---------- Hilfen ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>(Math.round((+n||0)*100)/100).toLocaleString('de-DE',{minimumFractionDigits:0,maximumFractionDigits:2})+' €';
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());};
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());};
+const deDate=s=>{if(!s)return '';const [y,m,d]=s.split('-');return d+'.'+m+'.'+y;};
+const nowStamp=()=>{const d=new Date();return today()+' '+pad(d.getHours())+':'+pad(d.getMinutes());};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600);};
+const telHref=t=>'tel:'+String(t||'').replace(/[^\d+]/g,'');
+
+const ST=[['neu','Neu','#9fb4ee'],['kontaktiert','Kontaktiert','#ffd166'],['gespraech','Gespräch','#ff9f6b'],['angebot','Angebot','#ff5a3c'],['gewonnen','Gewonnen','#14a06a'],['abgesagt','Abgesagt','#8a93ad']];
+const st=id=>ST.find(s=>s[0]===id)||ST[0];
+const PK=[['Start',990,'Onepager mit bis zu 5 Abschnitten, Handy-optimiert, Kontaktformular, Impressum und Datenschutz, fertig in ca. 2 Wochen'],['Business',2490,'Bis zu 8 Unterseiten, Texte, Google-Unternehmensprofil und lokales SEO, Galerie und Karte, fertig in ca. 3 Wochen'],['Shop',4900,'Online-Shop bis 100 Produkte mit PayPal, Karte und Rechnung, Einweisung, fertig in ca. 4 Wochen']];
+
+/* ---------- Zustand ---------- */
+const S={leads:[],inv:[],prof:{},view:'heute',filter:'',q:'',textType:'brief',textLead:'',textPk:1,aiText:null};
+
+/* ---------- Speicher: db wenn möglich, sonst Browser ---------- */
+const local={get(k,d){try{const v=localStorage.getItem('aa-'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('aa-'+k,JSON.stringify(v))}catch(_){}}};
+let db=null,mode='init';
+const setSync=t=>{$('#sync').textContent=t;};
+const saveLead=async l=>{const i=S.leads.findIndex(x=>x.id===l.id);if(i<0)S.leads.unshift(l);else S.leads[i]=l;render();
+  if(mode==='db'){try{const {id,...b}=l;await db.collection('leads').doc(id).set(b);}catch(e){toast('Speichern fehlgeschlagen: '+(e.code||'Fehler'));}}else local.set('leads',S.leads);};
+const delLead=async id=>{S.leads=S.leads.filter(x=>x.id!==id);render();if(mode==='db'){try{await db.collection('leads').doc(id).delete();}catch(_){toast('Löschen fehlgeschlagen');}}else local.set('leads',S.leads);};
+const saveInv=async v=>{const i=S.inv.findIndex(x=>x.id===v.id);if(i<0)S.inv.unshift(v);else S.inv[i]=v;render();
+  if(mode==='db'){try{const {id,...b}=v;await db.collection('invoices').doc(id).set(b);}catch(e){toast('Speichern fehlgeschlagen: '+(e.code||'Fehler'));}}else local.set('inv',S.inv);};
+const delInv=async id=>{S.inv=S.inv.filter(x=>x.id!==id);render();if(mode==='db'){try{await db.collection('invoices').doc(id).delete();}catch(_){}}else local.set('inv',S.inv);};
+let profBusy=false;
+const saveProf=async p=>{S.prof=p;if(mode==='db'){if(profBusy)return;profBusy=true;try{await db.doc('config/profile').set(p);toast('Profil gespeichert');}catch(e){toast('Speichern fehlgeschlagen');}profBusy=false;}else{local.set('prof',p);toast('Profil gespeichert (nur auf diesem Gerät)');}};
+
+const startLocal=()=>{mode='local';S.leads=local.get('leads',[]);S.inv=local.get('inv',[]);S.prof=local.get('prof',{});setSync('Gespeichert nur auf diesem Gerät');render();};
+const startDb=()=>{
+  mode='db';let got=0;
+  const timer=setTimeout(()=>setSync('Daten noch nicht erreichbar. Prüfe deine Verbindung.'),10000);
+  const done=snap=>{if(!snap.metadata.fromCache){got++;if(got>=3){clearTimeout(timer);setSync('Online gespeichert, auf allen Geräten gleich');}}};
+  const err=e=>{clearTimeout(timer);setSync('Verbindung zum Speicher verloren. Änderungen werden evtl. nicht gespeichert.');};
+  db.collection('leads').onSnapshot(s=>{S.leads=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.created||'').localeCompare(a.created||''));done(s);render();},err);
+  db.collection('invoices').onSnapshot(s=>{S.inv=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(b.date||'').localeCompare(a.date||''));done(s);render();},err);
+  db.doc('config/profile').onSnapshot(s=>{S.prof=s.exists?{...s.data()}:{};done(s);render();},err);
+};
+
+/* ---------- Ansichten ---------- */
+function render(){
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===S.view?'page':'false'));
+  ({heute:vHeute,kunden:vKunden,texte:vTexte,geld:vGeld,profil:vProfil})[S.view]();
+}
+const yearPaid=()=>{const y=String(new Date().getFullYear());return S.inv.filter(v=>v.paid&&(v.date||'').startsWith(y)).reduce((a,v)=>a+(+v.amount||0),0);};
+const openInv=()=>S.inv.filter(v=>!v.paid).reduce((a,v)=>a+(+v.amount||0),0);
+const dueLeads=()=>S.leads.filter(l=>!['gewonnen','abgesagt'].includes(l.s)&&(!l.next||l.next<=today())).sort((a,b)=>(a.next||'0').localeCompare(b.next||'0'));
+const leadCard=l=>{const s=st(l.s),late=l.next&&l.next<=today()&&!['gewonnen','abgesagt'].includes(l.s);
+  return `<div class="card lead" tabindex="0" data-open="${esc(l.id)}"><div><h3>${esc(l.f)}</h3><p class="meta">${esc(l.b)}${l.addr?' · '+esc(l.addr):''}</p><p style="margin-top:6px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="chip"><i style="background:${s[2]}"></i>${s[1]}</span>${l.next?`<span class="${late?'due':'meta'}" style="font-size:13px">${late?'Fällig':'Wieder'}: ${deDate(l.next)}</span>`:''}</p></div>${l.tel?`<a class="call" href="${esc(telHref(l.tel))}" aria-label="${esc(l.f)} anrufen" data-stop><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>`:''}</div>`;};
+
+function vHeute(){
+  const won=S.leads.filter(l=>l.s==='gewonnen').length,open=S.leads.filter(l=>['kontaktiert','gespraech','angebot'].includes(l.s)).length;
+  const wk=(()=>{const d=new Date();d.setDate(d.getDate()-((d.getDay()+6)%7));return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());})();
+  const contacts=S.leads.reduce((a,l)=>a+(l.log||[]).filter(e=>(e.d||'')>=wk).length,0);
+  $('#title').textContent='Heute';$('#sub').textContent=new Date().toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'});
+  $('#topExtra').innerHTML=`<div style="margin-top:14px">Bezahlt in ${new Date().getFullYear()}</div><div class="big">${eur(yearPaid())}</div><div class="kpis"><div><b>${eur(openInv())}</b><span>offen</span></div><div><b>${open}</b><span>im Gespräch</span></div><div><b>${contacts}/10</b><span>Kontakte Woche</span></div></div>`;
+  const due=dueLeads();
+  $('#view').innerHTML=`<div class="sec"><h2>Heute dran</h2><span class="meta">${due.length} Firmen</span></div>
+  ${due.length?due.slice(0,8).map(leadCard).join(''):`<div class="card empty">Nichts fällig. ${S.leads.length?'Gut gemacht!':'Füge unter „Kunden“ deine erste Firma hinzu.'}</div>`}
+  ${due.length>8?`<button class="btn g w" data-go="kunden">Alle ${due.length} ansehen</button>`:''}
+  <div class="sec"><h2>Tipps für unterwegs</h2></div>
+  <div class="card"><p><b>In der Pause anrufen:</b> Handwerker erreichst du am besten zwischen 7 und 8 Uhr oder ab 16 Uhr, Friseure und Läden vormittags.</p><p class="note">Nach jedem Anruf kurz eintragen, was rauskam. Die App erinnert dich dann zum richtigen Zeitpunkt.</p></div>
+  <div class="card"><p><b>Briefe statt Besuche:</b> Unter „Texte“ machst du für jede Firma einen Brief als PDF. Den lädst du bei einem Online-Briefdienst hoch, der ihn druckt und verschickt.</p></div>
+  ${won?`<div class="card"><p><b>${won} ${won===1?'Kunde':'Kunden'} gewonnen.</b> Vergiss nicht, nach der Fertigstellung um eine Google-Bewertung zu bitten.</p></div>`:''}`;
+}
+
+function vKunden(){
+  $('#title').textContent='Kunden';$('#sub').textContent=S.leads.length+' Firmen in deiner Liste';
+  const cnt=id=>S.leads.filter(l=>l.s===id).length;
+  $('#topExtra').innerHTML=`<input id="q" type="search" placeholder="Firma, Branche oder Ort suchen" value="${esc(S.q)}" aria-label="Suchen" style="margin-top:12px;background:#fff;color:#0d1530;border:0">`;
+  const q=S.q.toLowerCase(),list=S.leads.filter(l=>(!S.filter||l.s===S.filter)&&(!q||[l.f,l.b,l.addr,l.n].join(' ').toLowerCase().includes(q)));
+  $('#view').innerHTML=`<div class="filters" role="group" aria-label="Nach Status filtern"><button data-f="" aria-pressed="${!S.filter}">Alle ${S.leads.length}</button>${ST.map(s=>`<button data-f="${s[0]}" aria-pressed="${S.filter===s[0]}">${s[1]} ${cnt(s[0])}</button>`).join('')}</div>
+  <button class="btn a w" data-new style="margin-bottom:12px">+ Firma hinzufügen</button>
+  ${list.length?list.map(leadCard).join(''):`<div class="card empty">${S.leads.length?'Keine Firma passt zur Suche.':'Noch keine Firmen. Tippe auf „Firma hinzufügen“.'}</div>`}`;
+  const qi=$('#q');qi.addEventListener('input',()=>{S.q=qi.value;const pos=qi.selectionStart;vKunden();const n=$('#q');n.focus();n.setSelectionRange(pos,pos);});
+}
+
+function leadSheet(id){
+  const l0=S.leads.find(x=>x.id===id);const l=l0?{...l0,log:[...(l0.log||[])]}:{id:uid(),f:'',b:'',addr:'',tel:'',s:'neu',w:990,n:'',hook:'',next:today(),log:[],created:nowStamp()};
+  const box=$('#sheetBox');
+  box.innerHTML=`<div class="hd"><h2>${l0?esc(l.f):'Neue Firma'}</h2><button class="x" data-close aria-label="Schließen">×</button></div>
+  ${l0&&l.tel?`<div class="row" style="margin:8px 0 4px"><a class="btn a" href="${esc(telHref(l.tel))}">Anrufen: ${esc(l.tel)}</a></div>`:''}
+  ${l0?`<label>Was ist passiert?</label><div class="quick">
+    <button class="btn g sm" data-q="nicht">Nicht erreicht</button><button class="btn g sm" data-q="rueckruf">Rückruf vereinbart</button>
+    <button class="btn g sm" data-q="interesse">Hat Interesse</button><button class="btn g sm" data-q="brief">Brief geschickt</button>
+    <button class="btn g sm" data-q="angebot">Angebot geschickt</button><button class="btn g sm" data-q="nein">Kein Interesse</button>
+    <button class="btn sm" data-q="ja" style="grid-column:1/-1;background:var(--win)">Auftrag bekommen!</button></div>`:''}
+  <label for="lf">Firma</label><input id="lf" value="${esc(l.f)}" placeholder="z. B. Friseur Schnittig">
+  <div class="row"><div><label for="lb">Branche</label><input id="lb" value="${esc(l.b)}" placeholder="Friseur"></div><div><label for="lt">Telefon</label><input id="lt" type="tel" value="${esc(l.tel)}" placeholder="05234 …"></div></div>
+  <label for="la">Adresse</label><input id="la" value="${esc(l.addr)}" placeholder="Straße Nr., PLZ Ort">
+  <div class="row"><div><label for="ls">Status</label><select id="ls">${ST.map(s=>`<option value="${s[0]}"${s[0]===l.s?' selected':''}>${s[1]}</option>`).join('')}</select></div><div><label for="lx">Nächster Schritt am</label><input id="lx" type="date" value="${esc(l.next||'')}"></div></div>
+  <div class="row"><div><label for="lw">Auftragswert (€)</label><input id="lw" type="number" min="0" step="10" value="${esc(l.w)}"></div></div>
+  <label for="lh">Aufhänger fürs Gespräch</label><input id="lh" value="${esc(l.hook||'')}" placeholder="z. B. hat nur eine Facebook-Seite">
+  <label for="ln">Notizen</label><textarea id="ln" placeholder="Ansprechpartner, Wünsche, …">${esc(l.n)}</textarea>
+  <div class="row" style="margin-top:14px"><button class="btn w" data-save>Speichern</button></div>
+  ${l0?`<div class="row" style="margin-top:10px"><button class="btn g" data-brief>Brief erstellen</button><button class="btn g" data-rech>Rechnung</button></div>
+  <h3 style="margin-top:20px">Verlauf</h3><ul class="log">${l.log.length?l.log.slice().reverse().map(e=>`<li><time>${esc(deDate((e.d||'').slice(0,10)))}</time><span>${esc(e.t)}</span></li>`).join(''):'<li><span class="meta">Noch nichts eingetragen.</span></li>'}</ul>
+  <button class="btn g w" data-del style="margin-top:16px;color:var(--acc)">Firma löschen</button>`:''}`;
+  $('#sheet').classList.add('on');
+  const read=()=>({...l,f:$('#lf').value.trim(),b:$('#lb').value.trim(),tel:$('#lt').value.trim(),addr:$('#la').value.trim(),s:$('#ls').value,next:$('#lx').value,w:+$('#lw').value||0,hook:$('#lh').value.trim(),n:$('#ln').value});
+  box.onclick=async e=>{
+    const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.close!==undefined)return closeSheet();
+    if(t.dataset.save!==undefined){const v=read();if(!v.f){toast('Bitte einen Firmennamen eingeben');return;}await saveLead(v);closeSheet();toast('Gespeichert');}
+    if(t.dataset.q){const Q={nicht:['Nicht erreicht','kontaktiert',2],rueckruf:['Rückruf vereinbart','kontaktiert',1],interesse:['Hat Interesse','gespraech',2],brief:['Brief geschickt','kontaktiert',7],angebot:['Angebot geschickt','angebot',4],nein:['Kein Interesse','abgesagt',0],ja:['Auftrag bekommen','gewonnen',0]}[t.dataset.q];
+      const v=read();v.log=[...v.log,{d:nowStamp(),t:Q[0]}];if(t.dataset.q!=='nicht'||v.s==='neu')v.s=Q[1];v.next=Q[2]?addDays(Q[2]):'';await saveLead(v);closeSheet();toast(Q[0]+' eingetragen'+(Q[2]?', Erinnerung am '+deDate(v.next):''));if(t.dataset.q==='ja')setTimeout(()=>{S.view='geld';render();invSheet(v.id);},400);}
+    if(t.dataset.brief!==undefined){await saveLead(read());closeSheet();S.view='texte';S.textLead=l.id;S.textType='brief';S.aiText=null;render();}
+    if(t.dataset.rech!==undefined){await saveLead(read());closeSheet();S.view='geld';render();invSheet(l.id);}
+    if(t.dataset.del!==undefined){if(t.dataset.sure){await delLead(l.id);closeSheet();toast('Gelöscht');}else{t.dataset.sure=1;t.textContent='Wirklich löschen? Nochmal tippen';}}
+  };
+}
+const closeSheet=()=>{$('#sheet').classList.remove('on');$('#sheetBox').innerHTML='';};
+
+/* ---------- Texte ---------- */
+const P=()=>({owner:S.prof.owner||'[Dein Name]',agency:S.prof.agency||'Bauplan Web',street:S.prof.street||'[Straße Nr.]',city:S.prof.city||'[PLZ Ort]',tel:S.prof.tel||'[Handynummer]',mail:S.prof.mail||'[E-Mail]',web:S.prof.web||''});
+function buildText(type,l,pk){
+  const p=P(),f=l?.f||'[Firma]',hook=l?.hook?l.hook.replace(/^(nur|hat)\s/i,m=>m.toLowerCase()):'';
+  const pkg=PK[pk];
+  if(type==='brief')return {subject:`Ein kostenloser Website-Entwurf für ${f}`,body:`Guten Tag,
+
+mein Name ist ${p.owner}. Ich komme aus Horn-Bad Meinberg und baue mit ${p.agency} Websites für Firmen hier in der Region.
+
+${hook?`Bei der Suche nach ${f} im Internet ist mir aufgefallen: ${f} ${hook}. `:'Bei der Suche nach Ihrer Firma im Internet habe ich keine eigene, aktuelle Website gefunden. '}Dabei suchen heute die meisten Kunden zuerst auf dem Handy nach Öffnungszeiten, Telefonnummer und Leistungen, und rufen dann direkt an.
+
+Ich würde Ihnen gern zeigen, wie eine Website für ${f} aussehen könnte. Den Entwurf mache ich kostenlos und unverbindlich. Wenn er Ihnen gefällt, gibt es die fertige Website ab 990 € zum Festpreis, in zwei bis vier Wochen online, inklusive Impressum und Datenschutz.
+
+Rufen Sie mich gern an oder schreiben Sie mir eine kurze Nachricht, auch per WhatsApp: ${p.tel}. Da ich tagsüber oft auf Montage bin, rufe ich Sie in jedem Fall am selben Tag zurück.
+
+Mit freundlichen Grüßen
+
+${p.owner}
+${p.agency}`};
+  if(type==='angebot')return {subject:`Ihr Angebot für die neue Website von ${f}`,body:`Guten Tag,
+
+vielen Dank für das nette Gespräch. Wie besprochen erhalten Sie hier mein Angebot:
+
+Paket: ${pkg[0]}
+Leistungen: ${pkg[2]}
+Festpreis: ${eur(pkg[1])}
+${S.prof.ust==='regel'?'Alle Preise zzgl. 19 % Umsatzsteuer.':'Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.'}
+
+Bezahlung: 50 % bei Auftrag, 50 % wenn die Website online ist.
+Optional: Hosting und Pflege für 39 € im Monat, monatlich kündbar.
+Dieses Angebot gilt 30 Tage.
+
+Wenn alles passt, reicht eine kurze Antwort mit „Ja“. Dann schicke ich Ihnen die Rechnung für die Anzahlung und wir legen los.
+
+Mit freundlichen Grüßen
+
+${p.owner}
+${p.agency}`};
+  return {subject:`Kurze Nachfrage zur Website von ${f}`,body:`Guten Tag,
+
+vor ein paar Tagen habe ich Ihnen einen Vorschlag für eine Website für ${f} geschickt. Ich wollte kurz nachfragen, ob Sie schon Gelegenheit hatten, ihn anzuschauen.
+
+Falls Sie Fragen haben oder etwas anders haben möchten, melden Sie sich gern: ${p.tel}. Und falls gerade nicht der richtige Zeitpunkt ist, ist das völlig in Ordnung.
+
+Mit freundlichen Grüßen
+
+${p.owner}
+${p.agency}`};
+}
+function vTexte(){
+  $('#title').textContent='Texte';$('#sub').textContent='Briefe und Angebote als PDF';$('#topExtra').innerHTML='';
+  const l=S.leads.find(x=>x.id===S.textLead);const t=S.aiText||buildText(S.textType,l,S.textPk);
+  const missing=!S.prof.owner||!S.prof.tel||!S.prof.street;
+  $('#view').innerHTML=`${missing?`<div class="card" style="border-color:var(--acc)"><b>Erst dein Profil ausfüllen.</b><p class="note">Ohne Name, Adresse und Telefon kann der Kunde dich nicht erreichen. <button class="btn sm" data-go="profil" style="margin-left:6px">Zum Profil</button></p></div>`:''}
+  <div class="filters" role="group" aria-label="Art des Textes">${[['brief','Werbebrief'],['nachfassen','Nachfassen'],['angebot','Angebot']].map(([k,n])=>`<button data-tt="${k}" aria-pressed="${S.textType===k}">${n}</button>`).join('')}</div>
+  <div class="row"><div><label for="tl">Für welche Firma?</label><select id="tl"><option value="">Firma wählen…</option>${S.leads.map(x=>`<option value="${esc(x.id)}"${x.id===S.textLead?' selected':''}>${esc(x.f)}</option>`).join('')}</select></div>
+  ${S.textType==='angebot'?`<div><label for="tp">Paket</label><select id="tp">${PK.map((p,i)=>`<option value="${i}"${i===S.textPk?' selected':''}>${p[0]} · ${eur(p[1])}</option>`).join('')}</select></div>`:''}</div>
+  <label>Vorschau${S.aiText?' (von der KI angepasst)':''}</label>
+  <div class="paper" id="paper">${l?`${esc(l.f)}\n${esc(l.addr||'[Adresse der Firma]')}\n\n`:''}<b>${esc(t.subject)}</b>\n\n${esc(t.body)}</div>
+  <div class="row" style="margin-top:12px"><button class="btn a" data-pdf ${l?'':'disabled'}>Als PDF speichern</button><button class="btn g" data-copy>Text kopieren</button></div>
+  <div class="card" style="margin-top:16px" id="aiBox" hidden><h3>KI-Helfer</h3><p class="note" style="margin-top:4px">Macht den Brief persönlicher, passend zu Branche und Notizen der Firma.</p><div class="row" style="margin-top:10px"><button class="btn" data-ai ${l?'':'disabled'}>Persönlicher machen</button>${S.aiText?'<button class="btn g" data-ai-reset>Original</button>':''}</div>
+  <label for="reply">Oder: Nachricht eines Kunden einfügen, die KI schreibt eine Antwort</label><textarea id="reply" placeholder="z. B. „Was kostet das genau und wie lange dauert es?“"></textarea><button class="btn g w" data-reply style="margin-top:8px">Antwort schreiben</button><div class="paper" id="replyOut" style="margin-top:10px" hidden></div></div>
+  <p class="note">Briefe verschicken: PDF bei einem Online-Briefdienst hochladen (z. B. Online-Brief der Deutschen Post). Werbebriefe an Firmen sind erlaubt, Werbe-E-Mails an fremde Firmen nicht.</p>`;
+  $('#tl').onchange=e=>{S.textLead=e.target.value;S.aiText=null;vTexte();};
+  const tp=$('#tp');if(tp)tp.onchange=e=>{S.textPk=+e.target.value;S.aiText=null;vTexte();};
+  if(sampleFn)$('#aiBox').hidden=false;
+}
+
+/* ---------- PDF ---------- */
+let pdfLib=null;
+const loadPdf=()=>pdfLib||(pdfLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>ok(window.jspdf.jsPDF);s.onerror=()=>{pdfLib=null;no(new Error('PDF-Bibliothek nicht geladen'));};document.head.appendChild(s);}));
+const safeName=s=>String(s||'Dokument').replace(/[^\wäöüÄÖÜß-]+/g,'_').slice(0,40);
+async function saveFile(name,blob){
+  const dl=await window.claude?.use?.('downloads');
+  if(dl){try{await dl.save({filename:name,data:blob});toast('PDF gespeichert');return;}catch(e){toast('Speichern abgebrochen');return;}}
+  toast('Download ist hier nicht möglich');
+}
+async function letterPdf(l,t){
+  const J=await loadPdf();const d=new J({unit:'mm',format:'a4'});const p=P();
+  d.setFont('helvetica','bold');d.setFontSize(16);d.text(p.agency,20,22);
+  d.setFont('helvetica','normal');d.setFontSize(9);d.text([p.owner,p.street,p.city,'Tel. '+p.tel,p.mail].filter(Boolean),190,16,{align:'right'});
+  d.setFontSize(7);d.text(`${p.owner} · ${p.street} · ${p.city}`,20,48);
+  d.setFontSize(11);d.text([l.f,...String(l.addr||'').split(',').map(s=>s.trim()).filter(Boolean)],20,55);
+  d.text('Horn-Bad Meinberg, '+deDate(today()),190,95,{align:'right'});
+  d.setFont('helvetica','bold');d.text(t.subject,20,105);d.setFont('helvetica','normal');
+  const lines=d.splitTextToSize(t.body,170);let y=115;
+  lines.forEach(line=>{if(y>275){d.addPage();y=25;}d.text(line,20,y);y+=5.4;});
+  return d.output('blob');
+}
+async function invoicePdf(v){
+  const J=await loadPdf();const d=new J({unit:'mm',format:'a4'});const p=P();const l=S.leads.find(x=>x.id===v.lead)||{f:v.client||'',addr:v.clientAddr||''};
+  d.setFont('helvetica','bold');d.setFontSize(16);d.text(p.agency,20,22);
+  d.setFont('helvetica','normal');d.setFontSize(9);d.text([p.owner,p.street,p.city,'Tel. '+p.tel,p.mail,S.prof.taxno?'Steuernr. '+S.prof.taxno:'Steuernr. [fehlt]'],190,16,{align:'right'});
+  d.setFontSize(7);d.text(`${p.owner} · ${p.street} · ${p.city}`,20,48);
+  d.setFontSize(11);d.text([l.f,...String(l.addr||'').split(',').map(s=>s.trim()).filter(Boolean)],20,55);
+  d.setFont('helvetica','bold');d.setFontSize(18);d.text('Rechnung',20,95);
+  d.setFont('helvetica','normal');d.setFontSize(10);d.text(['Rechnungsnummer: '+v.nr,'Rechnungsdatum: '+deDate(v.date),'Leistungsdatum: '+deDate(v.ldate||v.date)],190,88,{align:'right'});
+  let y=110;d.setFont('helvetica','bold');d.text('Leistung',20,y);d.text('Betrag',190,y,{align:'right'});d.line(20,y+2,190,y+2);d.setFont('helvetica','normal');
+  y+=9;const desc=d.splitTextToSize(v.item||'',130);d.text(desc,20,y);d.text(eur(v.amount),190,y,{align:'right'});y+=desc.length*5.4+4;
+  d.line(20,y,190,y);y+=7;
+  const reg=S.prof.ust==='regel';
+  if(reg){const net=+v.amount||0;d.text('Netto',130,y);d.text(eur(net),190,y,{align:'right'});y+=6;d.text('USt. 19 %',130,y);d.text(eur(net*.19),190,y,{align:'right'});y+=7;d.setFont('helvetica','bold');d.text('Gesamt',130,y);d.text(eur(net*1.19),190,y,{align:'right'});}
+  else{d.setFont('helvetica','bold');d.text('Gesamtbetrag',130,y);d.text(eur(v.amount),190,y,{align:'right'});}
+  d.setFont('helvetica','normal');y+=14;
+  const txt=[reg?'':'Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.','',`Bitte überweisen Sie den Betrag innerhalb von 14 Tagen auf folgendes Konto:`,`${p.owner} · IBAN ${S.prof.iban||'[IBAN fehlt]'}`,`Verwendungszweck: ${v.nr}`,'','Vielen Dank für Ihren Auftrag!'].filter((x,i)=>x!==''||i>0);
+  d.text(d.splitTextToSize(txt.join('\n'),170),20,y);
+  return d.output('blob');
+}
+
+/* ---------- Geld ---------- */
+function nextNr(){const y=new Date().getFullYear();const n=S.inv.filter(v=>(v.nr||'').startsWith(y+'-')).map(v=>+v.nr.split('-')[1]||0);return y+'-'+pad3(Math.max(0,...n)+1);}
+const pad3=n=>String(n).padStart(3,'0');
+function vGeld(){
+  const paid=yearPaid(),lim=25000;
+  $('#title').textContent='Geld';$('#sub').textContent='Rechnungen und Einnahmen';
+  $('#topExtra').innerHTML=`<div style="margin-top:14px">Eingenommen ${new Date().getFullYear()}</div><div class="big">${eur(paid)}</div><div class="kpis"><div><b>${eur(openInv())}</b><span>noch offen</span></div><div><b>${eur(paid*.3)}</b><span>für Steuern zurücklegen</span></div><div><b>${S.inv.length}</b><span>Rechnungen</span></div></div>`;
+  $('#view').innerHTML=`<div class="card"><b>Kleinunternehmer-Grenze</b><div class="bar"><span style="width:${Math.min(100,paid/lim*100)}%"></span></div><p class="note" style="margin-top:0">${eur(paid)} von 25.000 € Umsatz im Jahr. Darunter brauchst du keine Umsatzsteuer zu berechnen.</p></div>
+  <button class="btn a w" data-newinv style="margin-bottom:12px">+ Neue Rechnung</button>
+  ${S.inv.length?S.inv.map(v=>{const l=S.leads.find(x=>x.id===v.lead);return `<div class="card inv"><div><b>${esc(l?.f||v.client||'Kunde')}</b><p class="meta" style="color:var(--mute);font-size:14px">Nr. ${esc(v.nr)} · ${esc(deDate(v.date))}</p></div><div class="amt">${eur(v.amount)}</div>
+  <div class="${v.paid?'paid':'due'}" style="font-size:14px;font-weight:700">${v.paid?'Bezahlt':'Offen'+(v.date&&v.date<addDays(-14)?' · überfällig':'')}</div><div class="row" style="justify-content:flex-end;flex-wrap:nowrap"><button class="btn g sm" data-ipdf="${esc(v.id)}">PDF</button><button class="btn sm" data-ipay="${esc(v.id)}" style="${v.paid?'':'background:var(--win)'}">${v.paid?'Offen':'Bezahlt'}</button></div></div>`}).join(''):'<div class="card empty">Noch keine Rechnungen. Sobald du einen Auftrag hast, schreibst du hier die erste.</div>'}`;
+}
+function invSheet(leadId,invId){
+  const v0=S.inv.find(x=>x.id===invId);const l=S.leads.find(x=>x.id===(v0?.lead||leadId));
+  const v=v0||{id:uid(),nr:nextNr(),lead:l?.id||'',date:today(),ldate:today(),item:`Erstellung einer Website (Paket Start), Anzahlung 50 %`,amount:l?.w?Math.round(l.w/2):495,paid:false};
+  $('#sheetBox').innerHTML=`<div class="hd"><h2>${v0?'Rechnung '+esc(v.nr):'Neue Rechnung'}</h2><button class="x" data-close aria-label="Schließen">×</button></div>
+  <label for="il">Kunde</label><select id="il"><option value="">Kunde wählen…</option>${S.leads.map(x=>`<option value="${esc(x.id)}"${x.id===v.lead?' selected':''}>${esc(x.f)}</option>`).join('')}</select>
+  <div class="row"><div><label for="in">Rechnungsnummer</label><input id="in" value="${esc(v.nr)}"></div><div><label for="id">Datum</label><input id="id" type="date" value="${esc(v.date)}"></div></div>
+  <label for="ii">Leistung</label><textarea id="ii">${esc(v.item)}</textarea>
+  <div class="row"><div><label for="ia">Betrag (€)</label><input id="ia" type="number" min="0" step="0.01" value="${esc(v.amount)}"></div><div><label for="ld">Leistungsdatum</label><input id="ld" type="date" value="${esc(v.ldate||v.date)}"></div></div>
+  <div class="row" style="margin-top:14px"><button class="btn w" data-isave>Speichern</button><button class="btn a w" data-isavepdf>Speichern + PDF</button></div>
+  ${v0?'<button class="btn g w" data-idel style="margin-top:10px;color:var(--acc)">Rechnung löschen</button>':''}
+  ${!S.prof.iban||!S.prof.taxno?'<p class="note">Tipp: Trag im Profil deine IBAN und Steuernummer ein, beides muss auf die Rechnung.</p>':''}`;
+  $('#sheet').classList.add('on');
+  const read=()=>({...v,lead:$('#il').value,nr:$('#in').value.trim(),date:$('#id').value,ldate:$('#ld').value,item:$('#ii').value.trim(),amount:+$('#ia').value||0});
+  $('#sheetBox').onclick=async e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.close!==undefined)return closeSheet();
+    if(t.dataset.isave!==undefined||t.dataset.isavepdf!==undefined){const r=read();if(!r.lead){toast('Bitte einen Kunden wählen');return;}await saveInv(r);closeSheet();toast('Rechnung gespeichert');if(t.dataset.isavepdf!==undefined)makeInvPdf(r);}
+    if(t.dataset.idel!==undefined){if(t.dataset.sure){await delInv(v.id);closeSheet();}else{t.dataset.sure=1;t.textContent='Wirklich löschen? Nochmal tippen';}}};
+}
+async function makeInvPdf(v){try{toast('PDF wird erstellt…');const b=await invoicePdf(v);await saveFile('Rechnung_'+safeName(v.nr)+'.pdf',b);}catch(e){toast('PDF fehlgeschlagen: '+e.message);}}
+
+/* ---------- Profil ---------- */
+function vProfil(){
+  const p=S.prof;$('#title').textContent='Profil';$('#sub').textContent='Erscheint auf Briefen, Angeboten und Rechnungen';$('#topExtra').innerHTML='';
+  const f=(id,lab,ph,type='text')=>`<label for="p_${id}">${lab}</label><input id="p_${id}" type="${type}" value="${esc(p[id]||'')}" placeholder="${ph}">`;
+  $('#view').innerHTML=`<div class="card">${f('owner','Dein Name','Vor- und Nachname')}${f('agency','Name der Agentur','Bauplan Web')}${f('street','Straße und Hausnummer','Musterstraße 1')}${f('city','PLZ und Ort','32805 Horn-Bad Meinberg')}${f('tel','Handynummer','0151 …','tel')}${f('mail','E-Mail','name@…','email')}</div>
+  <div class="card"><h3>Für Rechnungen</h3>${f('iban','IBAN','DE..')}${f('taxno','Steuernummer (vom Finanzamt)','z. B. 313/5xxx/xxxx')}<label for="p_ust">Umsatzsteuer</label><select id="p_ust"><option value="klein"${p.ust!=='regel'?' selected':''}>Kleinunternehmer (§ 19 UStG)</option><option value="regel"${p.ust==='regel'?' selected':''}>Mit 19 % Umsatzsteuer</option></select></div>
+  <button class="btn a w" data-psave>Profil speichern</button>
+  <div class="card" style="margin-top:16px"><h3>Daten</h3><p class="note">${mode==='db'?'Deine Daten sind online gespeichert und nur für dich sichtbar, solange du diese App nicht mit anderen teilst.':'Deine Daten sind nur in diesem Browser gespeichert.'}</p><button class="btn g w" data-export style="margin-top:10px">Kundenliste als Text kopieren</button></div>`;
+}
+
+/* ---------- KI ---------- */
+let sampleFn=null;
+(async()=>{try{const s=await window.claude?.use?.('sample');if(s){sampleFn=s;if(S.view==='texte')vTexte();}}catch(_){}})();
+async function aiPersonal(btn){
+  const l=S.leads.find(x=>x.id===S.textLead);if(!l||!sampleFn)return;const base=buildText(S.textType,l,S.textPk);
+  btn.disabled=true;btn.textContent='Schreibt…';
+  try{const r=await sampleFn.json(`Du überarbeitest einen deutschen Geschäftsbrief einer kleinen Webdesign-Agentur aus Horn-Bad Meinberg an eine lokale Firma. Mach ihn persönlicher und konkreter für diese Branche (welche Vorteile eine Website genau dieser Branche bringt), höflich, kurz (höchstens 220 Wörter im Text), ohne Übertreibungen, ohne erfundene Fakten über die Firma, ohne Werbefloskeln. Behalte Absender, Telefonnummer, Preis „ab 990 €“ und den Hinweis auf den kostenlosen Entwurf. Sie-Form.
+Firma: ${l.f}
+Branche: ${l.b||'unbekannt'}
+Aufhänger: ${l.hook||'keiner'}
+Notizen: ${l.n||'keine'}
+Bisheriger Betreff: ${base.subject}
+Bisheriger Text:
+${base.body}
+Antworte als JSON: {"subject": string, "body": string}`,{modelTier:'default'});
+    if(r&&typeof r.subject==='string'&&typeof r.body==='string'){S.aiText={subject:r.subject,body:r.body};vTexte();toast('Brief angepasst. Bitte einmal durchlesen.');}else throw new Error('leer');
+  }catch(e){toast(e.code==='rate_limited'?'Gerade zu viele Anfragen. Bitte später nochmal.':e.code==='not_granted'?'KI ist hier nicht verfügbar.':'KI hat nicht geantwortet.');if(e.code==='not_granted')sampleFn=null;btn.disabled=false;btn.textContent='Persönlicher machen';}
+}
+async function aiReply(btn){
+  const msg=$('#reply').value.trim();if(!msg||!sampleFn){toast('Bitte erst eine Nachricht einfügen');return;}const p=P();const out=$('#replyOut');
+  btn.disabled=true;out.hidden=false;out.textContent='Schreibt…';
+  try{await sampleFn(`Du bist ${p.owner}, Inhaber der kleinen Webdesign-Agentur ${p.agency} in Horn-Bad Meinberg. Preise: Paket Start 990 € (Onepager, ca. 2 Wochen), Business 2.490 € (bis 8 Seiten, Texte, Google-Profil, ca. 3 Wochen), Shop 4.900 € (ca. 4 Wochen), Hosting und Pflege 39 €/Monat, Bezahlung 50 % bei Auftrag und 50 % bei Fertigstellung, kostenloser Entwurf vorab, ${S.prof.ust==='regel'?'Preise zzgl. 19 % USt.':'Kleinunternehmer, keine Umsatzsteuer'}. Du bist tagsüber oft auf Montage und rufst am selben Tag zurück. Schreibe eine kurze, freundliche Antwort auf Deutsch (Sie-Form, höchstens 150 Wörter) auf diese Kundennachricht. Versprich nichts, was oben nicht steht. Nur den Antworttext, ohne Betreff.
+
+Kundennachricht:
+${msg}`,{modelTier:'default',cache:false,onText:({text})=>{out.textContent=text;}});
+  }catch(e){out.textContent=e.code==='rate_limited'?'Gerade zu viele Anfragen. Bitte später nochmal.':'KI hat nicht geantwortet.';}
+  btn.disabled=false;
+}
+
+/* ---------- Ereignisse ---------- */
+document.addEventListener('click',async e=>{
+  if(e.target.closest('[data-stop]'))return;
+  const tab=e.target.closest('#tabs button');if(tab){S.view=tab.dataset.v;S.aiText=null;render();scrollTo(0,0);return;}
+  if(e.target.closest('#sheetBox'))return;
+  if(e.target.id==='sheet'){closeSheet();return;}
+  const o=e.target.closest('[data-open]');if(o){leadSheet(o.dataset.open);return;}
+  const t=e.target.closest('button');if(!t)return;
+  const d=t.dataset;
+  if(d.go){S.view=d.go;render();scrollTo(0,0);}
+  else if(d.new!==undefined)leadSheet(null);
+  else if(d.f!==undefined){S.filter=d.f;vKunden();}
+  else if(d.tt){S.textType=d.tt;S.aiText=null;vTexte();}
+  else if(d.copy!==undefined){const l=S.leads.find(x=>x.id===S.textLead);const tx=S.aiText||buildText(S.textType,l,S.textPk);try{await navigator.clipboard.writeText(tx.subject+'\n\n'+tx.body);toast('Text kopiert');}catch(_){toast('Kopieren nicht erlaubt. Bitte Text markieren.');}}
+  else if(d.pdf!==undefined){const l=S.leads.find(x=>x.id===S.textLead);if(!l)return;const tx=S.aiText||buildText(S.textType,l,S.textPk);try{toast('PDF wird erstellt…');const b=await letterPdf(l,tx);await saveFile((S.textType==='angebot'?'Angebot_':'Brief_')+safeName(l.f)+'.pdf',b);
+      if(S.textType==='brief'&&l.s==='neu')saveLead({...l,s:'kontaktiert',next:addDays(7),log:[...(l.log||[]),{d:nowStamp(),t:'Brief als PDF erstellt'}]});}catch(err){toast('PDF fehlgeschlagen: '+err.message);}}
+  else if(d.ai!==undefined)aiPersonal(t);
+  else if(d.aiReset!==undefined){S.aiText=null;vTexte();}
+  else if(d.reply!==undefined)aiReply(t);
+  else if(d.newinv!==undefined)invSheet(null);
+  else if(d.ipdf){const v=S.inv.find(x=>x.id===d.ipdf);if(v)makeInvPdf(v);}
+  else if(d.ipay){const v=S.inv.find(x=>x.id===d.ipay);if(v){await saveInv({...v,paid:!v.paid,paidOn:v.paid?'':today()});toast(v.paid?'Als offen markiert':'Als bezahlt markiert');}}
+  else if(d.psave!==undefined){const g=id=>$('#p_'+id).value.trim();saveProf({owner:g('owner'),agency:g('agency'),street:g('street'),city:g('city'),tel:g('tel'),mail:g('mail'),iban:g('iban').replace(/\s+/g,' '),taxno:g('taxno'),ust:$('#p_ust').value});}
+  else if(d.export!==undefined){const txt=S.leads.map(l=>[l.f,l.b,l.addr,l.tel,st(l.s)[1],l.next?deDate(l.next):'',l.n].join(' | ')).join('\n');try{await navigator.clipboard.writeText(txt);toast('Kundenliste kopiert');}catch(_){toast('Kopieren nicht erlaubt');}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();if(e.key==='Enter'&&e.target.matches('[data-open]'))leadSheet(e.target.dataset.open);});
+
+/* ---------- Start ---------- */
+render();
+const fallback=setTimeout(()=>{if(mode==='init')startLocal();},6000);
+(async()=>{try{const d=await window.claude?.use?.('db');clearTimeout(fallback);if(d){db=d;startDb();}else if(mode==='init')startLocal();}catch(_){if(mode==='init')startLocal();}})();
+}
+</script>
+</body>
+</html>
