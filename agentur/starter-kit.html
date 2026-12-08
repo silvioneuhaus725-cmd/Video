@@ -100,7 +100,7 @@ label{display:block;font-weight:700;margin-bottom:6px}
 <header class="band blue"><div class="wrap">
   <div class="head">
     <div>
-      <h1>Deine ersten zehn Kunden, Schritt für Schritt.</h1>
+      <h1>Deine ersten Kunden in Horn-Bad Meinberg.</h1>
       <p>Trag jede Firma ein, die du ansprichst, und verschieb sie bis „Gewonnen“. Alles wird in deinem Browser gespeichert.</p>
     </div>
     <div class="goal">
@@ -131,7 +131,8 @@ label{display:block;font-weight:700;margin-bottom:6px}
     <input id="aNotiz" placeholder="Notiz, z. B. Chef heißt Herr Kaya" aria-label="Notiz">
     <button class="btn a" type="submit">Hinzufügen</button>
   </form>
-  <p class="note" id="sampleNote">Die ersten Einträge sind Beispiele. <button class="btn g" type="button" id="clear" style="min-height:36px;margin-left:6px">Beispiele löschen</button></p>
+  <p class="note">Die Firmen aus Horn-Bad Meinberg stammen aus öffentlichen Branchenbüchern (Stand Dezember 2026). Nummern und Websites vor dem Anruf kurz bei Google prüfen.</p>
+  <p class="note" id="sampleNote">Die Einträge ganz unten (Bäckerei Sonne bis Malerbetrieb Grün) sind erfundene Beispiele. <button class="btn g" type="button" id="clear" style="min-height:36px;margin-left:6px">Beispiele löschen</button></p>
 </div></section>
 
 <section class="band" id="rechner" style="padding-top:0"><div class="wrap">
@@ -198,7 +199,27 @@ const SAMPLE=[
  {id:5,f:'Pizzeria Da Luca',b:'Gastro',s:'neu',w:1500,n:'Website von 2012, keine Speisekarte online',ex:1},
  {id:6,f:'Malerbetrieb Grün',b:'Handwerk',s:'abgesagt',w:2490,n:'Hat schon jemanden, in 6 Monaten nochmal',ex:1}
 ];
-let L=store.get('sk-leads',SAMPLE);
+const HBM=[
+ ['Pro Hair (Inh. Anke Beinker)','Friseur','Allee 2, Bad Meinberg · 05234 919666 · keine eigene Website gefunden. Entwurf zeigen!',990],
+ ['Haarstudio S (Susanne Sander)','Friseur','Neuer Teich 1A, Leopoldstal · 05234 3520 · nur Unterseite auf leopoldstal.com',990],
+ ['Elektro Olaf Deppe','Elektriker','05234 98906 · Website prüfen. Handwerker-Entwurf zeigen',2490],
+ ['Tischlerei Siek','Tischler','Marktstraße · 05234 98846 · Website prüfen',2490],
+ ['Dachdecker Norbert Berghahn','Dachdecker','Bad Meinberg · 05234 99101 · Website prüfen',2490],
+ ['Dachdecker Harald Meinbrok','Dachdecker','Bahnhofstraße · 05234 99291 · Website prüfen',2490],
+ ['Tischlerei Schlüter & Sander','Tischler','Kampstraße · Nummer im Telefonbuch suchen · Website prüfen',2490],
+ ['Bosporus Pizza-Imbiss','Gastro','Nordstraße 3 · nur auf Portalen gefunden. Pizzeria-Entwurf mit Speisekarte zeigen',1500],
+ ['Sultan Imbiss & Café','Gastro','Heerstraße 56 · nur Facebook-Seite gefunden. Entwurf zeigen',1500],
+ ['Pizzeria Avanti','Gastro','Mittelstraße 64 · Website prüfen',1500],
+ ['Eiscafé Pizzeria San Remo','Gastro','Mittelstraße 50 · Website prüfen',1500],
+ ['Ristorante Bella Napoli','Gastro','Brunnenstraße 79 · Website prüfen',1500],
+ ['Café Eigenart','Café','Mittelstraße 72 · Website prüfen',990],
+ ['Café am See','Café','Brunnenstraße 106 · Website prüfen',990],
+ ['Juppi\'s Grill Imbiss','Gastro','Franz-Hausmann-Straße 2 · Website prüfen',990]
+].map((r,i)=>({id:9000+i,f:r[0],b:r[1],s:'neu',w:r[3],n:r[2],hbm:1}));
+let L=store.get('sk-leads',null);
+if(!L)L=[...HBM,...SAMPLE];
+else if(!store.get('sk-hbm',0))L=[...HBM.filter(h=>!L.some(l=>l.f===h.f)),...L];
+store.set('sk-hbm',1);store.set('sk-leads',L);
 const save=()=>{store.set('sk-leads',L);render()};
 const fS=document.getElementById('fStatus');
 fS.innerHTML+=ST.map(s=>`<option value="${s[0]}">${s[1]}</option>`).join('');
@@ -292,6 +313,35 @@ Wenn alles passt, reicht eine kurze Antwort mit „Ja“. Dann schicke ich Ihnen
 Viele Grüße
 {me}
 {ag}`},
+ {t:'Kleinanzeigen-Anzeige',w:'Auf kleinanzeigen.de unter „Dienstleistungen“ einstellen. Alle 2 Wochen erneuern.',x:`Titel: Website für Ihre Firma ab 990 € – aus Horn-Bad Meinberg
+
+Sie haben noch keine Website, oder Ihre ist veraltet? Ich baue Websites für Handwerker, Friseure, Restaurants und kleine Läden in Horn-Bad Meinberg, Detmold, Blomberg und Umgebung.
+
+✓ Festpreis ab 990 €
+✓ Fertig in 2–4 Wochen
+✓ Perfekt auf dem Handy
+✓ Impressum und Datenschutz inklusive
+✓ Kostenloser Entwurf vorab, ohne Verpflichtung
+
+Ich komme gern persönlich vorbei und zeige Ihnen, wie Ihre Seite aussehen könnte.
+
+{me}, {ag}
+[Telefonnummer]`},
+ {t:'Google-Unternehmensprofil',w:'Bei business.google.com anlegen. Kategorie: „Webdesigner“. Gebiet: Kreis Lippe.',x:`Name: {ag}
+Kategorie: Webdesigner
+Einzugsgebiet: Horn-Bad Meinberg, Detmold, Blomberg, Schieder-Schwalenberg, Schlangen, Lage
+
+Beschreibung:
+{ag} baut moderne Websites für kleine Firmen in Lippe. Ob Handwerker, Friseur, Restaurant oder Praxis: Sie bekommen eine Website zum Festpreis ab 990 €, fertig in zwei bis vier Wochen, optimiert für Handy und Google. Auf Wunsch schreiben wir die Texte, richten Ihr Google-Profil ein und kümmern uns um die Pflege. Persönliche Beratung vor Ort in Horn-Bad Meinberg und Umgebung.`},
+ {t:'Social-Media-Beitrag',w:'Für Instagram, Facebook oder die Facebook-Gruppe deines Ortes (vorher die Gruppenregeln lesen).',x:`Kurze Frage an alle Selbstständigen in Horn-Bad Meinberg 👋
+
+Wenn jemand bei Google nach Ihrem Laden sucht: Findet er Öffnungszeiten, Telefonnummer und was Sie anbieten?
+
+Ich bin {me} von hier und baue Websites für kleine Firmen aus der Gegend. Festpreis ab 990 €, fertig in 2–4 Wochen, und vorher gibt es einen kostenlosen Entwurf.
+
+Wer Interesse hat oder jemanden kennt: einfach eine Nachricht schreiben. Ich freue mich!
+
+#HornBadMeinberg #Lippe #Webdesign #Website #Selbstständig`},
  {t:'Bitte um Bewertung',w:'Ein bis zwei Wochen nachdem die Website online ist.',x:`Hallo,
 
 ich hoffe, Sie sind mit Ihrer neuen Website zufrieden!
