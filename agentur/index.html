@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bauplan Web Agentur</title>
+<meta name="claude:search" content="Website einer kleinen Webdesign-Agentur, die Websites für lokale Firmen baut und verkauft. Mit Leistungen, festen Paketpreisen, einem Preisrechner, Ablauf, Beispielprojekten, FAQ und Kontaktformular. Gestaltet wie ein blauer Bauplan mit weißen Linien und einem korallroten Akzent; ähnlich einer Agentur-Landingpage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: ein selbstbewusstes, handwerkliches Studio für kleine Firmen
+   IDEA ein Architekten-Bauplan: Websites werden geplant und gebaut wie Häuser
+   PICTURE eine große Blaupause einer Website mit Maßlinien, Raster und Bauteilen
+   COLOUR Blaupausen-Blau als Grund, weiße Linien, Koralle als Akzent, helles Papier für Inhalte
+   TYPE Archivo 800 für Titel + Archivo für Text
+   LAYOUT Titel über die volle Breite, Bauplan darunter breit; Telefon: Titel, Bauplan, Knöpfe */
+:root{color-scheme:light dark;--bp:#1546c4;--bpd:#0c2f8a;--line:rgba(255,255,255,.85);--faint:rgba(255,255,255,.18);--acc:#ff5a3c;--bg:light-dark(#f6f7fb,#0b1430);--card:light-dark(#ffffff,#121e44);--ink:light-dark(#0d1530,#eef1fb);--mute:light-dark(#4a5578,#a9b3d6);--rule:light-dark(#dfe3ef,#24326a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.blue{background:var(--bp);color:#fff;background-image:linear-gradient(var(--faint) 1px,transparent 1px),linear-gradient(90deg,var(--faint) 1px,transparent 1px);background-size:32px 32px}
+nav{position:sticky;top:0;z-index:5;background:var(--bpd);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{flex:none}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.links a{text-decoration:none;opacity:.9;padding:6px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:6px;font:700 16px Archivo,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.a{background:var(--acc);color:#fff}
+.btn.a:hover{background:#e8442a}
+.btn.o{border-color:#fff;color:#fff;background:transparent}
+.btn.o:hover{background:rgba(255,255,255,.12)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{padding-top:clamp(36px,5vw,64px);padding-bottom:0}
+.hero h1{font-size:clamp(36px,5.4vw,60px);max-width:16ch}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero .lead{font-size:18px;max-width:46ch;opacity:.95}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.plan{margin-top:36px;position:relative;height:clamp(300px,36vw,440px)}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan text{font:500 13px Archivo,sans-serif;fill:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.35);border-top:1px solid rgba(255,255,255,.35)}
+.facts div{background:var(--bp);padding:18px 16px}
+.facts b{display:block;font-size:26px;font-weight:800;white-space:nowrap}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
+.sec-h p{color:var(--mute);font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:24px}
+.card p{color:var(--mute);margin-top:8px}
+.ico{width:48px;height:48px;margin-bottom:14px}
+.ico *{stroke:var(--bp);fill:none;stroke-width:2.2}
+:root[data-theme=dark] .ico *{stroke:#8fb0ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ico *{stroke:#8fb0ff}}
+.pk{display:flex;flex-direction:column}
+.pk.hot{border:2px solid var(--acc)}
+.tag{align-self:flex-start;background:var(--acc);color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.price{font-size:40px;font-weight:800;margin:12px 0 2px;white-space:nowrap}
+.price small{font-size:16px;font-weight:500;color:var(--mute)}
+.pk ul{list-style:none;padding:0;margin:16px 0 22px;flex:1}
+.pk li{padding:7px 0 7px 26px;border-top:1px solid var(--rule);position:relative}
+.pk li::before{content:"";position:absolute;left:4px;top:13px;width:10px;height:6px;border-left:2.5px solid var(--acc);border-bottom:2.5px solid var(--acc);transform:rotate(-45deg)}
+.pk .btn{background:var(--bp);color:#fff}
+.pk.hot .btn{background:var(--acc)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.field{margin-bottom:18px}
+.field label,.lab{display:block;font-weight:700;margin-bottom:6px}
+.row{display:flex;gap:12px;align-items:center}
+input[type=range]{flex:1;accent-color:var(--acc);height:44px}
+.out{font-weight:800;font-size:18px;min-width:3ch;text-align:right}
+.chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chk label{display:flex;gap:10px;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--card);cursor:pointer;font-weight:500}
+.chk input{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.chk span.p{margin-left:auto;color:var(--mute);white-space:nowrap;font-size:14px}
+.res{position:sticky;top:84px;color:#fff;border-radius:12px;padding:28px}
+.res .big{font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1;margin:8px 0;white-space:nowrap}
+.res table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:15px}
+.res td{padding:6px 0;border-top:1px solid rgba(255,255,255,.3)}
+.res td:last-child{text-align:right;white-space:nowrap}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.step{padding:0 18px 0 0;position:relative}
+.step .dot{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;position:relative;z-index:1}
+.step .ln{position:absolute;top:21px;left:44px;right:0;border-top:2px dashed rgba(255,255,255,.6)}
+.step:last-child .ln{display:none}
+.step h3{margin:16px 0 6px}
+.step p{opacity:.9}
+.step .when{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:2px 10px}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.shot{border-radius:10px;overflow:hidden;border:1px solid var(--rule);background:var(--card)}
+.shot svg{display:block;width:100%;height:auto}
+.shot div{padding:16px 18px}
+.shot p{color:var(--mute);font-size:15px;margin-top:4px}
+details{border-top:1px solid var(--rule);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 16px;max-width:70ch}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+form .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:16px Archivo,sans-serif;padding:12px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.1);color:#fff;min-height:46px}
+select option{color:#0d1530}
+textarea{min-height:120px;resize:vertical}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.65)}
+.ok{display:none;background:#fff;color:#0d1530;border-radius:10px;padding:22px}
+.ok.show{display:block}
+.ok pre{white-space:pre-wrap;background:#eef1fb;padding:12px;border-radius:6px;font:14px/1.5 Archivo,sans-serif;margin:12px 0}
+.ok .btn{background:var(--bp);color:#fff}
+.err{color:#ffd2c8;font-size:14px;min-height:20px;margin-top:6px}
+footer{background:var(--bpd);color:#fff;padding:32px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer p{opacity:.85;font-size:15px}
+@media(max-width:900px){.grid3,.work{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.step:nth-child(2) .ln{display:none}.calc,.faq,.contact{grid-template-columns:minmax(0,1fr)}.res{position:static}}
+@media(max-width:600px){.hero .top,.sec-h{grid-template-columns:minmax(0,1fr)}.links{display:none}.steps{grid-template-columns:minmax(0,1fr)}.step .ln{display:none}.chk,form .two{grid-template-columns:minmax(0,1fr)}.plan{height:280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none!important}}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 2.4s ease-out .2s forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="2" y="2" width="24" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M2 9h24M9 9v17" stroke="#fff" stroke-width="2.5"/><circle cx="18" cy="18" r="3" fill="#ff5a3c"/></svg>Bauplan Web</a>
+  <div class="links"><a href="#leistungen">Leistungen</a><a href="#pakete">Pakete</a><a href="#rechner">Preisrechner</a><a href="#ablauf">Ablauf</a><a href="#faq">FAQ</a></div>
+  <a class="btn a" href="#kontakt">Angebot anfragen</a>
+</div></nav>
+
+<header class="band blue hero" id="top"><div class="wrap">
+  <div class="top">
+    <h1>Websites für Firmen, sauber geplant und schnell gebaut.</h1>
+    <div>
+      <p class="lead">Wir bauen Websites für Handwerker, Praxen, Restaurants und kleine Läden. Zum Festpreis, in zwei bis vier Wochen fertig und so gemacht, dass Kunden Sie bei Google finden und anrufen.</p>
+      <div class="cta"><a class="btn a" href="#kontakt">Kostenloses Erstgespräch</a><a class="btn o" href="#pakete">Preise ansehen</a></div>
+    </div>
+  </div>
+  <div class="plan" aria-label="Bauplan einer Website mit Maßlinien"><svg id="plan"></svg></div>
+  <div class="facts">
+    <div><b>ab 990 €</b>Festpreis, keine Überraschungen</div>
+    <div><b>2–4 Wochen</b>vom Gespräch bis online</div>
+    <div><b>100 %</b>fürs Handy optimiert</div>
+    <div><b>1 Ansprechpartner</b>von Anfang bis Ende</div>
+  </div>
+</div></header>
+
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="sec-h"><h2>Was wir für Sie bauen</h2><p>Alles aus einer Hand: Design, Texte, Technik und Betreuung. Sie kümmern sich um Ihr Geschäft, wir um Ihre Website.</p></div>
+  <div class="grid3">
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="28" rx="3"/><path d="M5 16h38M17 43h14M24 37v6"/></svg><h3>Firmen-Websites</h3><p>Moderne Seiten, die zeigen, was Sie können: Leistungen, Öffnungszeiten, Anfahrt und ein Knopf zum Anrufen.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><path d="M8 12h4l5 20h20l4-14H14"/><circle cx="19" cy="38" r="3"/><circle cx="34" cy="38" r="3"/></svg><h3>Online-Shops</h3><p>Verkaufen Sie Ihre Produkte rund um die Uhr. Mit Bezahlung per PayPal, Karte und Rechnung.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><circle cx="21" cy="21" r="12"/><path d="M30 30l11 11"/></svg><h3>Google-Sichtbarkeit</h3><p>Wir richten Ihr Google-Unternehmensprofil ein und bauen die Seite so, dass sie bei lokalen Suchen gefunden wird.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><path d="M10 38V22M20 38V12M30 38V26M40 38V16"/></svg><h3>Texte und Fotos</h3><p>Keine Lust zu schreiben? Wir schreiben die Texte für Sie und bearbeiten Ihre Fotos.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><path d="M24 6l16 6v12c0 10-7 16-16 18C15 40 8 34 8 24V12z"/><path d="M17 24l5 5 9-10"/></svg><h3>Rechtssicher</h3><p>Impressum, Datenschutzerklärung und Cookie-Banner nach DSGVO gehören bei uns immer dazu.</p></div>
+    <div class="card"><svg class="ico" viewBox="0 0 48 48"><path d="M24 8a16 16 0 1 0 16 16"/><path d="M40 8v10H30"/></svg><h3>Pflege und Updates</h3><p>Neue Preise, ein neues Foto, ein Urlaubshinweis: Schreiben Sie uns, wir ändern es am selben Tag.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="pakete" style="padding-top:0"><div class="wrap">
+  <div class="sec-h"><h2>Pakete zum Festpreis</h2><p>Einmal zahlen, die Website gehört Ihnen. Alle Preise zzgl. MwSt. Hosting und Pflege gibt es optional dazu.</p></div>
+  <div class="grid3" id="pkgs"></div>
+  <p class="note">Hosting und Pflege: 39 € im Monat. Enthält Domain, Server, Sicherheits-Updates, Backups und bis zu 1 Stunde Änderungen pro Monat. Monatlich kündbar.</p>
+</div></section>
+
+<section class="band" id="rechner" style="padding-top:0"><div class="wrap">
+  <div class="sec-h"><h2>Was kostet meine Website?</h2><p>Stellen Sie zusammen, was Sie brauchen. Der Preis ist ein Richtwert; das genaue Angebot bekommen Sie nach dem Erstgespräch.</p></div>
+  <div class="calc">
+    <div>
+      <div class="field"><label for="pages">Anzahl Unterseiten</label><div class="row"><input type="range" id="pages" min="1" max="20" value="5"><span class="out" id="pagesOut">5</span></div></div>
+      <span class="lab">Extras</span>
+      <div class="chk" id="extras"></div>
+    </div>
+    <div class="res blue">
+      <div>Geschätzter Preis</div>
+      <div class="big" id="total">0 €</div>
+      <div id="time">Fertig in etwa 2 Wochen</div>
+      <table id="breakdown"></table>
+      <a class="btn a" href="#kontakt" id="toForm">Dieses Paket anfragen</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band blue" id="ablauf"><div class="wrap">
+  <div class="sec-h"><h2>So läuft es ab</h2><p style="color:#fff;opacity:.9">Vier Schritte, klare Termine. Sie wissen immer, wo Ihr Projekt steht.</p></div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="arbeiten"><div class="wrap">
+  <div class="sec-h"><h2>So können Ihre Seiten aussehen</h2><p>Entwürfe für typische Kunden aus der Region. Jede Website wird individuell gestaltet.</p></div>
+  <div class="work" id="work"></div>
+  <p class="note">Beispiel-Entwürfe zur Veranschaulichung, keine echten Kundenprojekte.</p>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="wrap faq">
+  <div><h2>Häufige Fragen</h2><p style="color:var(--mute);margin-top:12px">Ihre Frage ist nicht dabei? Schreiben Sie uns einfach.</p></div>
+  <div id="faqs"></div>
+</div></section>
+
+<section class="band blue" id="kontakt"><div class="wrap contact">
+  <div>
+    <h2>Lassen Sie uns über Ihre Website reden.</h2>
+    <p style="margin-top:16px;font-size:18px;opacity:.95">Das Erstgespräch dauert 20 Minuten und ist kostenlos. Danach bekommen Sie innerhalb von zwei Tagen ein festes Angebot.</p>
+    <p style="margin-top:24px">Telefon: 0151 555 01 23<br>E-Mail: hallo@bauplan-web.example</p>
+    <p class="note" style="color:#fff;opacity:.75">Telefonnummer und E-Mail sind Beispieldaten.</p>
+  </div>
+  <div>
+    <form id="form" novalidate>
+      <div class="two">
+        <div class="field"><label for="fName">Name *</label><input type="text" id="fName" autocomplete="name" placeholder="Maria Beispiel"></div>
+        <div class="field"><label for="fFirma">Firma</label><input type="text" id="fFirma" autocomplete="organization" placeholder="Beispiel GmbH"></div>
+        <div class="field"><label for="fMail">E-Mail *</label><input type="email" id="fMail" autocomplete="email" placeholder="name@firma.de"></div>
+        <div class="field"><label for="fTel">Telefon</label><input type="tel" id="fTel" autocomplete="tel" placeholder="0151 …"></div>
+      </div>
+      <div class="field"><label for="fPaket">Interesse an</label><select id="fPaket"></select></div>
+      <div class="field"><label for="fMsg">Ihre Nachricht</label><textarea id="fMsg" placeholder="Was macht Ihre Firma, und was soll die Website können?"></textarea></div>
+      <button class="btn a" type="submit">Anfrage absenden</button>
+      <div class="err" id="err" role="alert"></div>
+    </form>
+    <div class="ok" id="ok">
+      <h3>Danke! Ihre Anfrage ist vorbereitet.</h3>
+      <p style="margin-top:8px">Diese Vorschau verschickt noch nichts. Kopieren Sie den Text und senden Sie ihn per E-Mail, bis das Formular angebunden ist.</p>
+      <pre id="okText"></pre>
+      <button class="btn" type="button" id="copy">Text kopieren</button>
+      <button class="btn" type="button" id="again" style="background:transparent;color:#0d1530;border-color:#0d1530;margin-left:8px">Neue Anfrage</button>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top">Bauplan Web</a><p style="margin-top:8px">Websites für Firmen aus der Region.</p></div>
+  <p>Impressum · Datenschutz · AGB<br>© 2026 Bauplan Web</p>
+</div></footer>
+
+<script>
+{
+const eur=n=>n.toLocaleString('de-DE')+' €';
+const P=[
+ {n:'Start',p:990,d:'Für Selbstständige, die schnell online sein wollen.',f:['Onepager mit bis zu 5 Abschnitten','Handy-optimiert','Kontaktformular und Anruf-Knopf','Impressum und Datenschutz','Fertig in ca. 2 Wochen']},
+ {n:'Business',p:2490,d:'Für Firmen, die über Google neue Kunden gewinnen wollen.',f:['Bis zu 8 Unterseiten','Texte schreiben wir für Sie','Google-Profil und lokales SEO','Bildergalerie und Google Maps','Fertig in ca. 3 Wochen'],hot:1},
+ {n:'Shop',p:4900,d:'Für Läden, die auch online verkaufen wollen.',f:['Online-Shop bis 100 Produkte','PayPal, Karte und Rechnung','Versand- und Steuer-Einstellungen','Einweisung, damit Sie selbst pflegen','Fertig in ca. 4 Wochen']}
+];
+document.getElementById('pkgs').innerHTML=P.map(k=>`<div class="card pk${k.hot?' hot':''}">${k.hot?'<span class="tag">Am beliebtesten</span>':''}<h3>${k.n}</h3><p>${k.d}</p><div class="price">${eur(k.p)} <small>einmalig</small></div><ul>${k.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" href="#kontakt" data-pk="${k.n}">${k.n} anfragen</a></div>`).join('');
+
+const X=[
+ {id:'texte',n:'Texte schreiben',p:350,w:0.5},
+ {id:'seo',n:'Google & lokales SEO',p:450,w:0.5},
+ {id:'shop',n:'Online-Shop',p:1900,w:1.5},
+ {id:'buchung',n:'Online-Terminbuchung',p:390,w:0.5},
+ {id:'sprache',n:'Zweite Sprache',p:490,w:0.5},
+ {id:'logo',n:'Logo-Design',p:290,w:0.5}
+];
+const ex=document.getElementById('extras'),pg=document.getElementById('pages');
+ex.innerHTML=X.map(x=>`<label><input type="checkbox" id="x-${x.id}" value="${x.id}"${x.id==='seo'?' checked':''}>${x.n}<span class="p">+${eur(x.p)}</span></label>`).join('');
+let summary='';
+const calc=()=>{
+  const n=+pg.value,base=990,per=Math.max(0,n-1)*150;
+  const on=X.filter(x=>document.getElementById('x-'+x.id).checked);
+  const tot=base+per+on.reduce((a,x)=>a+x.p,0);
+  const wk=Math.round(2+n*0.08+on.reduce((a,x)=>a+x.w,0));
+  document.getElementById('pagesOut').textContent=n;
+  document.getElementById('total').textContent=eur(tot);
+  document.getElementById('time').textContent='Fertig in etwa '+wk+' Wochen';
+  const rows=[['Grundpaket inkl. Startseite',base],[(n-1)+' weitere Unterseiten',per],...on.map(x=>[x.n,x.p])];
+  document.getElementById('breakdown').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${eur(r[1])}</td></tr>`).join('');
+  summary=`Preisrechner: ${n} Seiten${on.length?', '+on.map(x=>x.n).join(', '):''} – ca. ${eur(tot)}`;
+};
+pg.addEventListener('input',calc);ex.addEventListener('change',calc);calc();
+
+const S=[
+ ['Erstgespräch','Wir lernen Ihre Firma kennen und klären, was die Website leisten soll. Danach gibt es ein Festpreis-Angebot.','Tag 1'],
+ ['Entwurf','Sie bekommen einen Design-Entwurf Ihrer Startseite und sagen uns, was Ihnen gefällt.','Woche 1'],
+ ['Bau','Wir bauen alle Seiten, schreiben Texte und richten Google ein. Sie sehen den Fortschritt live.','Woche 2–3'],
+ ['Online','Nach Ihrer Freigabe geht die Seite online. Wir zeigen Ihnen alles und bleiben erreichbar.','Woche 3–4']
+];
+document.getElementById('steps').innerHTML=S.map((s,i)=>`<div class="step"><div class="ln"></div><div class="dot">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p><span class="when">${s[2]}</span></div>`).join('');
+
+const W=[
+ {t:'Bäckerei',d:'Tagesangebot, Öffnungszeiten und Vorbestellung für Torten.',c:'#c8752e',c2:'#f6e3cf'},
+ {t:'Elektro-Handwerker',d:'Leistungen, Notdienst-Nummer groß oben, Anfrageformular.',c:'#1546c4',c2:'#dfe8ff'},
+ {t:'Physiotherapie-Praxis',d:'Behandlungen, Team und Online-Terminbuchung.',c:'#0f8a6a',c2:'#d6f2ea'}
+];
+document.getElementById('work').innerHTML=W.map(w=>`<div class="shot"><svg viewBox="0 0 320 200" role="img" aria-label="Entwurf ${w.t}"><rect width="320" height="200" fill="${w.c2}"/><rect width="320" height="18" fill="#e7e9f0"/><circle cx="12" cy="9" r="3.5" fill="#ff5a3c"/><circle cx="24" cy="9" r="3.5" fill="#ffb84d"/><circle cx="36" cy="9" r="3.5" fill="#3cc47c"/><rect x="18" y="30" width="60" height="9" rx="2" fill="${w.c}"/><rect x="200" y="31" width="22" height="6" rx="2" fill="${w.c}" opacity=".5"/><rect x="230" y="31" width="22" height="6" rx="2" fill="${w.c}" opacity=".5"/><rect x="260" y="31" width="40" height="8" rx="3" fill="${w.c}"/><rect x="18" y="60" width="150" height="14" rx="2" fill="#0d1530"/><rect x="18" y="80" width="120" height="14" rx="2" fill="#0d1530"/><rect x="18" y="104" width="140" height="6" rx="2" fill="#0d1530" opacity=".35"/><rect x="18" y="116" width="110" height="6" rx="2" fill="#0d1530" opacity=".35"/><rect x="18" y="134" width="70" height="20" rx="4" fill="${w.c}"/><rect x="186" y="56" width="116" height="100" rx="6" fill="${w.c}" opacity=".85"/><circle cx="244" cy="96" r="22" fill="#fff" opacity=".35"/><rect x="18" y="168" width="88" height="22" rx="4" fill="#fff"/><rect x="116" y="168" width="88" height="22" rx="4" fill="#fff"/><rect x="214" y="168" width="88" height="22" rx="4" fill="#fff"/></svg><div><h3>${w.t}</h3><p>${w.d}</p></div></div>`).join('');
+
+const F=[
+ ['Gehört mir die Website danach?','Ja. Sie bezahlen einmal und die Website gehört Ihnen, inklusive Domain. Sie können jederzeit zu einem anderen Anbieter wechseln.'],
+ ['Was muss ich selbst liefern?','Ihr Logo (falls vorhanden), ein paar Fotos und Infos zu Ihren Leistungen. Den Rest machen wir. Auf Wunsch schreiben wir alle Texte.'],
+ ['Kann ich die Seite selbst ändern?','Ja, wenn Sie möchten. Wir zeigen Ihnen, wie Texte und Bilder geändert werden. Oder Sie nehmen die Pflege für 39 € im Monat und wir erledigen das.'],
+ ['Wie wird bezahlt?','50 % bei Auftrag, 50 % wenn die Website online ist. Bezahlung per Überweisung.'],
+ ['Was, wenn mir der Entwurf nicht gefällt?','Zwei Korrekturrunden sind im Preis enthalten. Wir ändern den Entwurf, bis er passt.'],
+ ['Erscheine ich dann bei Google?','Wir legen die Grundlage: schnelle Seite, richtige Texte, Google-Unternehmensprofil. Eine Platzierung auf Seite 1 kann niemand seriös garantieren.']
+];
+document.getElementById('faqs').innerHTML=F.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+const sel=document.getElementById('fPaket');
+const opts=[...P.map(k=>`Paket ${k.n} (${eur(k.p)})`),'Individuell (aus dem Preisrechner)','Nur Hosting und Pflege','Weiß ich noch nicht'];
+sel.innerHTML=opts.map(o=>`<option>${o}</option>`).join('');
+document.getElementById('pkgs').addEventListener('click',e=>{const b=e.target.closest('[data-pk]');if(b){const i=P.findIndex(k=>k.n===b.dataset.pk);sel.selectedIndex=i;}});
+document.getElementById('toForm').addEventListener('click',()=>{sel.selectedIndex=3;const m=document.getElementById('fMsg');if(!m.value)m.value=summary;});
+
+const form=document.getElementById('form'),ok=document.getElementById('ok'),err=document.getElementById('err');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('fName')){err.textContent='Bitte geben Sie Ihren Namen ein.';return;}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('fMail'))){err.textContent='Bitte geben Sie eine gültige E-Mail-Adresse ein.';return;}
+  err.textContent='';
+  document.getElementById('okText').textContent=`Name: ${v('fName')}\nFirma: ${v('fFirma')||'–'}\nE-Mail: ${v('fMail')}\nTelefon: ${v('fTel')||'–'}\nInteresse: ${sel.value}\n\n${v('fMsg')}`;
+  form.style.display='none';ok.classList.add('show');
+});
+document.getElementById('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('okText').textContent);e.target.textContent='Kopiert';}catch(_){e.target.textContent='Bitte markieren und kopieren';}});
+document.getElementById('again').addEventListener('click',()=>{form.reset();ok.classList.remove('show');form.style.display='';});
+
+const svg=document.getElementById('plan');
+const draw=()=>{
+  const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
+  const sm=w<520,m=sm?8:24,bx=m+(sm?0:20),by=26,bw=w-bx-m-(sm?0:150),bh=h-by-8;
+  const L='stroke="#fff" fill="none" stroke-width="2"',T='stroke="#fff" fill="none" stroke-width="1.2" opacity=".7"';
+  const hy=by+bh*0.12,heroH=bh*0.42,col=(bw-48)/3;
+  let s=`<rect class="draw" x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="8" ${L}/>`;
+  s+=`<line x1="${bx}" y1="${hy}" x2="${bx+bw}" y2="${hy}" ${L}/>`;
+  for(let i=0;i<3;i++)s+=`<circle cx="${bx+16+i*14}" cy="${(by+hy)/2}" r="4" ${L}/>`;
+  s+=`<rect x="${bx+16}" y="${hy+16}" width="${bw*0.42}" height="${heroH-32}" ${T} stroke-dasharray="6 5"/>`;
+  s+=`<rect x="${bx+24}" y="${hy+28}" width="${bw*0.3}" height="12" fill="#fff"/><rect x="${bx+24}" y="${hy+48}" width="${bw*0.22}" height="12" fill="#fff"/>`;
+  s+=`<rect x="${bx+24}" y="${hy+heroH-60}" width="${Math.min(130,bw*0.18)}" height="26" rx="4" fill="#ff5a3c"/>`;
+  const ix=bx+bw*0.48,iw=bw*0.52-16;
+  s+=`<rect x="${ix}" y="${hy+16}" width="${iw}" height="${heroH-32}" ${L}/><line x1="${ix}" y1="${hy+16}" x2="${ix+iw}" y2="${hy+heroH-16}" ${T}/><line x1="${ix+iw}" y1="${hy+16}" x2="${ix}" y2="${hy+heroH-16}" ${T}/>`;
+  const cy=hy+heroH+8,ch=bh-(cy-by)-16;
+  for(let i=0;i<3;i++){const x=bx+16+i*(col+8);s+=`<rect x="${x}" y="${cy}" width="${col}" height="${ch}" rx="4" ${T}/><circle cx="${x+22}" cy="${cy+22}" r="10" ${T}/><line x1="${x+14}" y1="${cy+46}" x2="${x+col*0.7}" y2="${cy+46}" ${T}/><line x1="${x+14}" y1="${cy+58}" x2="${x+col*0.5}" y2="${cy+58}" ${T}/>`;}
+  s+=`<line x1="${bx}" y1="12" x2="${bx+bw}" y2="12" ${T}/><line x1="${bx}" y1="6" x2="${bx}" y2="18" ${T}/><line x1="${bx+bw}" y1="6" x2="${bx+bw}" y2="18" ${T}/>`;
+  s+=`<text x="${bx+bw/2}" y="9" text-anchor="middle" style="paint-order:stroke;stroke:#1546c4;stroke-width:6px">1240 px Inhaltsbreite</text>`;
+  if(!sm){
+    const lx=bx+bw+20,lab=[['Navigation',(by+hy)/2],['Startbild mit Angebot',hy+heroH/2],['Rechtliches im Footer',by+bh-6],['Leistungen',cy+ch/2]];
+    lab.forEach(([t,y],i)=>{const tx=bx+bw;s+=`<line x1="${tx+4}" y1="${y}" x2="${lx-4}" y2="${y}" ${T}/><circle cx="${tx+4}" cy="${y}" r="3" fill="#ff5a3c"/><text x="${lx}" y="${y+4}">${t}</text>`;});
+  }
+  svg.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>
