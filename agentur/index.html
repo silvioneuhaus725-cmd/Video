@@ -217,7 +217,7 @@ footer a{color:#fff}
   <div>
     <h2>Lassen Sie uns über Ihre Website reden.</h2>
     <p style="margin-top:16px;font-size:18px;opacity:.95">Das Erstgespräch dauert 20 Minuten und ist kostenlos. Danach bekommen Sie innerhalb von zwei Tagen ein festes Angebot.</p>
-    <p style="margin-top:24px">Telefon: <a data-c="tel" href="#">0151 555 01 23</a><br>E-Mail: <a data-c="mail" href="#">hallo@bauplan-web.example</a></p>
+    <p style="margin-top:24px">Telefon und WhatsApp: <a data-c="tel" href="#">0155 66900978</a><span id="mailLine"><br>E-Mail: <a data-c="mail" href="#"></a></span></p>
     <p class="note" id="sampleNote" style="color:#fff;opacity:.75">Telefonnummer und E-Mail sind Beispieldaten.</p>
   </div>
   <div>
@@ -277,18 +277,19 @@ footer a{color:#fff}
 /* ===== CONFIG: hier deine echten Daten eintragen ===== */
 const C={
   name:'Bauplan Web',            // Name deiner Agentur
-  owner:'',                       // Dein vollständiger Name (Pflicht fürs Impressum)
-  street:'',                      // Straße und Hausnummer
-  city:'',                        // PLZ und Ort
-  tel:'0151 555 01 23',           // Deine Telefonnummer
-  mail:'hallo@bauplan-web.example',// Deine E-Mail
+  owner:'Silvio Neuhaus',         // Dein vollständiger Name (Pflicht fürs Impressum)
+  street:'Dianaweg 9',            // Straße und Hausnummer
+  city:'32805 Horn-Bad Meinberg', // PLZ und Ort
+  tel:'0155 66900978',            // Deine Telefonnummer
+  mail:'',                        // Deine E-Mail (leer = wird ausgeblendet)
   ust:'Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmer).',
   host:'Netlify (Netlify Inc., USA)',// Wo die Seite gehostet wird
   formspree:'',                   // Formspree-ID, z. B. 'xyzabcd' (formspree.io → New Form)
-  sample:true                     // auf false setzen, sobald Telefon und E-Mail echt sind
+  sample:false                    // auf false setzen, sobald Telefon und E-Mail echt sind
 };
 document.querySelectorAll('[data-c]').forEach(el=>{const k=el.dataset.c,v=C[k];el.textContent=v||('['+({owner:'Dein Name',street:'Straße und Hausnummer',city:'PLZ und Ort'}[k]||k)+' fehlt]');if(k==='tel'&&el.tagName==='A')el.href='tel:'+v.replace(/\s/g,'');if(k==='mail'&&el.tagName==='A')el.href='mailto:'+v;});
 if(!C.sample)document.getElementById('sampleNote').remove();
+if(!C.mail){document.getElementById('mailLine').remove();}
 if(C.owner&&C.street&&C.city)document.getElementById('impWarn').remove();
 document.getElementById('yr').textContent=new Date().getFullYear();
 document.title=C.name+' Agentur';

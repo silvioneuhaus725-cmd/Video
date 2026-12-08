@@ -324,7 +324,7 @@ async function letterPdf(l,t){
   d.setFontSize(11);d.text([l.f,...String(l.addr||'').split(',').map(s=>s.trim()).filter(Boolean)],20,55);
   d.text('Horn-Bad Meinberg, '+deDate(today()),190,95,{align:'right'});
   d.setFont('helvetica','bold');d.text(t.subject,20,105);d.setFont('helvetica','normal');
-  const lines=d.splitTextToSize(t.body,170);let y=115;
+  const lines=d.splitTextToSize(t.body.split(p.tel).join(p.tel.replace(/ /g,'\u00A0')),170);let y=115;
   lines.forEach(line=>{if(y>275){d.addPage();y=25;}d.text(line,20,y);y+=5.4;});
   return d.output('blob');
 }
