@@ -3060,5 +3060,410 @@
    "smoke": 0
   },
   "samples": 8
+ },
+ {
+  "id": "knaller-bettruhe",
+  "format": "knaller",
+  "hook": [
+   "18.000 €",
+   "fürs Liegen.",
+   "60 Tage lang."
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn du 60 Tage lang nur im Bett liegst?",
+    "scene": "room",
+    "actors": [
+     [
+      "😳",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "bed",
+    "ev": {},
+    "w": {
+     "clock": "08:00"
+    }
+   },
+   {
+    "say": "Genau dafür sucht das Deutsche Zentrum für Luft- und Raumfahrt in Köln Freiwillige.",
+    "scene": "room",
+    "actors": [
+     [
+      "🚀",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "day": 0
+    },
+    "w": {},
+    "tag": "WAHRE STUDIE",
+    "hot": [
+     "freiwillige."
+    ]
+   },
+   {
+    "say": "Für 60 Tage im Bett gab es zuletzt 18.000 Euro.",
+    "scene": "room",
+    "actors": [
+     [
+      "💶",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "w": {},
+    "boom": true,
+    "big": "18.000 €",
+    "sub": "für 60 Tage liegen",
+    "hot": [
+     "18.000"
+    ],
+    "tts": {
+     "18.000 Euro": "achtzehntausend Euro"
+    }
+   },
+   {
+    "say": "Der Haken: Das Kopfende ist um sechs Grad nach unten gekippt. Kein Kissen.",
+    "scene": "room",
+    "actors": [
+     [
+      "📐",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "bed",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "clock": "10:30"
+    },
+    "big": "−6°",
+    "sub": "Kopf nach unten",
+    "hot": [
+     "kissen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und eine Schulter muss immer die Matratze berühren. Beim Essen, beim Duschen, sogar auf der Toilette.",
+    "scene": "room",
+    "actors": [
+     [
+      "🚿",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "notes",
+    "ev": {
+     "notes": 0,
+     "day": 0
+    },
+    "w": {},
+    "tag": "DIE REGEL",
+    "hot": [
+     "immer",
+     "toilette."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Warum das Ganze? Dein Körper soll sich fühlen wie im Weltall.",
+    "scene": "room",
+    "actors": [
+     [
+      "🪐",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "window",
+    "ev": {},
+    "w": {},
+    "tag": "WARUM?",
+    "hot": [
+     "weltall."
+    ]
+   },
+   {
+    "say": "Tag eins. Dein Blut wandert Richtung Kopf. Dein Gesicht wird aufgedunsen, wie bei Astronauten.",
+    "scene": "room",
+    "actors": [
+     [
+      "🥵",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "tag": "TAG 1",
+    "hot": [
+     "kopf.",
+     "aufgedunsen,"
+    ]
+   },
+   {
+    "say": "Woche vier. Deine Muskeln merken, dass sie nicht mehr gebraucht werden.",
+    "scene": "room",
+    "actors": [
+     [
+      "💪",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "clock",
+    "ev": {
+     "drunk": 0
+    },
+    "w": {
+     "clock": "14:00"
+    },
+    "tag": "WOCHE 4",
+    "hot": [
+     "muskeln"
+    ]
+   },
+   {
+    "say": "Nach vier bis sechs Wochen im Bett verlieren Muskeln bis zu 40 Prozent ihrer Kraft.",
+    "scene": "danger",
+    "actors": [
+     [
+      "📉",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "drunk": 0,
+     "day": 0
+    },
+    "w": {},
+    "boom": true,
+    "big": "−40 %",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "Muskelkraft",
+    "hot": [
+     "40",
+     "kraft."
+    ],
+    "hot_red": true,
+    "tts": {
+     "40 Prozent": "vierzig Prozent"
+    }
+   },
+   {
+    "say": "Und deine Knochen? Die verlieren etwa ein Prozent ihrer Dichte. Pro Monat.",
+    "scene": "room",
+    "actors": [
+     [
+      "🦴",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 30"
+    },
+    "boom": true,
+    "big": "−1 %",
+    "sub": "Knochen pro Monat",
+    "hot": [
+     "monat."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ungefähr so viel wie bei Astronauten auf der Raumstation.",
+    "scene": "room",
+    "actors": [
+     [
+      "🛰️",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "window",
+    "ev": {},
+    "w": {},
+    "hot": [
+     "astronauten"
+    ]
+   },
+   {
+    "say": "Tag 60. Du darfst endlich aufstehen.",
+    "scene": "room",
+    "actors": [
+     [
+      "🎉",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "w": {},
+    "tag": "TAG 60",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "aufstehen."
+    ]
+   },
+   {
+    "say": "Doch dein Kreislauf ist das nicht mehr gewohnt. Dir wird schwindelig und die Beine fühlen sich an wie Pudding.",
+    "scene": "danger",
+    "actors": [
+     [
+      "😵‍💫",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "nausea": 0,
+     "day": 0
+    },
+    "w": {},
+    "hot": [
+     "schwindelig",
+     "pudding."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Deshalb bleibst du danach noch rund zwei Wochen zur Erholung dort.",
+    "scene": "room",
+    "actors": [
+     [
+      "🏥",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "calendar",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "cal": "TAG 75"
+    },
+    "hot": [
+     "erholung"
+    ]
+   },
+   {
+    "say": "Mit den Ergebnissen bereiten sich Astronauten auf lange Flüge vor, zum Beispiel zum Mars.",
+    "scene": "room",
+    "actors": [
+     [
+      "🚀",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "window",
+    "ev": {},
+    "w": {},
+    "hot": [
+     "mars."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Würdest du für 18.000 Euro 60 Tage im Bett bleiben? Schreib es in die Kommentare!",
+    "scene": "room",
+    "actors": [
+     [
+      "🤔",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "bed",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "clock": "07:00"
+    },
+    "big": "DU?",
+    "big_size": 140,
+    "hot": [
+     "kommentare!"
+    ],
+    "tts": {
+     "18.000 Euro": "achtzehntausend Euro"
+    }
+   }
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "bed",
+  "hook_ev": {
+   "day": 0
+  },
+  "hook_w": {
+   "clock": "08:00"
+  }
  }
 ]
