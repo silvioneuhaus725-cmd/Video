@@ -124,6 +124,11 @@ const telHref=t=>'tel:'+String(t||'').replace(/[^\d+]/g,'');
 
 const ST=[['neu','Neu','#9fb4ee'],['kontaktiert','Kontaktiert','#ffd166'],['gespraech','Gespräch','#ff9f6b'],['angebot','Angebot','#ff5a3c'],['gewonnen','Gewonnen','#14a06a'],['abgesagt','Abgesagt','#8a93ad']];
 const st=id=>ST.find(s=>s[0]===id)||ST[0];
+const CHK=[['none','Keine eigene Website',0,'hat keine eigene Website'],['fb','Nur Facebook/Instagram',0,'ist nur über Facebook oder Instagram zu finden'],['dir','Nur Branchenbuch/Portale',0,'ist nur in Branchenbüchern und Portalen zu finden'],
+ ['mobile','Auf dem Handy schwer lesbar',1,'Auf dem Handy ist die Seite schwer zu lesen und zu bedienen.'],['https','Browser zeigt „Nicht sicher“',1,'Der Browser warnt beim Aufruf mit „Nicht sicher“, das schreckt viele Besucher ab.'],
+ ['old','Wirkt veraltet',1,'Die Seite wirkt etwas in die Jahre gekommen.'],['info','Öffnungszeiten/Preise fehlen',1,'Öffnungszeiten oder Preise sind nicht auf den ersten Blick zu finden.'],
+ ['call','Telefon schwer zu finden',1,'Die Telefonnummer findet man nicht sofort, auf dem Handy fehlt ein Anruf-Knopf.'],['imp','Impressum/Datenschutz fehlt',1,'Impressum oder Datenschutzerklärung fehlen oder sind unvollständig. Das kann rechtlich teuer werden.'],
+ ['slow','Lädt sehr langsam',1,'Die Seite lädt sehr langsam, viele Besucher springen dann ab.']];
 const PK=[['Start',990,'Onepager mit bis zu 5 Abschnitten, Handy-optimiert, Kontaktformular, Impressum und Datenschutz, fertig in ca. 2 Wochen'],['Business',2490,'Bis zu 8 Unterseiten, Texte, Google-Unternehmensprofil und lokales SEO, Galerie und Karte, fertig in ca. 3 Wochen'],['Shop',4900,'Online-Shop bis 100 Produkte mit PayPal, Karte und Rechnung, Einweisung, fertig in ca. 4 Wochen']];
 
 /* ---------- Zustand ---------- */
@@ -207,6 +212,8 @@ function leadSheet(id){
   <label for="la">Adresse</label><input id="la" value="${esc(l.addr)}" placeholder="Straße Nr., PLZ Ort">
   <div class="row"><div><label for="ls">Status</label><select id="ls">${ST.map(s=>`<option value="${s[0]}"${s[0]===l.s?' selected':''}>${s[1]}</option>`).join('')}</select></div><div><label for="lx">Nächster Schritt am</label><input id="lx" type="date" value="${esc(l.next||'')}"></div></div>
   <div class="row"><div><label for="lw">Auftragswert (€)</label><input id="lw" type="number" min="0" step="10" value="${esc(l.w)}"></div></div>
+  <label>Website-Check <span class="meta" style="font-weight:400">(kurz bei Google nachsehen und abhaken)</span></label>
+  <div class="quick" id="chk">${CHK.map(c=>`<label style="display:flex;gap:8px;align-items:center;margin:0;font-weight:500;min-height:44px;padding:6px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--card);font-size:14px;cursor:pointer"><input type="checkbox" value="${c[0]}" style="width:20px;height:20px;min-height:0;flex:none"${(l.chk||[]).includes(c[0])?' checked':''}>${c[1]}</label>`).join('')}</div>
   <label for="lh">Aufhänger fürs Gespräch</label><input id="lh" value="${esc(l.hook||'')}" placeholder="z. B. hat nur eine Facebook-Seite">
   <label for="ln">Notizen</label><textarea id="ln" placeholder="Ansprechpartner, Wünsche, …">${esc(l.n)}</textarea>
   <div class="row" style="margin-top:14px"><button class="btn w" data-save>Speichern</button></div>
@@ -214,7 +221,10 @@ function leadSheet(id){
   <h3 style="margin-top:20px">Verlauf</h3><ul class="log">${l.log.length?l.log.slice().reverse().map(e=>`<li><time>${esc(deDate((e.d||'').slice(0,10)))}</time><span>${esc(e.t)}</span></li>`).join(''):'<li><span class="meta">Noch nichts eingetragen.</span></li>'}</ul>
   <button class="btn g w" data-del style="margin-top:16px;color:var(--acc)">Firma löschen</button>`:''}`;
   $('#sheet').classList.add('on');
-  const read=()=>({...l,f:$('#lf').value.trim(),b:$('#lb').value.trim(),tel:$('#lt').value.trim(),addr:$('#la').value.trim(),s:$('#ls').value,next:$('#lx').value,w:+$('#lw').value||0,hook:$('#lh').value.trim(),n:$('#ln').value});
+  const read=()=>({...l,f:$('#lf').value.trim(),b:$('#lb').value.trim(),tel:$('#lt').value.trim(),addr:$('#la').value.trim(),s:$('#ls').value,next:$('#lx').value,w:+$('#lw').value||0,hook:$('#lh').value.trim(),n:$('#ln').value,chk:[...document.querySelectorAll('#chk input:checked')].map(i=>i.value)});
+  const autoHook=()=>{const on=[...document.querySelectorAll('#chk input:checked')].map(i=>CHK.find(c=>c[0]===i.value));const none=on.filter(c=>!c[2]),bad=on.filter(c=>c[2]);const h=$('#lh');if(h.value&&!h.dataset.auto)return;
+    h.value=none.length?none.map(c=>c[3]).join(' und '):bad.length?'Website hat Mängel: '+bad.map(c=>c[1].toLowerCase()).join(', '):'';h.dataset.auto=1;};
+  $('#chk').addEventListener('change',autoHook);$('#lh').addEventListener('input',e=>{delete e.target.dataset.auto;});
   box.onclick=async e=>{
     const t=e.target.closest('button');if(!t)return;
     if(t.dataset.close!==undefined)return closeSheet();
@@ -243,15 +253,20 @@ const closeSheet=()=>{$('#sheet').classList.remove('on');$('#sheetBox').innerHTM
 /* ---------- Texte ---------- */
 const P=()=>({owner:S.prof.owner||'[Dein Name]',agency:S.prof.agency||'Bauplan Web',street:S.prof.street||'[Straße Nr.]',city:S.prof.city||'[PLZ Ort]',tel:S.prof.tel||'[Handynummer]',mail:S.prof.mail||'[E-Mail]',web:S.prof.web||''});
 function buildText(type,l,pk){
-  const p=P(),f=l?.f||'[Firma]',hook=l?.hook?l.hook.replace(/^(nur|hat)\s/i,m=>m.toLowerCase()):'';
+  const flaws=CHK.filter(c=>c[2]&&(l?.chk||[]).includes(c[0]));
+  const p=P(),f=l?.f||'[Firma]',hook=flaws.length?'':l?.hook?l.hook.replace(/^(nur|hat)\s/i,m=>m.toLowerCase()):'';
   const pkg=PK[pk];
   if(type==='brief')return {subject:`Ein kostenloser Website-Entwurf für ${f}`,body:`Guten Tag,
 
 mein Name ist ${p.owner}. Ich komme aus Horn-Bad Meinberg und baue mit ${p.agency} Websites für Firmen hier in der Region.
 
-${hook?`Bei der Suche nach ${f} im Internet ist mir aufgefallen: ${f} ${hook}. `:'Bei der Suche nach Ihrer Firma im Internet habe ich keine eigene, aktuelle Website gefunden. '}Dabei suchen heute die meisten Kunden zuerst auf dem Handy nach Öffnungszeiten, Telefonnummer und Leistungen, und rufen dann direkt an.
+${flaws.length?`Ich habe mir die Website von ${f} angesehen und dabei ein paar Dinge bemerkt, die Sie Kunden kosten können:
 
-Ich würde Ihnen gern zeigen, wie eine Website für ${f} aussehen könnte. Den Entwurf mache ich kostenlos und unverbindlich. Wenn er Ihnen gefällt, gibt es die fertige Website ab 990 € zum Festpreis, in zwei bis vier Wochen online, inklusive Impressum und Datenschutz.
+${flaws.map(c=>'– '+c[3]).join('\n')}
+
+Die meisten Kunden suchen heute zuerst auf dem Handy und entscheiden in wenigen Sekunden, ob sie anrufen oder weiterklicken.`:`${hook?`Bei der Suche nach ${f} im Internet ist mir aufgefallen: ${f} ${hook}. `:'Bei der Suche nach Ihrer Firma im Internet habe ich keine eigene, aktuelle Website gefunden. '}Dabei suchen heute die meisten Kunden zuerst auf dem Handy nach Öffnungszeiten, Telefonnummer und Leistungen, und rufen dann direkt an.`}
+
+Ich würde Ihnen gern zeigen, wie ${flaws.length?'eine moderne, neue':'eine'} Website für ${f} aussehen könnte. Den Entwurf mache ich kostenlos und unverbindlich. Wenn er Ihnen gefällt, gibt es die fertige Website ab 990 € zum Festpreis, in zwei bis vier Wochen online, inklusive Impressum und Datenschutz.
 
 Rufen Sie mich gern an oder schreiben Sie mir eine kurze Nachricht, auch per WhatsApp: ${p.tel}. Da ich tagsüber oft auf Montage bin, rufe ich Sie in jedem Fall am selben Tag zurück.
 
