@@ -199,7 +199,8 @@ function leadSheet(id){
   ${l0?`<label>Was ist passiert?</label><div class="quick">
     <button class="btn g sm" data-q="nicht">Nicht erreicht</button><button class="btn g sm" data-q="rueckruf">Rückruf vereinbart</button>
     <button class="btn g sm" data-q="interesse">Hat Interesse</button><button class="btn g sm" data-q="brief">Brief geschickt</button>
-    <button class="btn g sm" data-q="angebot">Angebot geschickt</button><button class="btn g sm" data-q="nein">Kein Interesse</button>
+    <button class="btn g sm" data-q="erlaubt">Darf E-Mail schicken</button><button class="btn g sm" data-q="angebot">Angebot geschickt</button>
+    <button class="btn g sm" data-q="nein" style="grid-column:1/-1">Kein Interesse</button>
     <button class="btn sm" data-q="ja" style="grid-column:1/-1;background:var(--win)">Auftrag bekommen!</button></div>`:''}
   <label for="lf">Firma</label><input id="lf" value="${esc(l.f)}" placeholder="z. B. Friseur Schnittig">
   <div class="row"><div><label for="lb">Branche</label><input id="lb" value="${esc(l.b)}" placeholder="Friseur"></div><div><label for="lt">Telefon</label><input id="lt" type="tel" value="${esc(l.tel)}" placeholder="05234 …"></div></div>
@@ -218,7 +219,7 @@ function leadSheet(id){
     const t=e.target.closest('button');if(!t)return;
     if(t.dataset.close!==undefined)return closeSheet();
     if(t.dataset.save!==undefined){const v=read();if(!v.f){toast('Bitte einen Firmennamen eingeben');return;}await saveLead(v);closeSheet();toast('Gespeichert');}
-    if(t.dataset.q){const Q={nicht:['Nicht erreicht','kontaktiert',2],rueckruf:['Rückruf vereinbart','kontaktiert',1],interesse:['Hat Interesse','gespraech',2],brief:['Brief geschickt','kontaktiert',7],angebot:['Angebot geschickt','angebot',4],nein:['Kein Interesse','abgesagt',0],ja:['Auftrag bekommen','gewonnen',0]}[t.dataset.q];
+    if(t.dataset.q){const Q={nicht:['Nicht erreicht','kontaktiert',2],rueckruf:['Rückruf vereinbart','kontaktiert',1],interesse:['Hat Interesse','gespraech',2],brief:['Brief geschickt','kontaktiert',7],angebot:['Angebot geschickt','angebot',4],nein:['Kein Interesse','abgesagt',0],erlaubt:['Am Telefon zugestimmt, dass ich eine E-Mail mit Entwurf schicken darf','gespraech',3],ja:['Auftrag bekommen','gewonnen',0]}[t.dataset.q];
       const v=read();v.log=[...v.log,{d:nowStamp(),t:Q[0]}];if(t.dataset.q!=='nicht'||v.s==='neu')v.s=Q[1];v.next=Q[2]?addDays(Q[2]):'';await saveLead(v);closeSheet();toast(Q[0]+' eingetragen'+(Q[2]?', Erinnerung am '+deDate(v.next):''));if(t.dataset.q==='ja')setTimeout(()=>{S.view='geld';render();invSheet(v.id);},400);}
     if(t.dataset.brief!==undefined){await saveLead(read());closeSheet();S.view='texte';S.textLead=l.id;S.textType='brief';S.aiText=null;render();}
     if(t.dataset.rech!==undefined){await saveLead(read());closeSheet();S.view='geld';render();invSheet(l.id);}
@@ -277,6 +278,21 @@ Mit freundlichen Grüßen
 
 ${p.owner}
 ${p.agency}`};
+  if(type==='mail')return {subject:`Wie besprochen: Ihr kostenloser Website-Entwurf für ${f}`,body:`Guten Tag,
+
+vielen Dank für das kurze Telefonat. Wie besprochen schicke ich Ihnen hier meinen kostenlosen Vorschlag, wie eine Website für ${f} aussehen könnte.
+
+[Entwurf als Bild oder Link anhängen]
+
+Die fertige Website gibt es ab 990 € zum Festpreis, in zwei bis vier Wochen online, perfekt für das Handy und inklusive Impressum und Datenschutz. Gern passe ich den Entwurf an Ihre Wünsche an.
+
+Melden Sie sich einfach per Antwort auf diese E-Mail oder per Telefon und WhatsApp: ${p.tel}. Tagsüber bin ich oft auf Montage, rufe aber am selben Tag zurück.
+
+Mit freundlichen Grüßen
+${p.owner}
+${p.agency}
+${p.tel}
+${p.mail}`};
   return {subject:`Kurze Nachfrage zur Website von ${f}`,body:`Guten Tag,
 
 vor ein paar Tagen habe ich Ihnen einen Vorschlag für eine Website für ${f} geschickt. Ich wollte kurz nachfragen, ob Sie schon Gelegenheit hatten, ihn anzuschauen.
@@ -293,14 +309,15 @@ function vTexte(){
   const l=S.leads.find(x=>x.id===S.textLead);const t=S.aiText||buildText(S.textType,l,S.textPk);
   const missing=!S.prof.owner||!S.prof.tel||!S.prof.street;
   $('#view').innerHTML=`${missing?`<div class="card" style="border-color:var(--acc)"><b>Erst dein Profil ausfüllen.</b><p class="note">Ohne Name, Adresse und Telefon kann der Kunde dich nicht erreichen. <button class="btn sm" data-go="profil" style="margin-left:6px">Zum Profil</button></p></div>`:''}
-  <div class="filters" role="group" aria-label="Art des Textes">${[['brief','Werbebrief'],['nachfassen','Nachfassen'],['angebot','Angebot']].map(([k,n])=>`<button data-tt="${k}" aria-pressed="${S.textType===k}">${n}</button>`).join('')}</div>
+  <div class="filters" role="group" aria-label="Art des Textes">${[['brief','Werbebrief'],['nachfassen','Nachfassen'],['mail','E-Mail nach Telefonat'],['angebot','Angebot']].map(([k,n])=>`<button data-tt="${k}" aria-pressed="${S.textType===k}">${n}</button>`).join('')}</div>
   <div class="row"><div><label for="tl">Für welche Firma?</label><select id="tl"><option value="">Firma wählen…</option>${S.leads.map(x=>`<option value="${esc(x.id)}"${x.id===S.textLead?' selected':''}>${esc(x.f)}</option>`).join('')}</select></div>
   ${S.textType==='angebot'?`<div><label for="tp">Paket</label><select id="tp">${PK.map((p,i)=>`<option value="${i}"${i===S.textPk?' selected':''}>${p[0]} · ${eur(p[1])}</option>`).join('')}</select></div>`:''}</div>
   <label>Vorschau${S.aiText?' (von der KI angepasst)':''}</label>
   <div class="paper" id="paper">${l?`${esc(l.f)}\n${esc(l.addr||'[Adresse der Firma]')}\n\n`:''}<b>${esc(t.subject)}</b>\n\n${esc(t.body)}</div>
-  <div class="row" style="margin-top:12px"><button class="btn a" data-pdf ${l?'':'disabled'}>Als PDF speichern</button><button class="btn g" data-copy>Text kopieren</button></div>
+  <div class="row" style="margin-top:12px">${S.textType==='mail'?'':`<button class="btn a" data-pdf ${l?'':'disabled'}>Als PDF speichern</button>`}<button class="btn g" data-copy>Text kopieren</button></div>
   <div class="card" style="margin-top:16px" id="aiBox" hidden><h3>KI-Helfer</h3><p class="note" style="margin-top:4px">Macht den Brief persönlicher, passend zu Branche und Notizen der Firma.</p><div class="row" style="margin-top:10px"><button class="btn" data-ai ${l?'':'disabled'}>Persönlicher machen</button>${S.aiText?'<button class="btn g" data-ai-reset>Original</button>':''}</div>
   <label for="reply">Oder: Nachricht eines Kunden einfügen, die KI schreibt eine Antwort</label><textarea id="reply" placeholder="z. B. „Was kostet das genau und wie lange dauert es?“"></textarea><button class="btn g w" data-reply style="margin-top:8px">Antwort schreiben</button><div class="paper" id="replyOut" style="margin-top:10px" hidden></div></div>
+  ${S.textType==='mail'?'<p class="note"><b>Nur verschicken, wenn die Firma am Telefon zugestimmt hat.</b> Tippe dafür bei der Firma auf „Darf E-Mail schicken“, dann ist die Zustimmung mit Datum im Verlauf gespeichert.</p>':''}
   <p class="note">Briefe verschicken: PDF bei einem Online-Briefdienst hochladen (z. B. Online-Brief der Deutschen Post). Werbebriefe an Firmen sind erlaubt, Werbe-E-Mails an fremde Firmen nicht.</p>`;
   $('#tl').onchange=e=>{S.textLead=e.target.value;S.aiText=null;vTexte();};
   const tp=$('#tp');if(tp)tp.onchange=e=>{S.textPk=+e.target.value;S.aiText=null;vTexte();};
