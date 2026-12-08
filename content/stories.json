@@ -3465,5 +3465,323 @@
   "hook_w": {
    "clock": "08:00"
   }
+ },
+ {
+  "id": "ueberleben-6-gas",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 6,
+  "hook": [
+   "Teil 6: GASGERUCH!",
+   "Ein falscher Klick",
+   "und es knallt."
+  ],
+  "cards": {
+   "fett": [
+    "Ein Glas Wasser drüberkippen",
+    "Herd aus, Metalldeckel drauf",
+    "Pfanne schnell zur Spüle tragen"
+   ],
+   "gas": [
+    "Licht an und das Leck suchen",
+    "Fenster auf, raus, draußen 112",
+    "Drinnen sofort 112 anrufen"
+   ]
+  },
+  "hook_emoji": "💥",
+  "world": "blender:kitchen",
+  "hook_shot": "stove",
+  "hook_ev": {},
+  "samples": 8,
+  "beats": [
+   {
+    "say": "Teil fünf: Fettbrand in deiner Küche. Was machst du?",
+    "scene": "room",
+    "cards": "fett",
+    "tag": "AUFLÖSUNG TEIL 5",
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
+   },
+   {
+    "say": "Richtig ist Antwort B: Herd aus und einen Metalldeckel drauf.",
+    "scene": "room",
+    "cards": "fett",
+    "reveal": true,
+    "correct": 1,
+    "hot": [
+     "b:",
+     "metalldeckel"
+    ],
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0,
+     "lid": 1.2
+    }
+   },
+   {
+    "say": "Der Deckel nimmt dem Feuer den Sauerstoff. Und es geht aus.",
+    "scene": "room",
+    "actors": [
+     [
+      "🫕",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "sauerstoff."
+    ],
+    "shot": "stove",
+    "ev": {
+     "lid": 0,
+     "smoke": 0
+    }
+   },
+   {
+    "say": "Aber niemals Wasser! Ein Liter Wasser wird auf heißem Fett zu rund 1700 Litern Dampf.",
+    "scene": "danger",
+    "boom": true,
+    "big": "1 L → 1700 L",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "Wasser wird zu Dampf",
+    "actors": [
+     [
+      "💧",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "niemals",
+     "wasser!"
+    ],
+    "hot_red": true,
+    "tts": {
+     "1700 Litern": "siebzehnhundert Litern"
+    },
+    "shot": "stove",
+    "ev": {
+     "fire": 0,
+     "smoke": 0,
+     "water": 1.5
+    }
+   },
+   {
+    "say": "Der Dampf reißt das brennende Fett mit. Eine riesige Stichflamme. Fettexplosion.",
+    "scene": "danger",
+    "boom": true,
+    "big": "FETTEXPLOSION",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "💥",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "fettexplosion."
+    ],
+    "hot_red": true,
+    "shot": "hood",
+    "ev": {
+     "fire": 0,
+     "smoke": 0,
+     "water": 0
+    }
+   },
+   {
+    "say": "Und die Pfanne wegtragen? Dabei schwappt brennendes Fett über und du verbrennst dich.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🔥",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "verbrennst"
+    ],
+    "hot_red": true,
+    "shot": "guy",
+    "ev": {
+     "fire": 0,
+     "smoke": 0
+    }
+   },
+   {
+    "say": "Wird es zu groß: raus aus der Küche, Tür zu und 112 anrufen.",
+    "scene": "room",
+    "tag": "MERK DIR DAS",
+    "actors": [
+     [
+      "🚒",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "tür",
+     "112"
+    ],
+    "shot": "door",
+    "ev": {
+     "smoke": 0
+    }
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "boom": true,
+    "tag": "TEIL 6",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "👃",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Du kommst nach Hause. Schon an der Tür riecht es komisch. Nach faulen Eiern.",
+    "scene": "room",
+    "actors": [
+     [
+      "🤢",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "faulen",
+     "eiern."
+    ],
+    "shot": "door",
+    "ev": {}
+   },
+   {
+    "say": "Gas! Irgendwo in der Küche tritt Gas aus.",
+    "scene": "danger",
+    "boom": true,
+    "big": "GAS!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "⚠️",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "gas!"
+    ],
+    "hot_red": true,
+    "shot": "stove",
+    "ev": {}
+   },
+   {
+    "say": "Ein einziger Funke kann jetzt reichen. Was machst du?",
+    "scene": "danger",
+    "actors": [
+     [
+      "😱",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "funke"
+    ],
+    "hot_red": true,
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Antwort A: Du machst das Licht an und suchst das Leck.",
+    "scene": "room",
+    "cards": "gas",
+    "card_in": 1,
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Antwort B: Du reißt die Fenster auf, gehst raus und rufst draußen die 112 an.",
+    "scene": "room",
+    "cards": "gas",
+    "card_in": 2,
+    "shot": "hood",
+    "ev": {}
+   },
+   {
+    "say": "Oder Antwort C: Du rufst sofort in der Wohnung die 112 an.",
+    "scene": "room",
+    "cards": "gas",
+    "card_in": 3,
+    "shot": "table",
+    "ev": {}
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "gas",
+    "shot": "stove",
+    "ev": {}
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 7. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "cards": "gas",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ],
+    "shot": "wide",
+    "ev": {}
+   }
+  ]
  }
 ]
