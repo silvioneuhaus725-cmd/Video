@@ -50,7 +50,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .plan text{font:500 13px Archivo,sans-serif;fill:#fff}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:rgba(255,255,255,.35);border-top:1px solid rgba(255,255,255,.35)}
 .facts div{background:var(--bp);padding:18px 16px}
-.facts b{display:block;font-size:26px;font-weight:800;white-space:nowrap}
+.facts b{display:block;font-size:clamp(20px,4vw,26px);font-weight:800;line-height:1.15;margin-bottom:4px}
 .sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
 .sec-h p{color:var(--mute);font-size:17px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -125,11 +125,21 @@ footer p{opacity:.85;font-size:15px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none!important}}
 .draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 2.4s ease-out .2s forwards}
 @keyframes d{to{stroke-dashoffset:0}}
+.modal{display:none;position:fixed;inset:0;z-index:20;background:rgba(5,12,35,.6);padding:16px;overflow:auto}
+.modal.show{display:grid;place-items:start center}
+.modal .box{background:var(--card);color:var(--ink);max-width:720px;width:100%;border-radius:12px;padding:clamp(22px,4vw,40px);margin:4vh 0;position:relative}
+.modal h2{font-size:32px;margin-bottom:8px}
+.modal p{margin-top:14px}
+.modal .sub,.modal .blank{color:var(--mute);font-size:14px}
+.modal .blank{border-top:1px solid var(--rule);padding-top:12px;margin-top:20px}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:transparent;color:var(--ink);font-size:28px;cursor:pointer;border-radius:6px}
+.x:hover{background:var(--rule)}
+footer a{color:#fff}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="2" y="2" width="24" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M2 9h24M9 9v17" stroke="#fff" stroke-width="2.5"/><circle cx="18" cy="18" r="3" fill="#ff5a3c"/></svg>Bauplan Web</a>
+  <a class="logo" href="#top"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="2" y="2" width="24" height="24" rx="3" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M2 9h24M9 9v17" stroke="#fff" stroke-width="2.5"/><circle cx="18" cy="18" r="3" fill="#ff5a3c"/></svg><span data-c="name">Bauplan Web</span></a>
   <div class="links"><a href="#leistungen">Leistungen</a><a href="#pakete">Pakete</a><a href="#rechner">Preisrechner</a><a href="#ablauf">Ablauf</a><a href="#faq">FAQ</a></div>
   <a class="btn a" href="#kontakt">Angebot anfragen</a>
 </div></nav>
@@ -207,8 +217,8 @@ footer p{opacity:.85;font-size:15px}
   <div>
     <h2>Lassen Sie uns über Ihre Website reden.</h2>
     <p style="margin-top:16px;font-size:18px;opacity:.95">Das Erstgespräch dauert 20 Minuten und ist kostenlos. Danach bekommen Sie innerhalb von zwei Tagen ein festes Angebot.</p>
-    <p style="margin-top:24px">Telefon: 0151 555 01 23<br>E-Mail: hallo@bauplan-web.example</p>
-    <p class="note" style="color:#fff;opacity:.75">Telefonnummer und E-Mail sind Beispieldaten.</p>
+    <p style="margin-top:24px">Telefon: <a data-c="tel" href="#">0151 555 01 23</a><br>E-Mail: <a data-c="mail" href="#">hallo@bauplan-web.example</a></p>
+    <p class="note" id="sampleNote" style="color:#fff;opacity:.75">Telefonnummer und E-Mail sind Beispieldaten.</p>
   </div>
   <div>
     <form id="form" novalidate>
@@ -225,7 +235,7 @@ footer p{opacity:.85;font-size:15px}
     </form>
     <div class="ok" id="ok">
       <h3>Danke! Ihre Anfrage ist vorbereitet.</h3>
-      <p style="margin-top:8px">Diese Vorschau verschickt noch nichts. Kopieren Sie den Text und senden Sie ihn per E-Mail, bis das Formular angebunden ist.</p>
+      <p style="margin-top:8px" id="okMsg">Diese Vorschau verschickt noch nichts. Kopieren Sie den Text und senden Sie ihn per E-Mail, bis das Formular angebunden ist.</p>
       <pre id="okText"></pre>
       <button class="btn" type="button" id="copy">Text kopieren</button>
       <button class="btn" type="button" id="again" style="background:transparent;color:#0d1530;border-color:#0d1530;margin-left:8px">Neue Anfrage</button>
@@ -234,12 +244,54 @@ footer p{opacity:.85;font-size:15px}
 </div></section>
 
 <footer><div class="wrap">
-  <div><a class="logo" href="#top">Bauplan Web</a><p style="margin-top:8px">Websites für Firmen aus der Region.</p></div>
-  <p>Impressum · Datenschutz · AGB<br>© 2026 Bauplan Web</p>
+  <div><a class="logo" href="#top" data-c="name">Bauplan Web</a><p style="margin-top:8px">Websites für Firmen aus der Region.</p></div>
+  <p><a href="#" data-open="impressum">Impressum</a> · <a href="#" data-open="datenschutz">Datenschutz</a><br>© <span id="yr">2026</span> <span data-c="name">Bauplan Web</span></p>
 </div></footer>
+
+<div class="modal" id="impressum" role="dialog" aria-modal="true" aria-labelledby="impH"><div class="box">
+  <button class="x" type="button" data-close aria-label="Schließen">×</button>
+  <h2 id="impH">Impressum</h2>
+  <p class="sub">Angaben gemäß § 5 DDG</p>
+  <p><b data-c="owner"></b><br><span data-c="name"></span><br><span data-c="street"></span><br><span data-c="city"></span></p>
+  <p><b>Kontakt</b><br>Telefon: <span data-c="tel"></span><br>E-Mail: <span data-c="mail"></span></p>
+  <p><b>Umsatzsteuer</b><br><span data-c="ust"></span></p>
+  <p><b>Verantwortlich für den Inhalt</b><br><span data-c="owner"></span>, Anschrift wie oben</p>
+  <p><b>Streitschlichtung</b><br>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+  <p class="blank" id="impWarn">Leere Felder bitte im CONFIG-Block der Datei ausfüllen, bevor die Seite online geht.</p>
+</div></div>
+
+<div class="modal" id="datenschutz" role="dialog" aria-modal="true" aria-labelledby="dsH"><div class="box">
+  <button class="x" type="button" data-close aria-label="Schließen">×</button>
+  <h2 id="dsH">Datenschutzerklärung</h2>
+  <p><b>1. Verantwortlicher</b><br><span data-c="owner"></span>, <span data-c="street"></span>, <span data-c="city"></span>, E-Mail: <span data-c="mail"></span></p>
+  <p><b>2. Hosting</b><br>Diese Website wird bei <span data-c="host"></span> gehostet. Beim Aufruf werden technisch notwendige Daten (IP-Adresse, Datum, Uhrzeit, aufgerufene Seite, Browser) in Server-Logfiles gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (sicherer Betrieb der Website).</p>
+  <p><b>3. Kontaktformular und E-Mail</b><br>Wenn Sie uns über das Formular oder per E-Mail schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO). Das Formular wird über den Dienst Formspree (Formspree Inc., USA) übermittelt. Wir löschen Ihre Daten, wenn die Anfrage erledigt ist und keine Aufbewahrungspflicht besteht.</p>
+  <p><b>4. Schriftarten</b><br>Diese Seite lädt Schriftarten von Google Fonts (Google Ireland Limited). Dabei wird Ihre IP-Adresse an Google übertragen. Tipp: Schriften lokal einbinden, dann entfällt dieser Punkt.</p>
+  <p><b>5. Cookies</b><br>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste.</p>
+  <p><b>6. Ihre Rechte</b><br>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde.</p>
+  <p class="blank">Vorlage ohne Gewähr. Vor dem Livegang mit einem Generator (z.&nbsp;B. eRecht24 oder Datenschutz-Generator.de) prüfen.</p>
+</div></div>
 
 <script>
 {
+/* ===== CONFIG: hier deine echten Daten eintragen ===== */
+const C={
+  name:'Bauplan Web',            // Name deiner Agentur
+  owner:'',                       // Dein vollständiger Name (Pflicht fürs Impressum)
+  street:'',                      // Straße und Hausnummer
+  city:'',                        // PLZ und Ort
+  tel:'0151 555 01 23',           // Deine Telefonnummer
+  mail:'hallo@bauplan-web.example',// Deine E-Mail
+  ust:'Gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmer).',
+  host:'Netlify (Netlify Inc., USA)',// Wo die Seite gehostet wird
+  formspree:'',                   // Formspree-ID, z. B. 'xyzabcd' (formspree.io → New Form)
+  sample:true                     // auf false setzen, sobald Telefon und E-Mail echt sind
+};
+document.querySelectorAll('[data-c]').forEach(el=>{const k=el.dataset.c,v=C[k];el.textContent=v||('['+({owner:'Dein Name',street:'Straße und Hausnummer',city:'PLZ und Ort'}[k]||k)+' fehlt]');if(k==='tel'&&el.tagName==='A')el.href='tel:'+v.replace(/\s/g,'');if(k==='mail'&&el.tagName==='A')el.href='mailto:'+v;});
+if(!C.sample)document.getElementById('sampleNote').remove();
+if(C.owner&&C.street&&C.city)document.getElementById('impWarn').remove();
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.title=C.name+' Agentur';
 const eur=n=>n.toLocaleString('de-DE')+' €';
 const P=[
  {n:'Start',p:990,d:'Für Selbstständige, die schnell online sein wollen.',f:['Onepager mit bis zu 5 Abschnitten','Handy-optimiert','Kontaktformular und Anruf-Knopf','Impressum und Datenschutz','Fertig in ca. 2 Wochen']},
@@ -305,17 +357,25 @@ document.getElementById('pkgs').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('toForm').addEventListener('click',()=>{sel.selectedIndex=3;const m=document.getElementById('fMsg');if(!m.value)m.value=summary;});
 
 const form=document.getElementById('form'),ok=document.getElementById('ok'),err=document.getElementById('err');
-form.addEventListener('submit',e=>{
+form.addEventListener('submit',async e=>{
   e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
   if(!v('fName')){err.textContent='Bitte geben Sie Ihren Namen ein.';return;}
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('fMail'))){err.textContent='Bitte geben Sie eine gültige E-Mail-Adresse ein.';return;}
   err.textContent='';
   document.getElementById('okText').textContent=`Name: ${v('fName')}\nFirma: ${v('fFirma')||'–'}\nE-Mail: ${v('fMail')}\nTelefon: ${v('fTel')||'–'}\nInteresse: ${sel.value}\n\n${v('fMsg')}`;
-  form.style.display='none';ok.classList.add('show');
+  const show=(sent)=>{form.style.display='none';ok.classList.add('show');if(sent){document.getElementById('okMsg').textContent='Ihre Anfrage ist bei uns angekommen. Wir melden uns innerhalb von 24 Stunden.';document.getElementById('okText').style.display='none';document.getElementById('copy').style.display='none';}};
+  if(C.formspree){
+    const btn=form.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Wird gesendet…';
+    try{const r=await fetch('https://formspree.io/f/'+C.formspree,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:v('fName'),firma:v('fFirma'),email:v('fMail'),telefon:v('fTel'),interesse:sel.value,nachricht:v('fMsg')})});show(r.ok);}
+    catch(_){show(false);}
+    btn.disabled=false;btn.textContent='Anfrage absenden';
+  }else show(false);
 });
 document.getElementById('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('okText').textContent);e.target.textContent='Kopiert';}catch(_){e.target.textContent='Bitte markieren und kopieren';}});
-document.getElementById('again').addEventListener('click',()=>{form.reset();ok.classList.remove('show');form.style.display='';});
+document.getElementById('again').addEventListener('click',()=>{form.reset();ok.classList.remove('show');form.style.display='';document.getElementById('okText').style.display='';document.getElementById('copy').style.display='';});
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();document.getElementById(o.dataset.open).classList.add('show');}if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))document.querySelectorAll('.modal.show').forEach(m=>m.classList.remove('show'));});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal.show').forEach(m=>m.classList.remove('show'));});
 
 const svg=document.getElementById('plan');
 const draw=()=>{
