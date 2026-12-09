@@ -7,7 +7,7 @@ Version 3 – Stil viraler Shorts:
 - Wort-genaues Timing über Spracherkennung (faster-whisper) der erzeugten Stimme
 - große Illustration pro Satz mit Federeffekt + leichtem Wackeln
 - Abschluss ohne gesprochenen Aufruf: kurzer „Folgen“-Hinweis, dann sauberer Loop
-- Stimme: Piper „Thorsten“ high (CC0) · Illustrationen: Noto Color Emoji (OFL)
+- Stimme: Chatterbox Multilingual (MIT), geklont aus Thorsten-Voice (CC-BY 4.0), tiefer gelegt · Illustrationen: Noto Color Emoji (OFL)
 - Ton: selbst erzeugte Musik + Effekte (keine Urheberrechtsrisiken)
 
 Nutzung:
@@ -41,7 +41,19 @@ W, H, FPS, SR = 1080, 1920, 30, 44100
 GAP = 0.22          # Pause zwischen Sätzen
 LEAD = 0.15         # Stille vor dem ersten Wort
 CTA_LEN = 1.6       # Länge des „Folgen“-Abschlusses
-SPEED = 0.92        # <1 = schneller sprechen
+SPEED = 0.92        # <1 = schneller sprechen (nur Piper)
+
+# Stimme: "chatterbox" (Standard, natürlich, tief/dunkel) oder "piper" (alt, schnell)
+TTS_ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")
+CB_PY = Path(os.environ.get("CHATTERBOX_PY", ROOT / ".venv-chatterbox" / "bin" / "python"))
+CB_REF = ROOT / "assets" / "voices" / "thorsten-echt-ref.wav"   # Thorsten-Voice, CC-BY 4.0
+CB_EX, CB_CFG = 0.65, 0.4   # Ausdruck (spannend) / Tempo-Führung (niedrig = entspannter)
+CB_PITCH = float(os.environ.get("CB_PITCH", -2.5))              # Halbtöne tiefer = dunkle, tiefe Stimme
+CB_TRIES = 3                # Neuversuche, wenn die Spracherkennung Wörter vermisst
+CB_FILTER = (f"rubberband=pitch={2 ** (CB_PITCH / 12):.5f}:formant=shifted:transients=smooth,"
+             "highpass=f=60,equalizer=f=120:t=q:w=1:g=3,equalizer=f=350:t=q:w=1:g=-2,"
+             "equalizer=f=3000:t=q:w=1.2:g=3,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,"
+             "loudnorm=I=-15:TP=-1:LRA=7,aresample=44100")   # so laut wie Piper, sonst übertönt die Musik
 HANDLE = "@warum.eigentlichnicht"
 CTA_RE = re.compile(r"^folge für mehr", re.I)
 
@@ -117,14 +129,91 @@ def _tts_synth(text, wav_path):
     )
 
 
+_cb_proc = None
+
+
+def _cb_worker():
+    global _cb_proc
+    if _cb_proc is None or _cb_proc.poll() is not None:
+        if not CB_PY.exists():
+            raise RuntimeError(f"Chatterbox fehlt ({CB_PY}) – ./setup_chatterbox.sh ausführen oder TTS_ENGINE=piper")
+        _cb_proc = subprocess.Popen([str(CB_PY), str(ROOT / "pipeline" / "chatterbox_worker.py")],
+                                    stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True,
+                                    stderr=subprocess.DEVNULL, env={**os.environ, "TQDM_DISABLE": "1"})
+        for line in _cb_proc.stdout:          # Chatterbox schreibt vorher eigene Meldungen
+            if line.strip() == "ready":
+                break
+        else:
+            raise RuntimeError("Chatterbox-Worker startet nicht")
+    return _cb_proc
+
+
+def _norm(t):
+    return re.sub(r"[^a-zäöüß]", "", t.lower())
+
+
+def _transcribe(wav_path):
+    global _whisper
+    from faster_whisper import WhisperModel
+    if _whisper is None:
+        _whisper = WhisperModel("base", device="cpu", compute_type="int8", download_root=WHISPER_DIR)
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(wav_path), "-f", "f32le", "-ac", "1",
+                          "-ar", "16000", "-"], check=True, capture_output=True).stdout
+    segs, _ = _whisper.transcribe(np.frombuffer(raw, np.float32), language="de", beam_size=1)
+    return " ".join(x.text for x in segs)
+
+
+def _cb_synth(text, wav_path):
+    """Erzeugt die Zeile bis zu CB_TRIES-mal und nimmt die, die am besten verstanden wird."""
+    import difflib
+    wav_path = Path(wav_path)
+    best = (-1.0, None)
+    for k in range(CB_TRIES):
+        raw_path = wav_path.with_name(f"{wav_path.stem}.cb{k}.wav")
+        proc = _cb_worker()
+        proc.stdin.write(json.dumps({"text": text, "out": str(raw_path), "seed": 1 + k, "ref": str(CB_REF),
+                                     "ex": CB_EX, "cfg": CB_CFG}) + "\n")
+        proc.stdin.flush()
+        reply = proc.stdout.readline().strip()
+        while reply and not (reply == "ok" or reply.startswith("err ")):
+            reply = proc.stdout.readline().strip()
+        if reply != "ok":
+            raise RuntimeError(f"Chatterbox: {reply}")
+        try:
+            score = difflib.SequenceMatcher(None, _norm(text), _norm(_transcribe(raw_path))).ratio()
+        except Exception as exc:  # noqa: BLE001
+            print(f"[tts] Prüfung übersprungen: {exc}", file=sys.stderr)
+            score = 1.0
+        if score > best[0]:
+            best = (score, raw_path)
+        if score >= 0.9:
+            break
+        print(f"[tts] Versuch {k + 1}: nur {score:.0%} verstanden – neu: {text[:50]}", file=sys.stderr)
+    best[1].replace(wav_path.with_name(f"{wav_path.stem}.raw.wav"))
+    for f in wav_path.parent.glob(f"{wav_path.stem}.cb*.wav"):
+        f.unlink()
+
+
 def tts(text, wav_path):
-    # Piper klingt bei jedem Lauf minimal anders lang: vorhandene Aufnahme wiederverwenden,
+    # Die Stimme klingt bei jedem Lauf minimal anders lang: vorhandene Aufnahme wiederverwenden,
     # damit beim Fortsetzen eines Renders die Zeitleiste gleich bleibt.
     wav_path = Path(wav_path)
     key = wav_path.with_suffix(".txt")
-    sig = f"{VOICE}|{SPEED}|{text}"
+    if TTS_ENGINE == "chatterbox":
+        # Rohaufnahme getrennt cachen: Klangfilter ändern braucht keine Neuerzeugung
+        raw, rkey = wav_path.with_name(f"{wav_path.stem}.raw.wav"), wav_path.with_name(f"{wav_path.stem}.raw.txt")
+        rsig = f"cb|{CB_REF.name}|{CB_EX}|{CB_CFG}|{text}"
+        if not (raw.exists() and rkey.exists() and rkey.read_text("utf-8") == rsig):
+            _cb_synth(text, wav_path)
+            rkey.write_text(rsig, "utf-8")
+        sig = f"{rsig}|{CB_FILTER}"
+        synth = lambda _t, out: subprocess.run(  # noqa: E731
+            ["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-af", CB_FILTER, str(out)], check=True)
+    else:
+        sig = f"{VOICE}|{SPEED}|{text}"
+        synth = _tts_synth
     if not (wav_path.exists() and key.exists() and key.read_text("utf-8") == sig):
-        _tts_synth(text, wav_path)
+        synth(text, wav_path)
         key.write_text(sig, "utf-8")
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(wav_path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
