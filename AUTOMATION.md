@@ -54,6 +54,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 | 4 | Erdbeben in der Küche | C (unter stabilen Tisch, festhalten; Türrahmen ist ein Mythos, nicht rausrennen) | Great ShakeOut / USGS |
 | 5 | Fettbrand in der Pfanne | B (Herd aus, Metalldeckel drauf, abkühlen lassen; nie Wasser) | Bayerisches Innenministerium / Feuerwehr |
 | 6 | Gasgeruch in der Wohnung | B (keine Schalter/Klingel, Fenster auf, raus, draußen 112 bzw. Gasnetzbetreiber) | Stadtwerke/Netzbetreiber-Merkblätter, Feuerwehr |
+| 7 | Kumpel verschluckt sich, keine Luft | B (5 kräftige Schläge zwischen die Schulterblätter, dann Heimlich-Griff, 112) | ERC-Leitlinien, DRK |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.

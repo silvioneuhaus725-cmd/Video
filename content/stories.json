@@ -4142,5 +4142,273 @@
   "samples": 8,
   "hook_shot": "sink",
   "hook_ev": {}
+ },
+ {
+  "id": "ueberleben-7-ersticken",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 7,
+  "hook": [
+   "Teil 7: ER KRIEGT",
+   "KEINE LUFT!",
+   "Was machst du?"
+  ],
+  "cards": {
+   "gas": [
+    "Licht an und das Leck suchen",
+    "Fenster auf, raus, draußen 112",
+    "Drinnen sofort 112 anrufen"
+   ],
+   "luft": [
+    "Ihm schnell Wasser geben",
+    "Kräftig auf den Rücken schlagen",
+    "Mit dem Finger tief in den Hals"
+   ]
+  },
+  "hook_emoji": "😱",
+  "world": "blender:kitchen",
+  "hook_shot": "guy",
+  "hook_ev": {},
+  "samples": 8,
+  "beats": [
+   {
+    "say": "Teil sechs: Es riecht nach Gas in deiner Wohnung. Was machst du?",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "cards": "gas",
+    "tag": "AUFLÖSUNG TEIL 6"
+   },
+   {
+    "say": "Richtig ist Antwort B: Fenster auf, raus und erst draußen die 112 anrufen.",
+    "scene": "room",
+    "shot": "hood",
+    "ev": {},
+    "cards": "gas",
+    "reveal": true,
+    "correct": 1,
+    "hot": [
+     "b:",
+     "draußen"
+    ]
+   },
+   {
+    "say": "Warum? Jeder Lichtschalter, jede Klingel und sogar dein Handy kann einen winzigen Funken machen.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "actors": [
+     [
+      "💡",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "funken"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und ein einziger Funke reicht, um das Gas zu zünden. Die ganze Wohnung kann explodieren.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {
+     "quake": 0
+    },
+    "boom": true,
+    "big": "BOOM!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "💥",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "explodieren."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Also: nichts anschalten, nichts ausschalten. Kein Feuer, keine Klingel.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "actors": [
+     [
+      "🚫",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "nichts"
+    ]
+   },
+   {
+    "say": "Klopf bei den Nachbarn, statt zu klingeln. Und ruf erst draußen die 112 oder den Gas-Notdienst an.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "actors": [
+     [
+      "🚒",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ],
+    "hot": [
+     "klopf",
+     "112"
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 7",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "🍽️",
+      520,
+      1080,
+      300,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "say": "Du isst mit deinem Kumpel. Plötzlich greift er sich an den Hals.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "actors": [
+     [
+      "😳",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "hals."
+    ]
+   },
+   {
+    "say": "Er kann nicht sprechen. Nicht husten. Er kriegt keine Luft!",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {
+     "nausea": 0
+    },
+    "boom": true,
+    "big": "KEINE LUFT!",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "actors": [
+     [
+      "😱",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "keine",
+     "luft!"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ohne Sauerstoff wird das Gehirn schon nach wenigen Minuten geschädigt. Was machst du?",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "actors": [
+     [
+      "🧠",
+      520,
+      1080,
+      300,
+      "shake"
+     ]
+    ],
+    "hot": [
+     "minuten"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Antwort A: Du gibst ihm schnell ein Glas Wasser.",
+    "scene": "room",
+    "shot": "sink",
+    "ev": {},
+    "cards": "luft",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Du schlägst ihm kräftig zwischen die Schulterblätter.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "cards": "luft",
+    "card_in": 2
+   },
+   {
+    "say": "Oder Antwort C: Du greifst ihm mit dem Finger tief in den Hals.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "luft",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "luft",
+    "shot": "guy",
+    "ev": {}
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil 8. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "luft",
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]
