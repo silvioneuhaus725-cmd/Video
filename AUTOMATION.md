@@ -39,7 +39,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 
 ## Ablauf pro Video
 1. Quellen prüfen (WebSearch), Skript schreiben (ca. 170–230 Wörter).
-2. `HF_HUB_DISABLE_XET=1 python3 pipeline/make_story.py <id>` (ca. 10–20 Minuten auf CPU).
+2. `HF_HUB_DISABLE_XET=1 python3 pipeline/make_story.py <id>` (Stimme ca. 5–10 Minuten auf CPU; Blender-Welten zusätzlich 2–3 h).
    Stimme: Chatterbox, tief und dunkel (`CB_PITCH`, Standard −2.5 Halbtöne), jede Zeile wird per
    Spracherkennung geprüft und bei Fehlern neu erzeugt. Notfalls `TTS_ENGINE=piper` (alte Stimme).
    Lizenz CC-BY verlangt Namensnennung: „Stimme: Thorsten-Voice (CC-BY 4.0)“ im TikTok-Profil.
