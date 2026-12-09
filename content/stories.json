@@ -3546,13 +3546,13 @@
     "say": "Aber niemals Wasser! Ein Liter Wasser wird auf heißem Fett zu rund 1700 Litern Dampf.",
     "scene": "danger",
     "boom": true,
-    "big": "1 L → 1700 L",
+    "big": "1700 L",
     "big_color": [
      255,
      64,
      64
     ],
-    "sub": "Wasser wird zu Dampf",
+    "sub": "Dampf aus 1 Liter Wasser",
     "actors": [
      [
       "💧",
