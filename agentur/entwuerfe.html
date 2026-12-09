@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entwürfe für Kunden</title>
+<meta name="claude:search" content="Unverbindliche Website-Entwürfe einer Webdesign-Agentur für lokale Betriebe: Friseur, Pizza-Imbiss und Elektriker. Oben wählt man den Entwurf, darunter erscheint eine vollständige Handy-taugliche Beispiel-Website mit Leistungen, Preisen, Öffnungszeiten und Anruf-Knopf.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Vorzeige-Entwürfe, je Branche eigener Charakter
+   IDEA: eine Mappe mit drei fertigen Websites zum Durchblättern beim Kundenbesuch
+   PICTURE: das große Startbild jeder Seite mit Illustration der Branche
+   COLOUR/TYPE: pro Entwurf eigene Palette; Archivo + DM Serif Display für den Friseur
+   LAYOUT: oben schmale Auswahlleiste, darunter die ganze Seite; Telefon gestapelt */
+:root{color-scheme:light;--c:#222;--c2:#f3f3f3;--acc:#e33}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.55 Archivo,system-ui,sans-serif;color:#141414;background:#fff;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+.pick{position:sticky;top:0;z-index:9;background:#0c2f8a;color:#fff;padding:8px max(4vw,12px);display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}
+.pick b{margin-right:6px}
+.pick button{min-height:40px;padding:0 14px;border-radius:6px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:600 14px Archivo,sans-serif;cursor:pointer}
+.pick button[aria-pressed=true]{background:#ff5a3c;border-color:#ff5a3c}
+.pick span{margin-left:auto;opacity:.8}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.w{max-width:1140px;margin:0 auto}
+.nav{display:flex;align-items:center;gap:20px;padding:16px max(5vw,16px);background:var(--c);color:#fff;flex-wrap:wrap}
+.nav .n{font-weight:800;font-size:20px;margin-right:auto}
+.nav a{color:#fff;text-decoration:none;opacity:.9}
+.call{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.hero{background:var(--c);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,58px)}
+.hero p{font-size:18px;opacity:.92;margin:16px 0 22px;max-width:44ch}
+.hero svg{width:100%;height:auto;display:block}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#ddd}
+.info div{background:var(--c2);padding:18px 20px}
+.info b{display:block;font-size:14px;color:#555;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.card{border:1px solid #e3e3e3;border-radius:10px;padding:22px}
+.card p{color:#555;margin-top:6px}
+.price{width:100%;border-collapse:collapse;margin-top:20px}
+.price td{padding:12px 0;border-bottom:1px solid #e6e6e6}
+.price td:last-child{text-align:right;font-weight:800;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.hrs td{padding:6px 0}.hrs td:last-child{text-align:right;white-space:nowrap}
+.cta{background:var(--acc);color:#fff;text-align:center}
+.cta .call{background:#fff;color:var(--acc);margin-top:18px}
+footer{padding:22px max(5vw,16px);background:#111;color:#bbb;font-size:14px}
+.stamp{background:#fff7d6;color:#5a4a00;font-size:14px;padding:10px max(5vw,16px);border-bottom:1px solid #eedc8a}
+.serif h1,.serif h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacing:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.cards,.info{grid-template-columns:minmax(0,1fr)}.nav a:not(.call){display:none}.pick span{display:none}}
+</style>
+</head>
+<body>
+<div class="pick" role="group" aria-label="Entwurf wählen"><b>Entwurf:</b><div id="btns" style="display:flex;gap:8px;flex-wrap:wrap"></div><span>Vom Handy aus zeigen: Seite öffnen, Entwurf wählen.</span></div>
+<main id="site"></main>
+<script>
+{
+const D={
+friseur:{name:'Pro Hair',ort:'Allee 2 · Bad Meinberg',tel:'05234 919666',c:'#2b1f2e',c2:'#f6eef0',acc:'#c2577a',serif:1,
+ h:'Ihr Friseur mitten in Bad Meinberg.',sub:'Schneiden, Färben, Föhnen und Beratung, die sich Zeit nimmt. Rufen Sie an oder kommen Sie vorbei.',
+ s:[['Damen','Schnitt, Farbe, Strähnen und Hochsteckfrisuren.'],['Herren','Klassisch oder modern, mit Bartpflege.'],['Kinder','Entspannt und schnell, für die Kleinen.']],
+ p:[['Damen Waschen, Schneiden, Föhnen','ab 39 €'],['Herren Haarschnitt','ab 22 €'],['Kinder bis 10 Jahre','ab 14 €'],['Färben inkl. Pflege','ab 49 €']],
+ hrs:[['Dienstag – Freitag','9 – 18 Uhr'],['Samstag','8 – 13 Uhr'],['Montag','geschlossen']],art:'hair'},
+pizza:{name:'Bosporus Pizza-Imbiss',ort:'Nordstraße 3 · Horn',tel:'[Telefonnummer]',c:'#7a1612',c2:'#fff4e3',acc:'#e8a317',
+ h:'Frische Pizza und Döner aus Horn.',sub:'Heiß aus dem Ofen. Zum Mitnehmen oder vor Ort essen. Jetzt anrufen und bestellen.',
+ s:[['Pizza','Aus dem Steinofen, mit frischem Teig.'],['Döner & Dürüm','Mit hausgemachter Soße.'],['Lieferung','Ruf an und frag nach dem Liefergebiet.']],
+ p:[['Pizza Margherita','7,50 €'],['Pizza Salami','8,50 €'],['Döner Kebab','7,00 €'],['Dürüm','8,00 €'],['Lahmacun mit Salat','5,50 €']],
+ hrs:[['Montag – Donnerstag','11 – 22 Uhr'],['Freitag – Samstag','11 – 23 Uhr'],['Sonntag','12 – 22 Uhr']],art:'pizza'},
+elektro:{name:'Elektro Deppe',ort:'Horn-Bad Meinberg',tel:'05234 98906',c:'#0f2b4c',c2:'#eef4fb',acc:'#f2b705',
+ h:'Ihr Elektriker in Horn-Bad Meinberg.',sub:'Elektroinstallation für Neubau, Altbau und Gewerbe. Zuverlässig, sauber, aus der Region.',
+ s:[['Installation','Neubau, Sanierung und Erweiterung.'],['Prüfung','E-Check und Prüfung nach DGUV V3.'],['Smart Home & Wallbox','Moderne Technik fürs Haus und E-Auto.']],
+ p:[['Kostenlose Besichtigung vor Ort','0 €'],['Steckdose nachrüsten','ab 89 €'],['E-Check Einfamilienhaus','ab 149 €'],['Wallbox inkl. Montage','ab 990 €']],
+ hrs:[['Montag – Freitag','7 – 17 Uhr'],['Notdienst','nach Absprache']],art:'volt'}
+};
+const art={
+hair:c=>`<svg viewBox="0 0 400 300"><circle cx="200" cy="150" r="130" fill="${c.acc}" opacity=".25"/><g transform="translate(120 70)"><rect x="40" y="140" width="40" height="50" fill="#f4d9c6"/><ellipse cx="60" cy="95" rx="62" ry="72" fill="#f4d9c6"/><path d="M-12 90C-20 20 40-10 80 0s70 40 60 100c-10-40-40-60-80-60S-2 60-12 90z" fill="#3a2430"/><circle cx="30" cy="90" r="5" fill="#2b1f2e"/><circle cx="90" cy="90" r="5" fill="#2b1f2e"/><path d="M45 120q15 10 30 0" stroke="#2b1f2e" stroke-width="4" fill="none"/></g><g transform="translate(270 180) rotate(-30)"><circle cx="0" cy="0" r="14" fill="none" stroke="#fff" stroke-width="6"/><circle cx="34" cy="0" r="14" fill="none" stroke="#fff" stroke-width="6"/><path d="M10 -10L70 -70M24 -10L-30 -70" stroke="#fff" stroke-width="6"/></g></svg>`,
+pizza:c=>`<svg viewBox="0 0 400 300"><ellipse cx="200" cy="260" rx="150" ry="18" fill="#000" opacity=".2"/><circle cx="200" cy="150" r="120" fill="#e9b65f"/><circle cx="200" cy="150" r="100" fill="#d8402b"/><circle cx="200" cy="150" r="96" fill="#f5d27a" opacity=".55"/>${[[160,110],[240,120],[200,170],[150,180],[250,190],[205,95]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="16" fill="#9c1f17"/>`).join('')}${[[180,135],[230,155],[170,205],[225,215]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="8" ry="4" fill="#3d7a2b"/>`).join('')}<path d="M200 150L320 120A120 120 0 0 1 310 200z" fill="${c.c}" opacity=".9"/></svg>`,
+volt:c=>`<svg viewBox="0 0 400 300"><rect x="110" y="40" width="180" height="220" rx="18" fill="#fff"/><rect x="110" y="40" width="180" height="220" rx="18" fill="none" stroke="#c9d6e6" stroke-width="4"/><circle cx="170" cy="150" r="14" fill="#0f2b4c"/><circle cx="230" cy="150" r="14" fill="#0f2b4c"/><path d="M215 20L150 160h45l-20 120 85-170h-50l30-90z" fill="${c.acc}" stroke="#0f2b4c" stroke-width="5" stroke-linejoin="round"/></svg>`
+};
+const tlink=t=>/\d/.test(t)?`tel:${t.replace(/\s/g,'')}`:'#kontakt';
+const render=k=>{
+ const c=D[k];
+ const r=document.documentElement.style;r.setProperty('--c',c.c);r.setProperty('--c2',c.c2);r.setProperty('--acc',c.acc);
+ document.getElementById('site').className=c.serif?'serif':'';
+ document.getElementById('site').innerHTML=`
+ <div class="stamp">Unverbindlicher Entwurf von Bauplan Web für ${c.name}. Keine offizielle Seite des Betriebs; Preise und Öffnungszeiten sind Platzhalter.</div>
+ <div class="nav"><span class="n">${c.name}</span><a href="#leistungen">Leistungen</a><a href="#preise">Preise</a><a href="#kontakt">Kontakt</a><a class="call" href="${tlink(c.tel)}">Anrufen</a></div>
+ <section class="band hero"><div><h1>${c.h}</h1><p>${c.sub}</p><a class="call" href="${tlink(c.tel)}">${c.tel}</a></div><div>${art[c.art](c)}</div></section>
+ <div class="info"><div><b>Adresse</b>${c.ort}</div><div><b>Telefon</b>${c.tel}</div><div><b>Heute</b>${c.hrs[0][1]}</div></div>
+ <section class="band" id="leistungen"><div class="w"><h2>Was wir bieten</h2><div class="cards">${c.s.map(s=>`<div class="card"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('')}</div></div></section>
+ <section class="band" id="preise" style="background:var(--c2)"><div class="w two"><div><h2>Preise</h2><table class="price">${c.p.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td></tr>`).join('')}</table></div>
+ <div id="kontakt"><h2>Öffnungszeiten</h2><table class="price hrs">${c.hrs.map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('')}</table><p style="margin-top:18px">${c.ort}</p></div></div></section>
+ <section class="band cta"><div class="w"><h2>Fragen? Einfach anrufen.</h2><a class="call" href="${tlink(c.tel)}">${c.tel}</a></div></section>
+ <footer>${c.name} · ${c.ort} · Impressum · Datenschutz</footer>`;
+ document.getElementById('btns').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+ history.replaceState(null,'','#'+k);
+};
+document.getElementById('btns').innerHTML=[['friseur','Friseur'],['pizza','Pizza-Imbiss'],['elektro','Elektriker']].map(([k,t])=>`<button data-k="${k}" aria-pressed="false">${t}</button>`).join('');
+document.getElementById('btns').addEventListener('click',e=>{const b=e.target.closest('button');if(b){render(b.dataset.k);scrollTo(0,0);}});
+const h=location.hash.slice(1);render(D[h]?h:'friseur');
+}
+</script>
+</body>
+</html>

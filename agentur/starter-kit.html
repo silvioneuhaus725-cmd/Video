@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentur Starter-Kit</title>
+<meta name="claude:search" content="Starter-Kit für eine kleine Webdesign-Agentur: eine Kundenliste mit Status von Neu bis Gewonnen, ein Einkommensrechner, fertige Vorlagen für Anruf, E-Mail und Nachfassen mit Kopieren-Knopf, ein 30-Tage-Startplan zum Abhaken und eine Checkliste für die Gewerbeanmeldung. Gestaltet wie ein blauer Bauplan; ähnlich einem einfachen CRM oder Vertriebs-Tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: ein Werkzeugkasten für den Start, klar und ermutigend
+   IDEA die Bauakte zur eigenen Agentur: Kundenliste, Vorlagen, Bauzeitenplan
+   PICTURE die Kundenliste als Pipeline-Leiste mit Umsatz, darunter die Tabelle
+   COLOUR Blaupausen-Blau, weiß, Koralle als Akzent, grün nur für "gewonnen"
+   TYPE Archivo 800 + Archivo
+   LAYOUT oben Pipeline und Ziel nebeneinander, darunter Liste; Telefon: gestapelt */
+:root{color-scheme:light dark;--bp:#1546c4;--bpd:#0c2f8a;--acc:#ff5a3c;--win:#14a06a;--bg:light-dark(#f6f7fb,#0b1430);--card:light-dark(#fff,#121e44);--ink:light-dark(#0d1530,#eef1fb);--mute:light-dark(#4a5578,#a9b3d6);--rule:light-dark(#dfe3ef,#24326a);--soft:light-dark(#eef2ff,#18275a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:19px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.blue{background:var(--bp);color:#fff;background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px);background-size:32px 32px}
+nav{position:sticky;top:0;z-index:5;background:var(--bpd);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;gap:18px;align-items:center;overflow-x:auto}
+nav b{font-size:18px;flex:none}
+nav a{color:#fff;text-decoration:none;opacity:.9;padding:8px 0;flex:none}
+nav a:hover{text-decoration:underline}
+.head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+.head h1{font-size:clamp(34px,4.6vw,52px)}
+.head p{opacity:.92;font-size:17px;margin-top:12px;max-width:52ch}
+.pipe{display:flex;height:64px;border-radius:8px;overflow:hidden;margin-top:28px;background:rgba(255,255,255,.12)}
+.pipe div{display:flex;flex-direction:column;justify-content:center;padding:0 10px;font-size:13px;white-space:nowrap;overflow:hidden;border-right:2px solid var(--bp)}
+.pipe b{font-size:20px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.goal{background:#fff;color:#0d1530;border-radius:12px;padding:22px}
+.goal .big{font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;white-space:nowrap}
+.bar{height:12px;border-radius:99px;background:#e3e8f7;margin:12px 0 6px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--win)}
+.goal small{color:#4a5578;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.tools input,.tools select{max-width:260px}
+input,select,textarea{font:16px Archivo,sans-serif;padding:10px 12px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);min-height:44px;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:8px;border:0;font:700 15px Archivo,sans-serif;cursor:pointer;background:var(--bp);color:#fff;white-space:nowrap}
+.btn.a{background:var(--acc)}
+.btn.g{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td select{min-height:38px;padding:6px 8px;font-size:15px;width:auto}
+.st{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.del{background:transparent;border:0;color:var(--mute);font-size:22px;width:40px;height:40px;cursor:pointer;border-radius:6px}
+.del:hover{background:var(--soft);color:var(--acc)}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+.add{display:grid;grid-template-columns:1.4fr 1fr .8fr 1.6fr auto;gap:10px;margin-top:14px}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.field{margin-bottom:14px}
+label{display:block;font-weight:700;margin-bottom:6px}
+.res{border-radius:12px;padding:24px}
+.res .big{font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1;margin:6px 0 10px}
+.res table td{border-color:rgba(255,255,255,.3);padding:6px 0;color:#fff}
+.tpl{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tabs button{text-align:left;min-height:44px;padding:10px 14px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:500 15px Archivo,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--bp);color:#fff;border-color:var(--bp);font-weight:700}
+.vars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.paper{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px;white-space:pre-wrap;font-size:16px;line-height:1.6;min-height:260px}
+.paper mark{background:#ffe1d9;color:#0d1530;border-radius:3px;padding:0 3px}
+.when{font-size:14px;color:var(--mute);margin:10px 0}
+.plan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.wk{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:18px}
+.wk h3{margin-bottom:4px}
+.wk .sub{color:var(--mute);font-size:14px;margin-bottom:10px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--rule);cursor:pointer;font-weight:400;margin:0}
+.ck input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px;accent-color:var(--win)}
+.ck:has(input:checked) span{text-decoration:line-through;color:var(--mute)}
+.prog{font-weight:700;margin-bottom:16px}
+.legal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.legal .wk p{color:var(--mute);font-size:15px;margin-top:6px}
+.cost{white-space:nowrap;font-weight:700;color:var(--ink)}
+@media(max-width:900px){.head,.calc,.tpl{grid-template-columns:minmax(0,1fr)}.plan{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs{flex-direction:row;flex-wrap:wrap}.add{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plan,.legal,.vars,.add{grid-template-columns:minmax(0,1fr)}.pipe div span{display:none}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Starter-Kit</b><a href="#kunden">Kundenliste</a><a href="#rechner">Einkommen</a><a href="#vorlagen">Vorlagen</a><a href="#plan">30-Tage-Plan</a><a href="#gewerbe">Gewerbe</a></div></nav>
+
+<header class="band blue"><div class="wrap">
+  <div class="head">
+    <div>
+      <h1>Deine ersten Kunden in Horn-Bad Meinberg.</h1>
+      <p>Trag jede Firma ein, die du ansprichst, und verschieb sie bis „Gewonnen“. Alles wird in deinem Browser gespeichert.</p>
+    </div>
+    <div class="goal">
+      <div>Gewonnen diesen Monat</div>
+      <div class="big" id="won">0 €</div>
+      <div class="bar"><span id="wonBar" style="width:0"></span></div>
+      <small id="wonTxt">Ziel: 3.000 €</small>
+    </div>
+  </div>
+  <div class="pipe" id="pipe"></div>
+  <div class="legend" id="legend"></div>
+</div></header>
+
+<section class="band" id="kunden"><div class="wrap">
+  <div class="tools">
+    <h2 style="margin-right:auto">Kundenliste</h2>
+    <input id="q" type="search" placeholder="Suchen…" aria-label="Kundenliste durchsuchen">
+    <select id="fStatus" aria-label="Nach Status filtern"><option value="">Alle Status</option></select>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Firma</th><th>Branche</th><th>Status</th><th class="hide-s">Notiz</th><th style="text-align:right">Wert</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <form class="add" id="addF">
+    <input id="aFirma" placeholder="Firma, z. B. Friseur Schnittig" aria-label="Firma" required>
+    <input id="aBranche" placeholder="Branche" aria-label="Branche">
+    <input id="aWert" type="number" min="0" step="10" placeholder="Wert in €" aria-label="Wert in Euro">
+    <input id="aNotiz" placeholder="Notiz, z. B. Chef heißt Herr Kaya" aria-label="Notiz">
+    <button class="btn a" type="submit">Hinzufügen</button>
+  </form>
+  <p class="note">Die Firmen aus Horn-Bad Meinberg stammen aus öffentlichen Branchenbüchern (Stand Dezember 2026). Nummern und Websites vor dem Anruf kurz bei Google prüfen.</p>
+  <p class="note" id="sampleNote">Die Einträge ganz unten (Bäckerei Sonne bis Malerbetrieb Grün) sind erfundene Beispiele. <button class="btn g" type="button" id="clear" style="min-height:36px;margin-left:6px">Beispiele löschen</button></p>
+</div></section>
+
+<section class="band" id="rechner" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:20px">Wie viele Kunden brauchst du?</h2>
+  <div class="calc">
+    <div>
+      <div class="field"><label for="cGoal">Ziel pro Monat (vor Steuern)</label><input id="cGoal" type="number" min="0" step="100" value="3000"></div>
+      <div class="field"><label for="cAvg">Durchschnittspreis pro Website</label><input id="cAvg" type="number" min="0" step="10" value="1800"></div>
+      <div class="field"><label for="cCare">Kunden mit Pflegevertrag (39 €/Monat)</label><input id="cCare" type="number" min="0" step="1" value="5"></div>
+      <div class="field"><label for="cRate">Wie viele Angesprochene werden Kunde? (%)</label><input id="cRate" type="number" min="1" max="100" step="1" value="5"></div>
+    </div>
+    <div class="res blue">
+      <div>Neue Websites pro Monat</div>
+      <div class="big" id="cOut">2</div>
+      <table id="cTab"></table>
+      <p class="note" style="color:#fff;opacity:.85">Erfahrungswert: Von 100 kalt angesprochenen Firmen werden etwa 2 bis 8 Kunden. Persönlich vorbeigehen klappt meist besser als E-Mail.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="vorlagen" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:8px">Vorlagen zum Kopieren</h2>
+  <p class="note" style="margin-bottom:20px">Trag oben deine Daten ein, die Vorlagen füllen sich automatisch. Markierte Stellen passt du an.</p>
+  <div class="vars">
+    <div><label for="vMe">Dein Name</label><input id="vMe" placeholder="Max Muster"></div>
+    <div><label for="vAg">Agentur</label><input id="vAg" value="Bauplan Web"></div>
+    <div><label for="vFirma">Firma des Kunden</label><input id="vFirma" placeholder="Bäckerei Sonne"></div>
+  </div>
+  <div class="tpl">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div>
+      <div class="when" id="tWhen"></div>
+      <div class="paper" id="tText"></div>
+      <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="btn a" id="copy" type="button">Text kopieren</button><span class="note" id="copied" style="margin:0;align-self:center"></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band blue" id="plan"><div class="wrap">
+  <h2 style="margin-bottom:8px">Dein 30-Tage-Startplan</h2>
+  <p class="prog" id="prog"></p>
+  <div class="plan" id="weeks" style="color:var(--ink)"></div>
+</div></section>
+
+<section class="band" id="gewerbe"><div class="wrap">
+  <h2 style="margin-bottom:8px">Offiziell starten</h2>
+  <p class="note" style="margin-bottom:20px">Für Deutschland. Kosten sind ungefähre Richtwerte und je nach Stadt verschieden. Bei Steuerfragen hilft ein Steuerberater oder das Finanzamt.</p>
+  <div class="legal" id="legal"></div>
+</div></section>
+
+<script>
+{
+const eur=n=>Math.round(n).toLocaleString('de-DE')+' €';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+
+const ST=[['neu','Neu','#9fb4ee'],['kontakt','Kontaktiert','#ffd166'],['gespraech','Gespräch','#ff9f6b'],['angebot','Angebot','#ff5a3c'],['gewonnen','Gewonnen','#14a06a'],['abgesagt','Abgesagt','#8a93ad']];
+const stOf=id=>ST.find(s=>s[0]===id)||ST[0];
+const SAMPLE=[
+ {id:1,f:'Bäckerei Sonne',b:'Bäckerei',s:'gewonnen',w:990,n:'Start-Paket, will Tortenbestellung später',ex:1},
+ {id:2,f:'Elektro Kaya',b:'Handwerk',s:'angebot',w:2490,n:'Angebot am Montag geschickt, Freitag nachfragen',ex:1},
+ {id:3,f:'Physio am Markt',b:'Praxis',s:'gespraech',w:2880,n:'Termin Donnerstag 10 Uhr, will Online-Buchung',ex:1},
+ {id:4,f:'Friseur Schnittig',b:'Friseur',s:'kontakt',w:990,n:'Inhaberin war nicht da, nächste Woche wieder',ex:1},
+ {id:5,f:'Pizzeria Da Luca',b:'Gastro',s:'neu',w:1500,n:'Website von 2012, keine Speisekarte online',ex:1},
+ {id:6,f:'Malerbetrieb Grün',b:'Handwerk',s:'abgesagt',w:2490,n:'Hat schon jemanden, in 6 Monaten nochmal',ex:1}
+];
+const HBM=[
+ ['Pro Hair (Inh. Anke Beinker)','Friseur','Allee 2, Bad Meinberg · 05234 919666 · keine eigene Website gefunden. Entwurf zeigen!',990],
+ ['Haarstudio S (Susanne Sander)','Friseur','Neuer Teich 1A, Leopoldstal · 05234 3520 · nur Unterseite auf leopoldstal.com',990],
+ ['Elektro Olaf Deppe','Elektriker','05234 98906 · Website prüfen. Handwerker-Entwurf zeigen',2490],
+ ['Tischlerei Siek','Tischler','Marktstraße · 05234 98846 · Website prüfen',2490],
+ ['Dachdecker Norbert Berghahn','Dachdecker','Bad Meinberg · 05234 99101 · Website prüfen',2490],
+ ['Dachdecker Harald Meinbrok','Dachdecker','Bahnhofstraße · 05234 99291 · Website prüfen',2490],
+ ['Tischlerei Schlüter & Sander','Tischler','Kampstraße · Nummer im Telefonbuch suchen · Website prüfen',2490],
+ ['Bosporus Pizza-Imbiss','Gastro','Nordstraße 3 · nur auf Portalen gefunden. Pizzeria-Entwurf mit Speisekarte zeigen',1500],
+ ['Sultan Imbiss & Café','Gastro','Heerstraße 56 · nur Facebook-Seite gefunden. Entwurf zeigen',1500],
+ ['Pizzeria Avanti','Gastro','Mittelstraße 64 · Website prüfen',1500],
+ ['Eiscafé Pizzeria San Remo','Gastro','Mittelstraße 50 · Website prüfen',1500],
+ ['Ristorante Bella Napoli','Gastro','Brunnenstraße 79 · Website prüfen',1500],
+ ['Café Eigenart','Café','Mittelstraße 72 · Website prüfen',990],
+ ['Café am See','Café','Brunnenstraße 106 · Website prüfen',990],
+ ['Juppi\'s Grill Imbiss','Gastro','Franz-Hausmann-Straße 2 · Website prüfen',990]
+].map((r,i)=>({id:9000+i,f:r[0],b:r[1],s:'neu',w:r[3],n:r[2],hbm:1}));
+let L=store.get('sk-leads',null);
+if(!L)L=[...HBM,...SAMPLE];
+else if(!store.get('sk-hbm',0))L=[...HBM.filter(h=>!L.some(l=>l.f===h.f)),...L];
+store.set('sk-hbm',1);store.set('sk-leads',L);
+const save=()=>{store.set('sk-leads',L);render()};
+const fS=document.getElementById('fStatus');
+fS.innerHTML+=ST.map(s=>`<option value="${s[0]}">${s[1]}</option>`).join('');
+
+const render=()=>{
+  const q=document.getElementById('q').value.toLowerCase(),fs=fS.value;
+  const vis=L.filter(l=>(!fs||l.s===fs)&&(!q||(l.f+' '+l.b+' '+l.n).toLowerCase().includes(q)));
+  document.getElementById('rows').innerHTML=vis.length?vis.map(l=>{const s=stOf(l.s);return `<tr data-id="${l.id}"><td><b>${esc(l.f)}</b></td><td>${esc(l.b)}</td><td><span class="st" style="background:${s[2]}"></span><select data-k="s" aria-label="Status">${ST.map(x=>`<option value="${x[0]}"${x[0]===l.s?' selected':''}>${x[1]}</option>`).join('')}</select></td><td class="hide-s" style="color:var(--mute)">${esc(l.n)}</td><td class="num">${eur(+l.w||0)}</td><td><button class="del" data-del aria-label="${esc(l.f)} löschen">×</button></td></tr>`}).join(''):`<tr><td colspan="6" class="empty">${L.length?'Nichts gefunden.':'Noch keine Firmen. Trag unten die erste ein.'}</td></tr>`;
+  const act=ST.filter(s=>s[0]!=='abgesagt'),tot=L.filter(l=>l.s!=='abgesagt').length||1;
+  document.getElementById('pipe').innerHTML=act.map(s=>{const n=L.filter(l=>l.s===s[0]).length;return n?`<div style="flex:${n};background:${s[2]};color:#0d1530"><b>${n}</b><span>${s[1]}</span></div>`:''}).join('')||'<div style="flex:1;color:#fff">Noch leer</div>';
+  document.getElementById('legend').innerHTML=act.map(s=>`<span><i style="background:${s[2]}"></i>${s[1]}: ${L.filter(l=>l.s===s[0]).length}</span>`).join('')+`<span>Offenes Potenzial: <b>${eur(L.filter(l=>['kontakt','gespraech','angebot'].includes(l.s)).reduce((a,l)=>a+(+l.w||0),0))}</b></span>`;
+  const won=L.filter(l=>l.s==='gewonnen').reduce((a,l)=>a+(+l.w||0),0),goal=+document.getElementById('cGoal').value||3000;
+  document.getElementById('won').textContent=eur(won);
+  document.getElementById('wonBar').style.width=Math.min(100,won/goal*100)+'%';
+  document.getElementById('wonTxt').textContent=`Ziel: ${eur(goal)} · noch ${eur(Math.max(0,goal-won))}`;
+  document.getElementById('sampleNote').style.display=L.some(l=>l.ex)?'':'none';
+};
+document.getElementById('rows').addEventListener('change',e=>{const tr=e.target.closest('tr');const l=L.find(x=>x.id==tr.dataset.id);if(l){l.s=e.target.value;save();}});
+document.getElementById('rows').addEventListener('click',e=>{if(!e.target.closest('[data-del]'))return;const id=e.target.closest('tr').dataset.id;L=L.filter(x=>x.id!=id);save();});
+document.getElementById('q').addEventListener('input',render);fS.addEventListener('change',render);
+document.getElementById('clear').addEventListener('click',()=>{L=L.filter(l=>!l.ex);save();});
+document.getElementById('addF').addEventListener('submit',e=>{e.preventDefault();const g=id=>document.getElementById(id).value.trim();if(!g('aFirma'))return;L.unshift({id:Date.now(),f:g('aFirma'),b:g('aBranche'),s:'neu',w:+g('aWert')||0,n:g('aNotiz')});e.target.reset();save();document.getElementById('aFirma').focus();});
+
+const calc=()=>{
+  const v=id=>+document.getElementById(id).value||0;
+  const goal=v('cGoal'),avg=v('cAvg')||1,care=v('cCare')*39,rate=Math.max(1,v('cRate'))/100;
+  const need=Math.max(0,goal-care),sites=Math.ceil(need/avg),contacts=Math.ceil(sites/rate);
+  document.getElementById('cOut').textContent=sites;
+  document.getElementById('cTab').innerHTML=[['Einnahmen aus Pflegeverträgen',eur(care)+' / Monat'],['Rest über neue Websites',eur(need)],['Firmen ansprechen pro Monat',contacts+' (ca. '+Math.ceil(contacts/4)+' pro Woche)'],['Für Steuern zurücklegen (ca. 30 %)',eur(goal*0.3)]].map(r=>`<tr><td>${r[0]}</td><td class="num">${r[1]}</td></tr>`).join('');
+  render();
+};
+['cGoal','cAvg','cCare','cRate'].forEach(id=>document.getElementById(id).addEventListener('input',calc));
+
+const T=[
+ {t:'Telefon: Erstkontakt',w:'Am besten vormittags zwischen 9 und 11 Uhr, nicht zur Mittagszeit.',x:`Guten Tag, hier ist {me} von {ag}. Spreche ich mit dem Inhaber oder der Inhaberin von {firma}?
+
+Ich mache Websites für Firmen hier in der Gegend. Ich habe mir Ihre Seite angeschaut und gesehen, dass [sie auf dem Handy schwer lesbar ist / keine Öffnungszeiten zeigt / man Sie nicht direkt anrufen kann].
+
+Ich will Ihnen nichts am Telefon verkaufen. Darf ich Ihnen einen kostenlosen Entwurf schicken, wie Ihre Seite aussehen könnte? Wenn er Ihnen nicht gefällt, ist das völlig okay.
+
+[Wenn ja:] Super. An welche E-Mail darf ich ihn schicken? Ich melde mich dann am [Tag] noch einmal kurz.
+[Wenn nein:] Kein Problem. Darf ich mich in ein paar Monaten nochmal melden?`},
+ {t:'E-Mail: Erstkontakt',w:'Kurz halten. Den Entwurf oder einen Screenshot gleich mitschicken.',x:`Betreff: Kurzer Vorschlag für die Website von {firma}
+
+Guten Tag,
+
+ich bin {me} von {ag} und baue Websites für Firmen aus der Region.
+
+Mir ist aufgefallen, dass [Ihre Website auf dem Handy schwer zu bedienen ist / man Ihre Öffnungszeiten nicht findet]. Viele Kunden suchen heute zuerst auf dem Handy und rufen dann direkt an.
+
+Ich habe Ihnen einen kostenlosen Entwurf gemacht, wie Ihre Startseite aussehen könnte (im Anhang). Komplett fertig gäbe es das ab 990 € zum Festpreis.
+
+Hätten Sie diese oder nächste Woche 15 Minuten für ein kurzes Gespräch?
+
+Viele Grüße
+{me}
+{ag}
+[Telefonnummer]`},
+ {t:'Persönlich vorbeigehen',w:'Wenn wenig los ist, z. B. Dienstag bis Donnerstag am Vormittag. Ausgedruckten Entwurf mitnehmen.',x:`Hallo, ich bin {me}. Ich mache Websites für Läden hier in der Gegend und habe für {firma} mal einen Entwurf gemacht, nur so, ohne Auftrag.
+
+[Ausdruck oder Handy zeigen]
+
+So würde Ihre Seite auf dem Handy aussehen: Öffnungszeiten ganz oben, ein Knopf zum Anrufen und Ihre Leistungen mit Fotos.
+
+Wenn Sie Interesse haben, lasse ich Ihnen meine Karte da. Ich melde mich nächste Woche einmal kurz, ist das in Ordnung?`},
+ {t:'Nachfassen nach 3–5 Tagen',w:'Die meisten Aufträge kommen erst beim zweiten oder dritten Kontakt.',x:`Betreff: Re: Vorschlag für die Website von {firma}
+
+Guten Tag,
+
+ich wollte kurz nachfragen, ob Sie sich meinen Entwurf anschauen konnten.
+
+Falls Ihnen etwas nicht gefällt, ändere ich das gern. Und falls gerade nicht der richtige Zeitpunkt ist, sagen Sie einfach Bescheid, dann melde ich mich später wieder.
+
+Viele Grüße
+{me}`},
+ {t:'Angebot nach dem Gespräch',w:'Am selben oder nächsten Tag schicken, solange das Gespräch frisch ist.',x:`Betreff: Ihr Angebot für die neue Website von {firma}
+
+Guten Tag,
+
+danke für das nette Gespräch. Wie besprochen hier Ihr Angebot:
+
+Paket: [Business]
+Umfang: [bis zu 8 Unterseiten, Texte, Google-Profil, Kontaktformular]
+Festpreis: [2.490 €] (Kleinunternehmer, keine Umsatzsteuer)
+Fertig in: ca. [3 Wochen] ab Auftrag
+Bezahlung: 50 % bei Auftrag, 50 % wenn die Seite online ist
+Optional: Hosting und Pflege für 39 € im Monat, monatlich kündbar
+
+Wenn alles passt, reicht eine kurze Antwort mit „Ja“. Dann schicke ich Ihnen die Rechnung für die Anzahlung und wir legen los.
+
+Viele Grüße
+{me}
+{ag}`},
+ {t:'Kleinanzeigen-Anzeige',w:'Auf kleinanzeigen.de unter „Dienstleistungen“ einstellen. Alle 2 Wochen erneuern.',x:`Titel: Website für Ihre Firma ab 990 € – aus Horn-Bad Meinberg
+
+Sie haben noch keine Website, oder Ihre ist veraltet? Ich baue Websites für Handwerker, Friseure, Restaurants und kleine Läden in Horn-Bad Meinberg, Detmold, Blomberg und Umgebung.
+
+✓ Festpreis ab 990 €
+✓ Fertig in 2–4 Wochen
+✓ Perfekt auf dem Handy
+✓ Impressum und Datenschutz inklusive
+✓ Kostenloser Entwurf vorab, ohne Verpflichtung
+
+Ich komme gern persönlich vorbei und zeige Ihnen, wie Ihre Seite aussehen könnte.
+
+{me}, {ag}
+[Telefonnummer]`},
+ {t:'Google-Unternehmensprofil',w:'Bei business.google.com anlegen. Kategorie: „Webdesigner“. Gebiet: Kreis Lippe.',x:`Name: {ag}
+Kategorie: Webdesigner
+Einzugsgebiet: Horn-Bad Meinberg, Detmold, Blomberg, Schieder-Schwalenberg, Schlangen, Lage
+
+Beschreibung:
+{ag} baut moderne Websites für kleine Firmen in Lippe. Ob Handwerker, Friseur, Restaurant oder Praxis: Sie bekommen eine Website zum Festpreis ab 990 €, fertig in zwei bis vier Wochen, optimiert für Handy und Google. Auf Wunsch schreiben wir die Texte, richten Ihr Google-Profil ein und kümmern uns um die Pflege. Persönliche Beratung vor Ort in Horn-Bad Meinberg und Umgebung.`},
+ {t:'Social-Media-Beitrag',w:'Für Instagram, Facebook oder die Facebook-Gruppe deines Ortes (vorher die Gruppenregeln lesen).',x:`Kurze Frage an alle Selbstständigen in Horn-Bad Meinberg 👋
+
+Wenn jemand bei Google nach Ihrem Laden sucht: Findet er Öffnungszeiten, Telefonnummer und was Sie anbieten?
+
+Ich bin {me} von hier und baue Websites für kleine Firmen aus der Gegend. Festpreis ab 990 €, fertig in 2–4 Wochen, und vorher gibt es einen kostenlosen Entwurf.
+
+Wer Interesse hat oder jemanden kennt: einfach eine Nachricht schreiben. Ich freue mich!
+
+#HornBadMeinberg #Lippe #Webdesign #Website #Selbstständig`},
+ {t:'Bitte um Bewertung',w:'Ein bis zwei Wochen nachdem die Website online ist.',x:`Hallo,
+
+ich hoffe, Sie sind mit Ihrer neuen Website zufrieden!
+
+Ich bin noch neu mit {ag} und würde mich sehr über eine kurze Google-Bewertung freuen. Das hilft mir enorm: [Link zu deinem Google-Profil]
+
+Und falls Sie jemanden kennen, der auch eine Website braucht, freue ich mich über eine Empfehlung.
+
+Vielen Dank und viele Grüße
+{me}`}
+];
+let cur=store.get('sk-tab',0);if(!T[cur])cur=0;
+const V=store.get('sk-vars',{});['vMe','vAg','vFirma'].forEach(id=>{if(V[id]!=null)document.getElementById(id).value=V[id];});
+const filled=()=>{const g=id=>document.getElementById(id).value.trim();return T[cur].x.replace(/\{me\}/g,g('vMe')||'[Dein Name]').replace(/\{ag\}/g,g('vAg')||'[Agentur]').replace(/\{firma\}/g,g('vFirma')||'[Firma]');};
+const showT=()=>{
+  document.getElementById('tabs').innerHTML=T.map((t,i)=>`<button role="tab" aria-selected="${i===cur}" data-i="${i}">${t.t}</button>`).join('');
+  document.getElementById('tWhen').textContent='Wann: '+T[cur].w;
+  document.getElementById('tText').innerHTML=esc(filled()).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>');
+  document.getElementById('copied').textContent='';
+};
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){cur=+b.dataset.i;store.set('sk-tab',cur);showT();}});
+['vMe','vAg','vFirma'].forEach(id=>document.getElementById(id).addEventListener('input',e=>{V[id]=e.target.value;store.set('sk-vars',V);showT();}));
+document.getElementById('copy').addEventListener('click',async()=>{const c=document.getElementById('copied');try{await navigator.clipboard.writeText(filled());c.textContent='Kopiert. Markierte Stellen noch anpassen.';}catch(_){c.textContent='Kopieren nicht erlaubt. Bitte Text markieren und kopieren.';}});
+
+const W=[
+ ['Woche 1','Grundlagen',['Agenturnamen festlegen und prüfen, ob die Domain frei ist','Gewerbe anmelden','Geschäftskonto eröffnen (oft kostenlos)','Eigene Agentur-Website online stellen','Google-Unternehmensprofil anlegen']],
+ ['Woche 2','Beispiele bauen',['2 Beispiel-Websites bauen, z. B. Friseur und Handwerker','Visitenkarten drucken (ca. 20 €)','Liste mit 50 Firmen ohne gute Website machen (Google Maps)','Alle 50 in die Kundenliste eintragen']],
+ ['Woche 3','Ansprechen',['Jeden Tag 5 Firmen anrufen oder besuchen','3 kostenlose Entwürfe für interessierte Firmen machen','Alle Kontakte nach 3–5 Tagen nachfassen','Erste Angebote verschicken']],
+ ['Woche 4','Erster Auftrag',['Ersten Kunden gewinnen, ruhig mit Einführungspreis','Anzahlung kassieren, dann erst loslegen','Website pünktlich liefern','Um Bewertung und Empfehlung bitten','Pflegevertrag anbieten']]
+];
+const done=store.get('sk-plan',{});
+const showP=()=>{
+  let n=0,all=0;
+  document.getElementById('weeks').innerHTML=W.map((w,i)=>`<div class="wk"><h3>${w[0]}</h3><div class="sub">${w[1]}</div>${w[2].map((t,j)=>{const k=i+'-'+j;all++;if(done[k])n++;return `<label class="ck"><input type="checkbox" data-k="${k}"${done[k]?' checked':''}><span>${t}</span></label>`}).join('')}</div>`).join('');
+  document.getElementById('prog').textContent=`${n} von ${all} Aufgaben erledigt`;
+};
+document.getElementById('weeks').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;store.set('sk-plan',done);showP();});
+
+const G=[
+ ['Gewerbe anmelden','Beim Gewerbeamt deiner Stadt, oft auch online. Tätigkeit: „Erstellung und Gestaltung von Websites“.','ca. 20–60 €'],
+ ['Fragebogen zur steuerlichen Erfassung','Kommt nach der Anmeldung, online über ELSTER ausfüllen. Hier entscheidest du dich für die Kleinunternehmerregelung.','kostenlos'],
+ ['Kleinunternehmerregelung (§ 19 UStG)','Bis 25.000 € Umsatz im Vorjahr und voraussichtlich bis 100.000 € im laufenden Jahr musst du keine Umsatzsteuer berechnen. Auf jede Rechnung den Hinweis setzen.','spart Aufwand'],
+ ['Geschäftskonto','Privat und Geschäft trennen macht die Steuer viel einfacher. Viele Online-Banken bieten kostenlose Konten.','0–10 € / Monat'],
+ ['Krankenversicherung','Wenn du hauptberuflich startest, musst du dich selbst versichern. Nebenberuflich bleibt meist alles wie bisher. Bei deiner Kasse nachfragen.','je nach Einkommen'],
+ ['Unter 18?','Dann brauchst du die Zustimmung deiner Eltern und meist das Familiengericht für ein eigenes Gewerbe. Alternativ läuft das Gewerbe zuerst über einen Elternteil.','vorher klären'],
+ ['Rechnungen schreiben','Pflichtangaben: Name und Adresse beider Seiten, Datum, fortlaufende Nummer, Leistung, Betrag, Steuernummer und der Kleinunternehmer-Hinweis.','kostenlos'],
+ ['Rücklagen bilden','Lege von jeder Zahlung etwa 30 % für Einkommensteuer zurück, damit dich die Steuererklärung nicht überrascht.','30 % sparen']
+];
+document.getElementById('legal').innerHTML=G.map(g=>`<div class="wk"><h3>${g[0]}</h3><p>${g[1]}</p><p class="cost">${g[2]}</p></div>`).join('');
+
+showT();showP();calc();
+}
+</script>
+</body>
+</html>
