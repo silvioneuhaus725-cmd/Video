@@ -9,6 +9,7 @@ Zahlen. Dazu kommen Karten-Beats (A/B/C), ein Countdown und die Auflösung.
 """
 import hashlib
 import json
+import os
 import math
 import re
 import subprocess
@@ -636,7 +637,7 @@ def actor_state(anim, x, y, size, lt, dur, seed):
 
 def render(script, out_path):
     seed = int(hashlib.md5(script["id"].encode()).hexdigest(), 16) % 10_000
-    tmp = OUT_DIR / f"_tmp_{script['id']}"
+    tmp = OUT_DIR / f"_tmp_{script['id']}{os.environ.get('TMP_SUFFIX', '')}"   # TMP_SUFFIX: eigener Arbeitsordner (z. B. andere Stimme)
     tmp.mkdir(parents=True, exist_ok=True)
     beats, total = build_timeline(script, tmp)
     if script.get("hook"):
