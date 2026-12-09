@@ -117,17 +117,96 @@ def _tts_synth(text, wav_path):
     )
 
 
+# Stimme: "chatterbox" (natürlich, Standard) oder "piper" (alt, schnell). TTS_ENGINE=piper erzwingt Piper.
+TTS_ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")
+CB_TEMPO = float(os.environ.get("CB_TEMPO", "1.18"))   # Chatterbox spricht ruhig: etwas schneller fürs Video
+CB_VENV = Path(os.environ.get("CB_VENV", "/home/user/cbenv"))
+_cb = None
+
+
+_cbcheck = None
+
+
+def _norm_words(t):
+    return re.sub(r"[^a-zäöüß0-9 ]", " ", t.lower()).split()
+
+
+def _tts_chatterbox(text, wav_path):
+    """Chatterbox erfindet manchmal Gebrabbel: jede Aufnahme nachhören, schlechte neu würfeln,
+    Rest nach dem letzten echten Wort abschneiden."""
+    global _cbcheck
+    import difflib
+    from faster_whisper import WhisperModel
+    if _cbcheck is None:
+        _cbcheck = WhisperModel("small", device="cpu", compute_type="int8", download_root=WHISPER_DIR)
+    want = _norm_words(text)
+    best = None
+    for seed in (1, 7, 23, 42, 99, 123):
+        tmp = Path(str(wav_path) + f".s{seed}.wav")
+        _cb_generate(text, tmp, seed)
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(tmp), "-f", "f32le", "-ac", "1",
+                              "-ar", "16000", "-"], check=True, capture_output=True).stdout
+        a16 = np.frombuffer(raw, dtype=np.float32)
+        segs, _ = _cbcheck.transcribe(a16, language="de", word_timestamps=True, beam_size=1)
+        words = [w for sg in segs for w in (sg.words or [])]
+        got, owner = [], []
+        for w in words:
+            for tok in _norm_words(w.word):
+                got.append(tok); owner.append(w)
+        sm = difflib.SequenceMatcher(None, want, got)
+        score = sm.ratio()
+        # Ende = letztes erkanntes Wort, das zum Skript passt (danach kommt nur Gebrabbel)
+        end = len(a16) / 16000
+        blocks = [b for b in sm.get_matching_blocks() if b.size]
+        if blocks:
+            end = min(end, owner[blocks[-1].b + blocks[-1].size - 1].end + 0.25)
+            # Gebrabbel hinten zählt nicht, wenn es abgeschnitten wird
+            score = difflib.SequenceMatcher(None, want, got[:blocks[-1].b + blocks[-1].size]).ratio()
+        if best is None or score > best[0]:
+            best = (score, tmp, end)
+        else:
+            tmp.unlink(missing_ok=True)
+        if score >= 0.9:
+            break
+    score, tmp, end = best
+    print(f"  Stimme {score:.0%}: {text[:50]}", file=sys.stderr)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp), "-t", f"{end:.2f}", str(wav_path)], check=True)
+    for f in Path(wav_path).parent.glob(Path(wav_path).name + ".s*.wav"):
+        f.unlink()
+
+
+def _cb_generate(text, wav_path, seed):
+    global _cb
+    if _cb is None:
+        if not (CB_VENV / "bin" / "python").exists():
+            subprocess.run(["bash", str(ROOT / "pipeline" / "setup_chatterbox.sh")], check=True)
+        _cb = subprocess.Popen([str(CB_VENV / "bin" / "python"), str(ROOT / "pipeline" / "tts_chatterbox.py")],
+                               stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                               text=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
+        for line in _cb.stdout:          # Bibliothek schreibt vorher eigene Meldungen
+            if line.strip() == "ready":
+                break
+        else:
+            raise RuntimeError("Chatterbox-Stimme startet nicht")
+    _cb.stdin.write(json.dumps({"text": text, "out": str(wav_path), "seed": seed}) + "\n")
+    _cb.stdin.flush()
+    if _cb.stdout.readline().strip() != "ok":
+        raise RuntimeError("Chatterbox-Stimme fehlgeschlagen")
+
+
 def tts(text, wav_path):
     # Piper klingt bei jedem Lauf minimal anders lang: vorhandene Aufnahme wiederverwenden,
     # damit beim Fortsetzen eines Renders die Zeitleiste gleich bleibt.
     wav_path = Path(wav_path)
     key = wav_path.with_suffix(".txt")
-    sig = f"{VOICE}|{SPEED}|{text}"
+    sig = f"{VOICE}|{SPEED}|{text}" if TTS_ENGINE == "piper" else f"chatterbox|{text}"
     if not (wav_path.exists() and key.exists() and key.read_text("utf-8") == sig):
-        _tts_synth(text, wav_path)
+        (_tts_synth if TTS_ENGINE == "piper" else _tts_chatterbox)(text, wav_path)
         key.write_text(sig, "utf-8")
     raw = subprocess.run(
-        ["ffmpeg", "-loglevel", "error", "-i", str(wav_path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+        ["ffmpeg", "-loglevel", "error", "-i", str(wav_path)]
+        + (["-af", f"atempo={CB_TEMPO}"] if TTS_ENGINE != "piper" else [])
+        + ["-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
         check=True, capture_output=True,
     ).stdout
     audio = np.frombuffer(raw, dtype=np.float32).copy()
