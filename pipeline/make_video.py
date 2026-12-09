@@ -119,7 +119,7 @@ def _tts_synth(text, wav_path):
 
 # Stimme: "chatterbox" (natürlich, Standard) oder "piper" (alt, schnell). TTS_ENGINE=piper erzwingt Piper.
 TTS_ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")
-CB_TEMPO = float(os.environ.get("CB_TEMPO", "1.18"))   # Chatterbox spricht ruhig: etwas schneller fürs Video
+CB_TEMPO = float(os.environ.get("CB_TEMPO", "1.0"))
 CB_VENV = Path(os.environ.get("CB_VENV", "/home/user/cbenv"))
 _cb = None
 
@@ -159,9 +159,14 @@ def _tts_chatterbox(text, wav_path):
         end = len(a16) / 16000
         blocks = [b for b in sm.get_matching_blocks() if b.size]
         if blocks:
-            end = min(end, owner[blocks[-1].b + blocks[-1].size - 1].end + 0.25)
+            end = min(end, owner[blocks[-1].b + blocks[-1].size - 1].end + 0.45)
+            complete = blocks[-1].a + blocks[-1].size >= len(want)   # letztes Skriptwort gesprochen?
             # Gebrabbel hinten zählt nicht, wenn es abgeschnitten wird
             score = difflib.SequenceMatcher(None, want, got[:blocks[-1].b + blocks[-1].size]).ratio()
+        else:
+            complete = False
+        if not complete:
+            score -= 0.15
         if best is None or score > best[0]:
             best = (score, tmp, end)
         else:
@@ -178,8 +183,7 @@ def _tts_chatterbox(text, wav_path):
 def _cb_generate(text, wav_path, seed):
     global _cb
     if _cb is None:
-        if not (CB_VENV / "bin" / "python").exists():
-            subprocess.run(["bash", str(ROOT / "pipeline" / "setup_chatterbox.sh")], check=True)
+        subprocess.run(["bash", str(ROOT / "pipeline" / "setup_chatterbox.sh")], check=True)   # idempotent
         _cb = subprocess.Popen([str(CB_VENV / "bin" / "python"), str(ROOT / "pipeline" / "tts_chatterbox.py")],
                                stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
                                text=True, env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
