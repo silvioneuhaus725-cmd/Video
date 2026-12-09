@@ -4118,7 +4118,7 @@
     ]
    },
    {
-    "say": "Und jetzt du: Wie viel Wasser trinkst du am Tag? Schreib es in die Kommentare!",
+    "say": "Und jetzt du: Wie viel Wasser trinkst du am Tag? Schreib es in die Kommentare! Und folg mir für mehr verrückte Fakten über deinen Körper.",
     "scene": "room",
     "actors": [
      [
@@ -4134,7 +4134,8 @@
     "big": "DU?",
     "big_size": 140,
     "hot": [
-     "kommentare!"
+     "kommentare!",
+     "folg"
     ]
    }
   ],

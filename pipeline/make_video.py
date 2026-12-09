@@ -109,12 +109,23 @@ def spring(x):
 
 
 # ---------------------------------------------------------------- Stimme + Timing
-def tts(text, wav_path):
+def _tts_synth(text, wav_path):
     subprocess.run(
         [sys.executable, "-m", "piper", "-m", str(VOICE), "-f", str(wav_path),
          "--length-scale", str(SPEED), "--sentence-silence", "0.0"],
         input=text.encode("utf-8"), check=True, capture_output=True,
     )
+
+
+def tts(text, wav_path):
+    # Piper klingt bei jedem Lauf minimal anders lang: vorhandene Aufnahme wiederverwenden,
+    # damit beim Fortsetzen eines Renders die Zeitleiste gleich bleibt.
+    wav_path = Path(wav_path)
+    key = wav_path.with_suffix(".txt")
+    sig = f"{VOICE}|{SPEED}|{text}"
+    if not (wav_path.exists() and key.exists() and key.read_text("utf-8") == sig):
+        _tts_synth(text, wav_path)
+        key.write_text(sig, "utf-8")
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(wav_path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
         check=True, capture_output=True,
