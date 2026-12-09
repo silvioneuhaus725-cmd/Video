@@ -95,3 +95,13 @@ Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterfü
 - Bausteine in `blender/common.py`: prozedurale Materialien (Holz, Fliesen, Stein, Stahl, Glas, Lack),
   volumetrisches Feuer und Rauch, Zeitleiste. Shots/Ereignisse wie in der three.js-Küche.
 - Lange Renders über Nacht laufen lassen (geplanter Durchlauf startet sie früh genug vor dem Posttermin).
+
+## Metricool-Limit Dezember erreicht (Stand 09.12., 21:40)
+- Post 9.12. 20:00 (Knaller Sonne, id 458415318) gescheitert: „You have reached your Metricool account limit.“
+- Alle weiteren TikTok-Posts im Dezember scheitern damit voraussichtlich auch. Liste zum Posten von Hand: `POSTEN-MANUELL.md`.
+- Entscheidung des Besitzers offen: von Hand posten (kostenlos) oder Metricool-Upgrade (kostet Geld, nur er entscheidet).
+- Neue Videos für 17./18.12. erst rendern, wenn klar ist, wie gepostet wird.
+
+### Woche 01.–08.12. (Auswertung 09.12.)
+- Weiterhin ca. 200–240 Aufrufe pro Video, 0 Kommentare, 0 Shares. Ausreißer: Rauchmelder 708, Flamingo 444.
+- Überleben-Teile: 228 / 35 / 195 Aufrufe, Knaller Weltall nur 37 → das Format zündet bisher nicht besser als Alltag.
