@@ -59,7 +59,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
 Fotorealistisch (Blender) ab 11.12. 13.12 Knaller Bettruhe (DLR-Studie, Schlafzimmer-Welt), 14.12 Teil 6 (Gas, Küchen-Welt).
-Nächstes: 15.12 Knaller, 16.12 Teil 7 (Auflösung Gas + neue Situation).
+15.12 Knaller Wasser (Küche, id 460326333). Nächstes: 16.12 Teil 7 (Auflösung Gas + Verschlucken, rendert), 17.12 Knaller.
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
