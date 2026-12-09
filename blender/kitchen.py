@@ -56,7 +56,9 @@ def build(S):
     for (dx, dy, r) in [(-.17, -.1, .1), (.17, -.1, .08), (-.17, .12, .08), (.17, .12, .1)]:
         cyl('ring', (1.1 + dx, 2.64 + dy, .9115), r, .001, M('ring', (.035, .035, .037), .25))
     # Spüle
-    cube('sink', (-.6, 2.62, .88), (.6, .45, .05), steel_mat(.25), .01)
+    cube('sink', (-.6, 2.62, .884), (.6, .45, .05), M('sinkm', (.62, .63, .65), .3, 0.), .01)
+    # Glas Wasser neben der Spüle
+    cyl('wglass', (-.25, 2.45, .972), .036, .134, glass_mat())
     cyl('tap', (-.6, 2.88, 1.05), .015, .3, steel_mat(.15))
     # Hängeschränke + Dunstabzug
     for x in (-1.0 + 2.9 * k for k in range(2)):
@@ -148,6 +150,7 @@ SHOTS = {
     'door': ((-2.0, -1.6, 1.6), (-2.2, -1.4, 1.6), (-4.4, .4, 1.2), 22),
     'shelf': ((-2.6, 1.3, 1.7), (-2.75, 1.45, 1.68), (-3.3, 2.88, 1.75), 24),
     'run': ((-1.0, 1.4, 1.65), (-2.6, 1.0, 1.4), (-4.4, .4, 1.1), 22),
+    'sink': ((-.3, 1.55, 1.5), (-.35, 1.75, 1.42), (-.3, 2.6, .92), 28),
 }
 
 
@@ -172,6 +175,18 @@ def update(S, o, cam, T, t, fps):
     cam.location = (p[0] + hx + qx, p[1], p[2] + hz + qz)
     look_at(cam, Vector(s[2]) + Vector((qx * .5, 0, qz * .5)))
     cam.data.lens = s[3]
+    # Schwindel/Übelkeit: Schwanken + Unschärfe, Sekundenschwarz (wie im Schlafzimmer)
+    drunk = T.k('drunk', t, .6); naus = T.k('nausea', t, .6)
+    sway = drunk * .05 + naus * .09
+    if sway > 0:
+        cam.location = (cam.location[0] + math.sin(t * .9) * sway, cam.location[1], cam.location[2] + math.sin(t * .7 + 1) * sway * .6)
+        cam.rotation_euler[1] += math.sin(t * .75) * (drunk * .06 + naus * .14)
+    cam.data.dof.use_dof = drunk + naus > .05
+    cam.data.dof.focus_distance = 2.5; cam.data.dof.aperture_fstop = max(.5, 6 - 5 * min(1, drunk + naus))
+    bl = T.k('blink', t, .2); close = 0
+    if bl > 0:
+        close = bl * max(0, math.sin(min(1, (T.since('blink', t) % 2.2) / 1.6) * math.pi)) ** .7
+    S.view_settings.exposure = -0.9 - 7 * close
     if run > 0:
         cam.rotation_euler[1] += ease((T.since('run', t) - 1.4) / .35) * .9
     # Beben: Lampe schwingt, Gläser fallen

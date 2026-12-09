@@ -28,7 +28,7 @@ def main():
     S.cycles.samples = samples; S.cycles.use_adaptive_sampling = True; S.cycles.adaptive_threshold = .04
     S.cycles.use_denoising = True; S.cycles.denoiser = 'OPENIMAGEDENOISE'
     S.cycles.max_bounces = 4; S.cycles.diffuse_bounces = 2; S.cycles.glossy_bounces = 2
-    S.cycles.transmission_bounces = 4; S.cycles.volume_bounces = 0; S.cycles.transparent_max_bounces = 4
+    S.cycles.transmission_bounces = 8; S.cycles.volume_bounces = 0; S.cycles.transparent_max_bounces = 4
     S.cycles.volume_step_rate = 4.0; S.cycles.volume_max_steps = 128
     S.render.use_persistent_data = True
     S.render.resolution_x, S.render.resolution_y = w, h

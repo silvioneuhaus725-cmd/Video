@@ -3783,5 +3783,364 @@
     "ev": {}
    }
   ]
+ },
+ {
+  "id": "knaller-wasser",
+  "format": "knaller",
+  "hook": [
+   "Zu viel Wasser",
+   "kann dich",
+   "umbringen."
+  ],
+  "beats": [
+   {
+    "say": "Was passiert mit dir, wenn du viel zu viel Wasser trinkst?",
+    "scene": "room",
+    "actors": [
+     [
+      "😳",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {}
+   },
+   {
+    "say": "Klingt harmlos. Wasser ist doch gesund.",
+    "scene": "room",
+    "actors": [
+     [
+      "🤔",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "harmlos."
+    ]
+   },
+   {
+    "say": "Aber deine Nieren schaffen nur ungefähr einen Liter pro Stunde.",
+    "scene": "room",
+    "actors": [
+     [
+      "🫘",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "boom": true,
+    "big": "1 L pro Std.",
+    "sub": "schaffen deine Nieren",
+    "hot": [
+     "liter"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Trinkst du viel mehr, bleibt das Wasser in deinem Körper.",
+    "scene": "room",
+    "actors": [
+     [
+      "🫗",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "bleibt"
+    ]
+   },
+   {
+    "say": "Dein Blut wird verdünnt. Es hat plötzlich zu wenig Natrium, also Salz.",
+    "scene": "room",
+    "actors": [
+     [
+      "🧂",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {
+     "drunk": 0
+    },
+    "big": "Natrium ↓",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "zu wenig Salz im Blut",
+    "hot": [
+     "verdünnt.",
+     "salz."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das Wasser drängt in deine Zellen. Sie schwellen an.",
+    "scene": "room",
+    "actors": [
+     [
+      "🎈",
+      520,
+      1080,
+      320,
+      "grow"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "drunk": 0
+    },
+    "hot": [
+     "schwellen"
+    ]
+   },
+   {
+    "say": "Auch im Gehirn. Aber dein Schädel ist hart. Da ist kein Platz.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🧠",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "hood",
+    "ev": {
+     "nausea": 0
+    },
+    "hot": [
+     "gehirn.",
+     "kein",
+     "platz."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Du bekommst Kopfschmerzen, dir wird übel und du wirst verwirrt.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🤢",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "guy",
+    "ev": {
+     "nausea": 0
+    },
+    "hot": [
+     "kopfschmerzen,",
+     "übel",
+     "verwirrt."
+    ]
+   },
+   {
+    "say": "Im schlimmsten Fall: Krampfanfälle, Koma, Tod.",
+    "scene": "danger",
+    "actors": [
+     [
+      "⚠️",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {
+     "blink": 0,
+     "nausea": 0
+    },
+    "boom": true,
+    "big": "LEBENSGEFAHR",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "tod."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Genau das ist 2007 in den USA passiert.",
+    "scene": "room",
+    "actors": [
+     [
+      "📻",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "door",
+    "ev": {},
+    "tag": "WAHRE GESCHICHTE",
+    "hot": [
+     "passiert."
+    ]
+   },
+   {
+    "say": "Bei einem Radio-Wettbewerb gab es eine Spielkonsole zu gewinnen. Wer am meisten Wasser trinkt, ohne aufs Klo zu gehen, gewinnt.",
+    "scene": "room",
+    "actors": [
+     [
+      "🎮",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "klo"
+    ]
+   },
+   {
+    "say": "Eine 28-jährige Frau trank rund sechs Liter in drei Stunden.",
+    "scene": "room",
+    "actors": [
+     [
+      "🥤",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "boom": true,
+    "big": "6 L in 3 h",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "sechs",
+     "drei"
+    ],
+    "hot_red": true,
+    "tts": {
+     "28-jährige": "achtundzwanzigjährige"
+    }
+   },
+   {
+    "say": "Wenige Stunden später starb sie zu Hause.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🕯️",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "tag": "2007",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ]
+   },
+   {
+    "say": "Keine Panik: Normal trinken ist völlig sicher. Gefährlich wird es nur bei extremen Mengen in kurzer Zeit.",
+    "scene": "room",
+    "actors": [
+     [
+      "✅",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "hot": [
+     "sicher.",
+     "extremen"
+    ]
+   },
+   {
+    "say": "Faustregel: Mehr als etwa einen Liter pro Stunde ist zu viel.",
+    "scene": "room",
+    "actors": [
+     [
+      "⏱️",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "liter",
+     "viel."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viel Wasser trinkst du am Tag? Schreib es in die Kommentare!",
+    "scene": "room",
+    "actors": [
+     [
+      "💦",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "big": "DU?",
+    "big_size": 140,
+    "hot": [
+     "kommentare!"
+    ]
+   }
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "sink",
+  "hook_ev": {}
  }
 ]
