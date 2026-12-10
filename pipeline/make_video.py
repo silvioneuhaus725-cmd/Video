@@ -134,8 +134,31 @@ _cb = None
 _cbcheck = None
 
 
+_E = ["null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf",
+      "dreizehn", "vierzehn", "fünfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn"]
+_Z = ["", "", "zwanzig", "dreißig", "vierzig", "fünfzig", "sechzig", "siebzig", "achtzig", "neunzig"]
+
+
+def _de_num(n):
+    """Zahl als deutsches Wort (bis 999.999), damit Ziffern der Spracherkennung zum Skript passen."""
+    if n < 20:
+        return _E[n]
+    if n < 100:
+        e, z = n % 10, n // 10
+        return (("ein" if e == 1 else _E[e]) + "und" if e else "") + _Z[z]
+    if n < 1000:
+        h, r = divmod(n, 100)
+        return ("ein" if h == 1 else _E[h]) + "hundert" + (_de_num(r) if r else "")
+    if n < 1000000:
+        t, r = divmod(n, 1000)
+        return ("ein" if t == 1 else _de_num(t)) + "tausend" + (_de_num(r) if r else "")
+    return str(n)
+
+
 def _norm_words(t):
-    return re.sub(r"[^a-zäöüß0-9 ]", " ", t.lower()).split()
+    t = re.sub(r"(?<=\d)[.](?=\d{3})", "", t.lower())
+    t = re.sub(r"\d+", lambda m: " " + _de_num(int(m.group())) + " ", t)
+    return re.sub(r"[^a-zäöüß ]", " ", t).split()
 
 
 def _tts_chatterbox(text, wav_path, gen=None):
