@@ -117,8 +117,15 @@ def _tts_synth(text, wav_path):
     )
 
 
-# Stimme: "chatterbox" (natürlich, Standard) oder "piper" (alt, schnell). TTS_ENGINE=piper erzwingt Piper.
-TTS_ENGINE = os.environ.get("TTS_ENGINE", "chatterbox")
+# Stimme: "qwen" (feste, menschliche Kanalstimme, Standard), "chatterbox" oder "piper" (alt, schnell).
+TTS_ENGINE = os.environ.get("TTS_ENGINE", "qwen")
+QWEN_VENV = Path(os.environ.get("QWEN_VENV", "/home/user/qwenv"))
+QWEN_VOICE = os.environ.get("QWEN_VOICE", str(ROOT / "pipeline" / "voice" / "stimme"))
+# Mikrofon-Klang: wärmer, präsenter, leichter Raum (Gesamtlautheit macht build_audio)
+QWEN_MIC = ("highpass=f=75,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.4:g=2.5,"
+            "equalizer=f=9000:t=h:w=1:g=1.5,acompressor=threshold=-22dB:ratio=3:attack=6:release=90:makeup=2,"
+            "aecho=0.85:0.6:14|27:0.05|0.03")
+_qw = None
 CB_TEMPO = float(os.environ.get("CB_TEMPO", "1.0"))
 CB_VENV = Path(os.environ.get("CB_VENV", "/home/user/cbenv"))
 _cb = None
@@ -131,9 +138,10 @@ def _norm_words(t):
     return re.sub(r"[^a-zäöüß0-9 ]", " ", t.lower()).split()
 
 
-def _tts_chatterbox(text, wav_path):
-    """Chatterbox erfindet manchmal Gebrabbel: jede Aufnahme nachhören, schlechte neu würfeln,
+def _tts_chatterbox(text, wav_path, gen=None):
+    """KI-Stimmen erfinden manchmal Gebrabbel: jede Aufnahme nachhören, schlechte neu würfeln,
     Rest nach dem letzten echten Wort abschneiden."""
+    gen = gen or _cb_generate
     global _cbcheck
     import difflib
     from faster_whisper import WhisperModel
@@ -143,7 +151,7 @@ def _tts_chatterbox(text, wav_path):
     best = None
     for seed in (1, 7, 23, 42, 99, 123):
         tmp = Path(str(wav_path) + f".s{seed}.wav")
-        _cb_generate(text, tmp, seed)
+        gen(text, tmp, seed)
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(tmp), "-f", "f32le", "-ac", "1",
                               "-ar", "16000", "-"], check=True, capture_output=True).stdout
         a16 = np.frombuffer(raw, dtype=np.float32)
@@ -198,18 +206,50 @@ def _cb_generate(text, wav_path, seed):
         raise RuntimeError("Chatterbox-Stimme fehlgeschlagen")
 
 
+def _qwen_generate(text, wav_path, seed):
+    global _qw
+    if _qw is None:
+        subprocess.run(["bash", str(ROOT / "pipeline" / "setup_qwen.sh")], check=True)   # idempotent
+        _qw = subprocess.Popen([str(QWEN_VENV / "bin" / "python"), str(ROOT / "pipeline" / "tts_qwen.py")],
+                               stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True,
+                               env={**os.environ, "HF_HUB_DISABLE_XET": "1", "QWEN_VOICE": QWEN_VOICE})
+        for line in _qw.stdout:
+            if line.strip() == "ready":
+                break
+        else:
+            raise RuntimeError("Qwen-Stimme startet nicht")
+    _qw.stdin.write(json.dumps({"text": text, "out": str(wav_path), "seed": seed}) + "\n")
+    _qw.stdin.flush()
+    if _qw.stdout.readline().strip() != "ok":
+        raise RuntimeError("Qwen-Stimme fehlgeschlagen")
+
+
+def _tts_qwen(text, wav_path):
+    _tts_chatterbox(text, wav_path, gen=_qwen_generate)
+
+
+def tts_sig(text):
+    if TTS_ENGINE == "piper":
+        return f"{VOICE}|{SPEED}|{text}"
+    if TTS_ENGINE == "qwen":
+        vh = hashlib.sha1(Path(QWEN_VOICE + ".wav").read_bytes()).hexdigest()[:10]
+        return f"qwen|{vh}|{text}"
+    return f"chatterbox|{text}"
+
+
 def tts(text, wav_path):
     # Piper klingt bei jedem Lauf minimal anders lang: vorhandene Aufnahme wiederverwenden,
     # damit beim Fortsetzen eines Renders die Zeitleiste gleich bleibt.
     wav_path = Path(wav_path)
     key = wav_path.with_suffix(".txt")
-    sig = f"{VOICE}|{SPEED}|{text}" if TTS_ENGINE == "piper" else f"chatterbox|{text}"
+    sig = tts_sig(text)
     if not (wav_path.exists() and key.exists() and key.read_text("utf-8") == sig):
-        (_tts_synth if TTS_ENGINE == "piper" else _tts_chatterbox)(text, wav_path)
+        {"piper": _tts_synth, "qwen": _tts_qwen}.get(TTS_ENGINE, _tts_chatterbox)(text, wav_path)
         key.write_text(sig, "utf-8")
+    af = {"piper": [], "qwen": ["-af", QWEN_MIC]}.get(TTS_ENGINE, ["-af", f"atempo={CB_TEMPO}"])
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(wav_path)]
-        + (["-af", f"atempo={CB_TEMPO}"] if TTS_ENGINE != "piper" else [])
+        + af
         + ["-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
         check=True, capture_output=True,
     ).stdout

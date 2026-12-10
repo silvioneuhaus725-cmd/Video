@@ -514,6 +514,8 @@ def spoken_text(say):
 # ---------------------------------------------------------------- Timeline
 def build_timeline(script, tmp):
     """Erzeugt Stimme je Beat und eine Zeitleiste mit Start/Ende je Beat."""
+    if make_video.TTS_ENGINE == "qwen":
+        return build_timeline_runs(script, tmp)
     beats = []
     t = LEAD
     for i, b in enumerate(script["beats"]):
@@ -540,6 +542,63 @@ def build_timeline(script, tmp):
     for i, b in enumerate(beats):
         b["vis_end"] = beats[i + 1]["start"] if i + 1 < len(beats) else b["end"] + 2.2
     return beats, beats[-1]["vis_end"]
+
+
+def _spoken(b):
+    spoken = spoken_text(b["say"])
+    for k, v in b.get("tts", {}).items():   # nur gesprochen, Untertitel behalten Ziffern
+        spoken = spoken.replace(k, v)
+    return spoken
+
+
+RUN_CHARS = 380   # so viel Text spricht die Stimme am Stück (natürlicher Fluss statt Einzelsätze)
+
+
+def build_timeline_runs(script, tmp):
+    """Wie build_timeline, aber mehrere Beats werden am Stück gesprochen und danach an den
+    Sprechpausen zwischen den Beats zerschnitten. Klingt wie ein echter Sprecher."""
+    src = [dict(b) for b in script["beats"]]
+    runs, cur = [], []
+    for i, b in enumerate(src):
+        if b.get("countdown"):
+            if cur:
+                runs.append(cur); cur = []
+            runs.append([i])
+            continue
+        if cur and (sum(len(_spoken(src[j])) for j in cur) + len(_spoken(b)) > RUN_CHARS
+                    or src[cur[-1]].get("pause")):
+            runs.append(cur); cur = []
+        cur.append(i)
+    if cur:
+        runs.append(cur)
+    t = LEAD
+    for r, idx in enumerate(runs):
+        if src[idx[0]].get("countdown"):
+            b = src[idx[0]]
+            b["start"], b["end"], b["audio"] = t, t + COUNTDOWN, None
+            t = b["end"] + 0.15
+            continue
+        parts = [_spoken(src[i]) for i in idx]
+        audio = tts(" ".join(parts), tmp / f"r{r:02d}.wav")
+        words = " ".join(parts).split()
+        times = word_times(audio, words)
+        cuts, k = [0.0], 0
+        for p in parts[:-1]:
+            k += len(p.split())
+            cuts.append(times[k][0])            # Wortgrenze = Mitte der Sprechpause
+        cuts.append(len(audio) / SR)
+        for n, i in enumerate(idx):
+            b = src[i]
+            clip = audio[int(cuts[n] * SR): int(cuts[n + 1] * SR)]
+            sw = b["say"].split()
+            wt = word_times(clip, sw)
+            b["audio"], b["words"] = clip, sw
+            b["times"] = [(t + cuts[n] + s, t + cuts[n] + e) for s, e in wt]
+            b["start"], b["end"] = t + cuts[n], t + cuts[n + 1]
+        t = t + cuts[-1] + GAP + src[idx[-1]].get("pause", 0)
+    for i, b in enumerate(src):
+        b["vis_end"] = src[i + 1]["start"] if i + 1 < len(src) else b["end"] + 2.2
+    return src, src[-1]["vis_end"]
 
 
 def build_audio(beats, total, seed, out_wav):

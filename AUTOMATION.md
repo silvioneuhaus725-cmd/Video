@@ -37,6 +37,14 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
   Bild 1 das Vorschaubild ist).
 - Wichtiges nicht ganz oben (TikTok-Leiste, y < 250) und nicht unten rechts (Buttons).
 
+## Stimme
+- Standard `TTS_ENGINE=qwen`: Qwen3-TTS 1.7B Base (Apache-2.0, lokal, kostenlos), klont die feste Kanalstimme
+  `pipeline/voice/stimme.wav` (+ `.txt` = Wortlaut). Mehrere Beats (bis ~380 Zeichen) werden am Stück gesprochen
+  und an den Sprechpausen geschnitten → natürlicher Fluss. Mikrofon-Klang (EQ, Kompressor, leichter Raum).
+  Jede Aufnahme wird per Whisper nachgehört, schlechte neu gewürfelt. venv: `pipeline/setup_qwen.sh`.
+- Texte in gesprochener Sprache schreiben („Klingt erstmal harmlos, oder?“, „gab's“, „kriegst“).
+- Alternativen: `TTS_ENGINE=chatterbox` (setup_chatterbox.sh), `TTS_ENGINE=piper` (alt).
+
 ## Ablauf pro Video
 1. Quellen prüfen (WebSearch), Skript schreiben (ca. 170–230 Wörter).
 2. `HF_HUB_DISABLE_XET=1 python3 pipeline/make_story.py <id>` (ca. 3–8 Minuten).
