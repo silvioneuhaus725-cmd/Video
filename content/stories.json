@@ -4411,5 +4411,385 @@
     ]
    }
   ]
+ },
+ {
+  "id": "knaller-kaffee",
+  "format": "knaller",
+  "hook": [
+   "2 Teelöffel Koffein",
+   "können dich",
+   "umbringen."
+  ],
+  "beats": [
+   {
+    "say": "Was passiert eigentlich mit dir, wenn du richtig viel Kaffee trinkst?",
+    "scene": "room",
+    "actors": [
+     [
+      "☕",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {}
+   },
+   {
+    "say": "Erstmal was Gutes: Nach 15 bis 30 Minuten bist du wacher.",
+    "scene": "room",
+    "actors": [
+     [
+      "😃",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "big": "15–30 Min",
+    "sub": "dann wirkt's",
+    "hot": [
+     "wacher."
+    ],
+    "tts": {
+     "15 bis 30": "fünfzehn bis dreißig"
+    }
+   },
+   {
+    "say": "Koffein putscht dein Nervensystem auf und drückt die Müdigkeit einfach weg.",
+    "scene": "room",
+    "actors": [
+     [
+      "⚡",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "nervensystem",
+     "müdigkeit"
+    ]
+   },
+   {
+    "say": "Eine Tasse Filterkaffee hat ungefähr 90 Milligramm Koffein. Ein Espresso etwa 80.",
+    "scene": "room",
+    "actors": [
+     [
+      "☕",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "big": "90 mg",
+    "sub": "pro Tasse Filterkaffee",
+    "hot": [
+     "90",
+     "80."
+    ],
+    "tts": {
+     "90": "neunzig",
+     "80": "achtzig"
+    }
+   },
+   {
+    "say": "Laut EU-Lebensmittelbehörde sind bis 400 Milligramm am Tag okay. Das sind gut vier Tassen.",
+    "scene": "room",
+    "actors": [
+     [
+      "✅",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "boom": true,
+    "big": "400 mg",
+    "sub": "pro Tag sind okay",
+    "hot": [
+     "400",
+     "vier"
+    ],
+    "tts": {
+     "400": "vierhundert"
+    }
+   },
+   {
+    "say": "Aber was, wenn du drüber gehst?",
+    "scene": "danger",
+    "actors": [
+     [
+      "😬",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "drüber"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Dann wirst du nervös und gereizt. Du schwitzt, und dein Herz fängt an zu rasen.",
+    "scene": "danger",
+    "actors": [
+     [
+      "💓",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "guy",
+    "ev": {
+     "nausea": 0
+    },
+    "hot": [
+     "nervös",
+     "herz",
+     "rasen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und das Koffein bleibt lange. Im Schnitt dauert's vier Stunden, bis die Hälfte raus ist. Manchmal sogar acht.",
+    "scene": "room",
+    "actors": [
+     [
+      "⏳",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "hood",
+    "ev": {},
+    "big": "4 Stunden",
+    "sub": "bis die Hälfte weg ist",
+    "hot": [
+     "vier",
+     "hälfte",
+     "acht."
+    ]
+   },
+   {
+    "say": "Heißt: Dein Kaffee um fünf Uhr nachmittags ist um neun Uhr abends noch zur Hälfte in dir.",
+    "scene": "room",
+    "actors": [
+     [
+      "🕘",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "door",
+    "ev": {},
+    "hot": [
+     "fünf",
+     "neun",
+     "hälfte"
+    ]
+   },
+   {
+    "say": "Und schon 100 Milligramm kurz vorm Schlafengehen können deinen Schlaf stören.",
+    "scene": "room",
+    "actors": [
+     [
+      "😵‍💫",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {
+     "blink": 0
+    },
+    "hot": [
+     "schlaf",
+     "stören."
+    ],
+    "tts": {
+     "100": "hundert"
+    }
+   },
+   {
+    "say": "Richtig gefährlich wird's aber bei reinem Koffeinpulver.",
+    "scene": "danger",
+    "actors": [
+     [
+      "⚠️",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "LEBENSGEFAHR",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "koffeinpulver."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Schon 5 bis 10 Gramm können lebensbedrohlich sein. Das sind gerade mal ein bis zwei Teelöffel.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🥄",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {
+     "nausea": 0
+    },
+    "boom": true,
+    "big": "1–2 TL",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "5 bis 10 Gramm",
+    "hot": [
+     "lebensbedrohlich",
+     "teelöffel."
+    ],
+    "hot_red": true,
+    "tts": {
+     "5 bis 10": "fünf bis zehn"
+    }
+   },
+   {
+    "say": "Dann droht dein Kreislauf zu versagen. Und es gab schon Todesfälle.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🚑",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "guy",
+    "ev": {
+     "blink": 0,
+     "nausea": 0
+    },
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "kreislauf",
+     "todesfälle."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Mit normalem Kaffee schaffst du das übrigens kaum. Dafür bräuchtest du über fünfzig Tassen.",
+    "scene": "room",
+    "actors": [
+     [
+      "😅",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "big": "50+ Tassen",
+    "hot": [
+     "kaum.",
+     "fünfzig"
+    ]
+   },
+   {
+    "say": "Und wenn du plötzlich aufhörst? Dann kriegst du Kopfschmerzen und bist total müde. Dein Körper hat sich nämlich dran gewöhnt.",
+    "scene": "room",
+    "actors": [
+     [
+      "🤕",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "tag": "ENTZUG",
+    "hot": [
+     "kopfschmerzen",
+     "müde."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viele Tassen Kaffee trinkst du am Tag? Schreib's mir in die Kommentare! Und folg mir für mehr verrückte Fakten über deinen Körper.",
+    "scene": "room",
+    "actors": [
+     [
+      "☕",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "big": "DU?",
+    "big_size": 140,
+    "hot": [
+     "kommentare!",
+     "folg"
+    ]
+   }
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "sink",
+  "hook_ev": {}
  }
 ]
