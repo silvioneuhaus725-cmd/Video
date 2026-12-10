@@ -369,8 +369,12 @@ def first_actor(script):
 
 
 @lru_cache(maxsize=256)
-def big_sprite(text, size, color):
-    return text_sprite(text, size, color, max(6, size // 12))
+def big_sprite(text, size, color, max_w=940):
+    spr = text_sprite(text, size, color, max(6, size // 12))
+    while spr.width > max_w and size > 40:  # nie über den Bildrand
+        size = int(size * 0.92)
+        spr = text_sprite(text, size, color, max(6, size // 12))
+    return spr
 
 
 @lru_cache(maxsize=256)
