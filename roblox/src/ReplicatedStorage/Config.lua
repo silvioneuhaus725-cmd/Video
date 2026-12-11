@@ -48,6 +48,35 @@ Config.Upgrades = {
 }
 Config.UpgradeOrder = { "PumpPower", "BalloonSize", "PenSlots" }
 
+-- Rebirth: resets cash, air and upgrades. You keep your pets.
+-- Every rebirth gives +50% cash and +25% air forever.
+Config.RebirthCashBonus = 0.5
+Config.RebirthAirBonus = 0.25
+function Config.RebirthCost(rebirths)
+	return 1000000 * 8 ^ rebirths
+end
+function Config.CashMultiplier(rebirths)
+	return 1 + Config.RebirthCashBonus * (rebirths or 0)
+end
+function Config.AirMultiplier(rebirths)
+	return 1 + Config.RebirthAirBonus * (rebirths or 0)
+end
+
+-- Free gifts for playing (counted per visit).
+-- kind "cash": seconds of your current income (at least min)
+-- kind "lucky": your next flights get 3x luck
+Config.Gifts = {
+	{ minutes = 1, kind = "cash", seconds = 30, min = 50 },
+	{ minutes = 3, kind = "lucky", flights = 2 },
+	{ minutes = 5, kind = "cash", seconds = 90, min = 300 },
+	{ minutes = 8, kind = "cash", seconds = 150, min = 800 },
+	{ minutes = 12, kind = "lucky", flights = 5 },
+	{ minutes = 15, kind = "cash", seconds = 300, min = 2500 },
+	{ minutes = 20, kind = "cash", seconds = 450, min = 6000 },
+	{ minutes = 30, kind = "lucky", flights = 10 },
+	{ minutes = 45, kind = "cash", seconds = 900, min = 20000 },
+}
+
 -- Sky zones. You catch a pet from the highest zone you reached.
 Config.Zones = {
 	{ id = "Meadow", name = "Meadow", minHeight = 0, color = Color3.fromRGB(120, 220, 110) },

@@ -61,6 +61,35 @@ Config.Upgrades = {
 }
 Config.UpgradeOrder = { "PumpPower", "BalloonSize", "PenSlots" }
 
+-- Rebirth: resets cash, air and upgrades. You keep your pets.
+-- Every rebirth gives +50% cash and +25% air forever.
+Config.RebirthCashBonus = 0.5
+Config.RebirthAirBonus = 0.25
+function Config.RebirthCost(rebirths)
+	return 1000000 * 8 ^ rebirths
+end
+function Config.CashMultiplier(rebirths)
+	return 1 + Config.RebirthCashBonus * (rebirths or 0)
+end
+function Config.AirMultiplier(rebirths)
+	return 1 + Config.RebirthAirBonus * (rebirths or 0)
+end
+
+-- Free gifts for playing (counted per visit).
+-- kind "cash": seconds of your current income (at least min)
+-- kind "lucky": your next flights get 3x luck
+Config.Gifts = {
+	{ minutes = 1, kind = "cash", seconds = 30, min = 50 },
+	{ minutes = 3, kind = "lucky", flights = 2 },
+	{ minutes = 5, kind = "cash", seconds = 90, min = 300 },
+	{ minutes = 8, kind = "cash", seconds = 150, min = 800 },
+	{ minutes = 12, kind = "lucky", flights = 5 },
+	{ minutes = 15, kind = "cash", seconds = 300, min = 2500 },
+	{ minutes = 20, kind = "cash", seconds = 450, min = 6000 },
+	{ minutes = 30, kind = "lucky", flights = 10 },
+	{ minutes = 45, kind = "cash", seconds = 900, min = 20000 },
+}
+
 -- Sky zones. You catch a pet from the highest zone you reached.
 Config.Zones = {
 	{ id = "Meadow", name = "Meadow", minHeight = 0, color = Color3.fromRGB(120, 220, 110) },
@@ -399,6 +428,8 @@ local PumpEvent = remote("Pump")
 local LaunchEvent = remote("Launch")
 local ReachedTopEvent = remote("ReachedTop")
 local BuyUpgradeEvent = remote("BuyUpgrade")
+local RebirthEvent = remote("Rebirth")
+local ClaimGiftEvent = remote("ClaimGift")
 local StateEvent = remote("State") -- server -> client
 local FlightEvent = remote("Flight") -- server -> client
 local PetCaughtEvent = remote("PetCaught") -- server -> client
@@ -691,6 +722,7 @@ local function defaultData()
 		bestHeight = 0,
 		totalPumps = 0,
 		launches = 0,
+		rebirths = 0,
 	}
 end
 
@@ -737,7 +769,16 @@ local function cashPerSecond(player)
 	if hasPass(player, "DoubleCash") then
 		total = total * 2
 	end
-	return total
+	return math.floor(total * Config.CashMultiplier(data[player] and data[player].rebirths))
+end
+
+local function airPerPump(player)
+	local d = data[player]
+	local power = upgradeValue(d, "PumpPower")
+	if hasPass(player, "DoubleAir") then
+		power = power * 2
+	end
+	return math.max(1, math.floor(power * Config.AirMultiplier(d.rebirths)))
 end
 
 local function sendState(player)
@@ -746,11 +787,19 @@ local function sendState(player)
 	if not d or not s then
 		return
 	end
+	local claimedList = {}
+	for index in pairs(s.giftsClaimed) do
+		table.insert(claimedList, index)
+	end
 	StateEvent:FireClient(player, {
 		cash = d.cash,
 		air = d.air,
 		maxAir = upgradeValue(d, "BalloonSize"),
-		pumpPower = upgradeValue(d, "PumpPower") * (hasPass(player, "DoubleAir") and 2 or 1),
+		pumpPower = airPerPump(player),
+		rebirths = d.rebirths or 0,
+		playSeconds = os.clock() - s.joinTime,
+		giftsClaimed = claimedList, -- plain list, sparse tables do not survive remotes
+		luckyFlights = s.luckyFlights,
 		upgrades = d.upgrades,
 		pets = d.pets,
 		equipped = s.equipped,
@@ -986,6 +1035,9 @@ local function onPlayerAdded(player)
 		lastPump = 0,
 		flight = nil,
 		balloonColor = Color3.fromHSV(rng:NextNumber(), 0.75, 1),
+		joinTime = os.clock(),
+		giftsClaimed = {},
+		luckyFlights = 0,
 	}
 	data[player] = loadData(player)
 	checkPasses(player)
@@ -1041,11 +1093,7 @@ local function doPump(player)
 	if d.air >= maxAir then
 		return
 	end
-	local power = upgradeValue(d, "PumpPower")
-	if hasPass(player, "DoubleAir") then
-		power = power * 2
-	end
-	d.air = math.min(maxAir, d.air + power)
+	d.air = math.min(maxAir, d.air + airPerPump(player))
 	d.totalPumps = (d.totalPumps or 0) + 1
 	updateBalloon(player)
 	sendState(player)
@@ -1081,6 +1129,13 @@ local function rollPet(player, height)
 	if hasPass(player, "Lucky") then
 		luck = luck * 3
 	end
+	local s = session[player]
+	local giftLuck = 1
+	if s and s.luckyFlights > 0 then
+		s.luckyFlights = s.luckyFlights - 1
+		giftLuck = 3
+		luck = luck * giftLuck
+	end
 
 	local candidates = {}
 	local total = 0
@@ -1106,7 +1161,7 @@ local function rollPet(player, height)
 
 	local variant = "Normal"
 	local vr = rng:NextNumber()
-	local variantLuck = hasPass(player, "Lucky") and 3 or 1
+	local variantLuck = (hasPass(player, "Lucky") and 3 or 1) * giftLuck
 	if vr < Config.VariantById("Rainbow").chance * variantLuck then
 		variant = "Rainbow"
 	elseif vr < (Config.VariantById("Rainbow").chance + Config.VariantById("Golden").chance) * variantLuck then
@@ -1243,6 +1298,61 @@ BuyUpgradeEvent.OnServerEvent:Connect(function(player, name)
 	d.upgrades[name] = level + 1
 	updateBalloon(player)
 	petsChanged(player)
+end)
+
+------------------------------------------------------------
+-- Rebirth
+------------------------------------------------------------
+RebirthEvent.OnServerEvent:Connect(function(player)
+	local d = data[player]
+	local s = session[player]
+	if not d or not s or s.flight then
+		return
+	end
+	local cost = Config.RebirthCost(d.rebirths or 0)
+	if d.cash < cost then
+		NotifyEvent:FireClient(player, "You need $" .. Config.Format(cost) .. " to rebirth!")
+		return
+	end
+	d.cash = 0
+	d.air = 0
+	for name in pairs(Config.Upgrades) do
+		d.upgrades[name] = 1
+	end
+	d.rebirths = (d.rebirths or 0) + 1
+	updateBalloon(player)
+	petsChanged(player)
+	for _, other in ipairs(Players:GetPlayers()) do
+		NotifyEvent:FireClient(other, player.DisplayName .. " reached Rebirth " .. d.rebirths .. "!")
+	end
+end)
+
+------------------------------------------------------------
+-- Free gifts
+------------------------------------------------------------
+ClaimGiftEvent.OnServerEvent:Connect(function(player, index)
+	local d = data[player]
+	local s = session[player]
+	if not d or not s or type(index) ~= "number" then
+		return
+	end
+	local gift = Config.Gifts[index]
+	if not gift or s.giftsClaimed[index] then
+		return
+	end
+	if os.clock() - s.joinTime < gift.minutes * 60 - 1 then
+		return
+	end
+	s.giftsClaimed[index] = true
+	if gift.kind == "cash" then
+		local amount = math.max(gift.min, cashPerSecond(player) * gift.seconds)
+		d.cash = d.cash + amount
+		NotifyEvent:FireClient(player, "Gift: +$" .. Config.Format(amount) .. "!")
+	elseif gift.kind == "lucky" then
+		s.luckyFlights = s.luckyFlights + gift.flights
+		NotifyEvent:FireClient(player, "Gift: 3x luck for your next " .. gift.flights .. " flights!")
+	end
+	sendState(player)
 end)
 
 ------------------------------------------------------------
@@ -1470,7 +1580,7 @@ local launchButton = button(bottom, { Size = UDim2.new(0.45, -6, 0, 96), Positio
 
 -- left menu
 local menu = Instance.new("Frame")
-menu.Size = UDim2.new(0, 110, 0, 250)
+menu.Size = UDim2.new(0, 110, 0, 410)
 menu.AnchorPoint = Vector2.new(0, 0.5)
 menu.Position = UDim2.new(0, 10, 0.5, 0)
 menu.BackgroundTransparency = 1
@@ -1481,6 +1591,8 @@ list.Parent = menu
 local shopButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "SHOP" }, Color3.fromRGB(80, 160, 255))
 local petsButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "PETS" }, Color3.fromRGB(255, 120, 190))
 local passButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "PASSES" }, Color3.fromRGB(255, 200, 40))
+local giftButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "GIFTS" }, Color3.fromRGB(255, 90, 90))
+local rebirthButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "REBIRTH" }, Color3.fromRGB(170, 90, 255))
 
 -- height meter (shown while flying)
 local heightLabel = label(gui, { Size = UDim2.new(0, 400, 0, 80), Position = UDim2.new(0.5, -200, 0, 90), Text = "", Visible = false })
@@ -1625,6 +1737,51 @@ for passName, pass in pairs(Config.GamePasses) do
 		end)
 	end
 end
+
+-- GIFTS
+local giftPanel, giftContent = makePanel("Free Gifts", Color3.fromRGB(255, 90, 90))
+local giftGrid = Instance.new("UIGridLayout")
+giftGrid.CellSize = UDim2.new(0, 160, 0, 120)
+giftGrid.CellPadding = UDim2.new(0, 10, 0, 10)
+giftGrid.SortOrder = Enum.SortOrder.LayoutOrder
+giftGrid.Parent = giftContent
+local giftTiles = {}
+for i, gift in ipairs(Config.Gifts) do
+	local tile = Instance.new("Frame")
+	tile.LayoutOrder = i
+	tile.BackgroundColor3 = gift.kind == "lucky" and Color3.fromRGB(200, 170, 255) or Color3.fromRGB(190, 240, 190)
+	tile.Parent = giftContent
+	corner(tile, 14)
+	local text = gift.kind == "lucky" and ("3x Luck\n" .. gift.flights .. " flights") or "Cash"
+	label(tile, { Size = UDim2.new(1, -10, 0, 54), Position = UDim2.new(0, 5, 0, 4), Text = text, TextColor3 = Color3.fromRGB(40, 40, 70), TextStrokeTransparency = 1 })
+	local claim = button(tile, { Size = UDim2.new(1, -16, 0, 50), Position = UDim2.new(0, 8, 0, 62), Text = "" }, Color3.fromRGB(150, 150, 160))
+	claim.Activated:Connect(function()
+		Remotes.ClaimGift:FireServer(i)
+		pop(claim)
+	end)
+	giftTiles[i] = claim
+end
+
+-- REBIRTH
+local rebirthPanel, rebirthContent = makePanel("Rebirth", Color3.fromRGB(170, 90, 255))
+local rebirthInfo = label(rebirthContent, {
+	Size = UDim2.new(1, -12, 0, 170),
+	Text = "",
+	TextColor3 = Color3.fromRGB(50, 40, 80),
+	TextStrokeTransparency = 1,
+})
+local rebirthDo = button(rebirthContent, { Size = UDim2.new(0.6, 0, 0, 80), Position = UDim2.new(0.2, 0, 0, 190), Text = "REBIRTH" }, Color3.fromRGB(170, 90, 255))
+rebirthDo.Activated:Connect(function()
+	Remotes.Rebirth:FireServer()
+	pop(rebirthDo)
+end)
+
+giftButton.Activated:Connect(function()
+	togglePanel(giftPanel)
+end)
+rebirthButton.Activated:Connect(function()
+	togglePanel(rebirthPanel)
+end)
 
 shopButton.Activated:Connect(function()
 	togglePanel(shopPanel)
@@ -1777,10 +1934,49 @@ local function refreshPetsPanel()
 	end
 end
 
+local playStart = os.clock() -- os.clock() when this visit started (synced from server)
+
+local function refreshGifts()
+	if not state then
+		return
+	end
+	local played = os.clock() - playStart
+	local claimed = {}
+	for _, index in ipairs(state.giftsClaimed or {}) do
+		claimed[index] = true
+	end
+	local ready = 0
+	for i, gift in ipairs(Config.Gifts) do
+		local claim = giftTiles[i]
+		local left = gift.minutes * 60 - played
+		if claimed[i] then
+			claim.Text = "CLAIMED"
+			claim.BackgroundColor3 = Color3.fromRGB(150, 150, 160)
+		elseif left <= 0 then
+			claim.Text = "CLAIM!"
+			claim.BackgroundColor3 = Color3.fromRGB(80, 200, 110)
+			ready = ready + 1
+		else
+			claim.Text = string.format("%d:%02d", math.floor(left / 60), math.floor(left % 60))
+			claim.BackgroundColor3 = Color3.fromRGB(120, 120, 140)
+		end
+	end
+	giftButton.Text = ready > 0 and ("GIFTS (" .. ready .. ")") or "GIFTS"
+end
+
 local function refresh()
 	if not state then
 		return
 	end
+	local rebirths = state.rebirths or 0
+	local cost = Config.RebirthCost(rebirths)
+	rebirthInfo.Text = "Rebirths: " .. rebirths
+		.. "\n\nReset cash, air and upgrades.\nYou KEEP all your pets!"
+		.. "\n\nCash bonus: x" .. Config.CashMultiplier(rebirths) .. " -> x" .. Config.CashMultiplier(rebirths + 1)
+		.. "\nAir bonus: x" .. Config.AirMultiplier(rebirths) .. " -> x" .. Config.AirMultiplier(rebirths + 1)
+	rebirthDo.Text = "REBIRTH ($" .. Config.Format(cost) .. ")"
+	rebirthDo.BackgroundColor3 = state.cash >= cost and Color3.fromRGB(170, 90, 255) or Color3.fromRGB(150, 150, 160)
+	refreshGifts()
 	cashLabel.Text = "$" .. Config.Format(state.cash)
 	cpsLabel.Text = "+$" .. Config.Format(state.cps) .. "/s"
 	local fill = state.maxAir > 0 and math.clamp(state.air / state.maxAir, 0, 1) or 0
@@ -1795,6 +1991,11 @@ local function refresh()
 		airFill.BackgroundColor3 = Color3.fromRGB(100, 200, 255)
 	end
 	pumpButton.Text = "PUMP! (+" .. Config.Format(state.pumpPower) .. ")"
+	if (state.luckyFlights or 0) > 0 then
+		launchButton.Text = "LAUNCH\n(3x luck: " .. state.luckyFlights .. ")"
+	else
+		launchButton.Text = "LAUNCH"
+	end
 	launchButton.BackgroundColor3 = state.air > 0 and Color3.fromRGB(255, 140, 50) or Color3.fromRGB(150, 150, 160)
 
 	for name, row in pairs(shopRows) do
@@ -1823,6 +2024,9 @@ end
 local lastPetsSignature = ""
 Remotes.State.OnClientEvent:Connect(function(newState)
 	state = newState
+	if state.playSeconds then
+		playStart = os.clock() - state.playSeconds
+	end
 	refresh()
 	-- rebuild pet list only when pets changed
 	local parts = {}
@@ -2058,6 +2262,14 @@ RunService.RenderStepped:Connect(function(dt)
 		revealSpin = revealSpin + dt
 		local dist = 10
 		vpCam.CFrame = CFrame.lookAt(Vector3.new(math.sin(revealSpin) * dist, 3, -math.cos(revealSpin) * dist), Vector3.new(0, 1, 0))
+	end
+end)
+
+-- gift timers tick even when nothing else changes
+task.spawn(function()
+	while true do
+		task.wait(0.5)
+		refreshGifts()
 	end
 end)
 

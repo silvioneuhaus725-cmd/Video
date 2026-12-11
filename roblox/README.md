@@ -11,6 +11,9 @@ und einen größeren Ballon, damit fliegst du noch höher, und so weiter.
 3. Oben fängst du ein **Pet** aus der höchsten Zone, die du erreicht hast (selten: **Golden** x3, **Rainbow** x10)
 4. Die besten Pets kommen automatisch ins **Gehege** und verdienen Geld
 5. **SHOP**: Pump Power, Balloon Size, Pen Slots
+6. **GIFTS**: Geschenke fürs Spielen (nach 1, 3, 5 … 45 Minuten): Geld oder 3x Glück für die nächsten Flüge
+7. **REBIRTH** (ab 1 Mio. $): Geld, Luft und Upgrades werden zurückgesetzt, die Pets bleiben.
+   Jeder Rebirth gibt dauerhaft +50 % Geld und +25 % Luft.
 
 24 Pets in 6 Zonen, darunter das geheime **Balloon God** (0,1 %).
 

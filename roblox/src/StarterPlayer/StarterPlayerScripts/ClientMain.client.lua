@@ -174,7 +174,7 @@ local launchButton = button(bottom, { Size = UDim2.new(0.45, -6, 0, 96), Positio
 
 -- left menu
 local menu = Instance.new("Frame")
-menu.Size = UDim2.new(0, 110, 0, 250)
+menu.Size = UDim2.new(0, 110, 0, 410)
 menu.AnchorPoint = Vector2.new(0, 0.5)
 menu.Position = UDim2.new(0, 10, 0.5, 0)
 menu.BackgroundTransparency = 1
@@ -185,6 +185,8 @@ list.Parent = menu
 local shopButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "SHOP" }, Color3.fromRGB(80, 160, 255))
 local petsButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "PETS" }, Color3.fromRGB(255, 120, 190))
 local passButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "PASSES" }, Color3.fromRGB(255, 200, 40))
+local giftButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "GIFTS" }, Color3.fromRGB(255, 90, 90))
+local rebirthButton = button(menu, { Size = UDim2.new(1, 0, 0, 70), Text = "REBIRTH" }, Color3.fromRGB(170, 90, 255))
 
 -- height meter (shown while flying)
 local heightLabel = label(gui, { Size = UDim2.new(0, 400, 0, 80), Position = UDim2.new(0.5, -200, 0, 90), Text = "", Visible = false })
@@ -329,6 +331,51 @@ for passName, pass in pairs(Config.GamePasses) do
 		end)
 	end
 end
+
+-- GIFTS
+local giftPanel, giftContent = makePanel("Free Gifts", Color3.fromRGB(255, 90, 90))
+local giftGrid = Instance.new("UIGridLayout")
+giftGrid.CellSize = UDim2.new(0, 160, 0, 120)
+giftGrid.CellPadding = UDim2.new(0, 10, 0, 10)
+giftGrid.SortOrder = Enum.SortOrder.LayoutOrder
+giftGrid.Parent = giftContent
+local giftTiles = {}
+for i, gift in ipairs(Config.Gifts) do
+	local tile = Instance.new("Frame")
+	tile.LayoutOrder = i
+	tile.BackgroundColor3 = gift.kind == "lucky" and Color3.fromRGB(200, 170, 255) or Color3.fromRGB(190, 240, 190)
+	tile.Parent = giftContent
+	corner(tile, 14)
+	local text = gift.kind == "lucky" and ("3x Luck\n" .. gift.flights .. " flights") or "Cash"
+	label(tile, { Size = UDim2.new(1, -10, 0, 54), Position = UDim2.new(0, 5, 0, 4), Text = text, TextColor3 = Color3.fromRGB(40, 40, 70), TextStrokeTransparency = 1 })
+	local claim = button(tile, { Size = UDim2.new(1, -16, 0, 50), Position = UDim2.new(0, 8, 0, 62), Text = "" }, Color3.fromRGB(150, 150, 160))
+	claim.Activated:Connect(function()
+		Remotes.ClaimGift:FireServer(i)
+		pop(claim)
+	end)
+	giftTiles[i] = claim
+end
+
+-- REBIRTH
+local rebirthPanel, rebirthContent = makePanel("Rebirth", Color3.fromRGB(170, 90, 255))
+local rebirthInfo = label(rebirthContent, {
+	Size = UDim2.new(1, -12, 0, 170),
+	Text = "",
+	TextColor3 = Color3.fromRGB(50, 40, 80),
+	TextStrokeTransparency = 1,
+})
+local rebirthDo = button(rebirthContent, { Size = UDim2.new(0.6, 0, 0, 80), Position = UDim2.new(0.2, 0, 0, 190), Text = "REBIRTH" }, Color3.fromRGB(170, 90, 255))
+rebirthDo.Activated:Connect(function()
+	Remotes.Rebirth:FireServer()
+	pop(rebirthDo)
+end)
+
+giftButton.Activated:Connect(function()
+	togglePanel(giftPanel)
+end)
+rebirthButton.Activated:Connect(function()
+	togglePanel(rebirthPanel)
+end)
 
 shopButton.Activated:Connect(function()
 	togglePanel(shopPanel)
@@ -481,10 +528,49 @@ local function refreshPetsPanel()
 	end
 end
 
+local playStart = os.clock() -- os.clock() when this visit started (synced from server)
+
+local function refreshGifts()
+	if not state then
+		return
+	end
+	local played = os.clock() - playStart
+	local claimed = {}
+	for _, index in ipairs(state.giftsClaimed or {}) do
+		claimed[index] = true
+	end
+	local ready = 0
+	for i, gift in ipairs(Config.Gifts) do
+		local claim = giftTiles[i]
+		local left = gift.minutes * 60 - played
+		if claimed[i] then
+			claim.Text = "CLAIMED"
+			claim.BackgroundColor3 = Color3.fromRGB(150, 150, 160)
+		elseif left <= 0 then
+			claim.Text = "CLAIM!"
+			claim.BackgroundColor3 = Color3.fromRGB(80, 200, 110)
+			ready = ready + 1
+		else
+			claim.Text = string.format("%d:%02d", math.floor(left / 60), math.floor(left % 60))
+			claim.BackgroundColor3 = Color3.fromRGB(120, 120, 140)
+		end
+	end
+	giftButton.Text = ready > 0 and ("GIFTS (" .. ready .. ")") or "GIFTS"
+end
+
 local function refresh()
 	if not state then
 		return
 	end
+	local rebirths = state.rebirths or 0
+	local cost = Config.RebirthCost(rebirths)
+	rebirthInfo.Text = "Rebirths: " .. rebirths
+		.. "\n\nReset cash, air and upgrades.\nYou KEEP all your pets!"
+		.. "\n\nCash bonus: x" .. Config.CashMultiplier(rebirths) .. " -> x" .. Config.CashMultiplier(rebirths + 1)
+		.. "\nAir bonus: x" .. Config.AirMultiplier(rebirths) .. " -> x" .. Config.AirMultiplier(rebirths + 1)
+	rebirthDo.Text = "REBIRTH ($" .. Config.Format(cost) .. ")"
+	rebirthDo.BackgroundColor3 = state.cash >= cost and Color3.fromRGB(170, 90, 255) or Color3.fromRGB(150, 150, 160)
+	refreshGifts()
 	cashLabel.Text = "$" .. Config.Format(state.cash)
 	cpsLabel.Text = "+$" .. Config.Format(state.cps) .. "/s"
 	local fill = state.maxAir > 0 and math.clamp(state.air / state.maxAir, 0, 1) or 0
@@ -499,6 +585,11 @@ local function refresh()
 		airFill.BackgroundColor3 = Color3.fromRGB(100, 200, 255)
 	end
 	pumpButton.Text = "PUMP! (+" .. Config.Format(state.pumpPower) .. ")"
+	if (state.luckyFlights or 0) > 0 then
+		launchButton.Text = "LAUNCH\n(3x luck: " .. state.luckyFlights .. ")"
+	else
+		launchButton.Text = "LAUNCH"
+	end
 	launchButton.BackgroundColor3 = state.air > 0 and Color3.fromRGB(255, 140, 50) or Color3.fromRGB(150, 150, 160)
 
 	for name, row in pairs(shopRows) do
@@ -527,6 +618,9 @@ end
 local lastPetsSignature = ""
 Remotes.State.OnClientEvent:Connect(function(newState)
 	state = newState
+	if state.playSeconds then
+		playStart = os.clock() - state.playSeconds
+	end
 	refresh()
 	-- rebuild pet list only when pets changed
 	local parts = {}
@@ -762,6 +856,14 @@ RunService.RenderStepped:Connect(function(dt)
 		revealSpin = revealSpin + dt
 		local dist = 10
 		vpCam.CFrame = CFrame.lookAt(Vector3.new(math.sin(revealSpin) * dist, 3, -math.cos(revealSpin) * dist), Vector3.new(0, 1, 0))
+	end
+end)
+
+-- gift timers tick even when nothing else changes
+task.spawn(function()
+	while true do
+		task.wait(0.5)
+		refreshGifts()
 	end
 end)
 

@@ -35,6 +35,8 @@ local PumpEvent = remote("Pump")
 local LaunchEvent = remote("Launch")
 local ReachedTopEvent = remote("ReachedTop")
 local BuyUpgradeEvent = remote("BuyUpgrade")
+local RebirthEvent = remote("Rebirth")
+local ClaimGiftEvent = remote("ClaimGift")
 local StateEvent = remote("State") -- server -> client
 local FlightEvent = remote("Flight") -- server -> client
 local PetCaughtEvent = remote("PetCaught") -- server -> client
@@ -327,6 +329,7 @@ local function defaultData()
 		bestHeight = 0,
 		totalPumps = 0,
 		launches = 0,
+		rebirths = 0,
 	}
 end
 
@@ -373,7 +376,16 @@ local function cashPerSecond(player)
 	if hasPass(player, "DoubleCash") then
 		total = total * 2
 	end
-	return total
+	return math.floor(total * Config.CashMultiplier(data[player] and data[player].rebirths))
+end
+
+local function airPerPump(player)
+	local d = data[player]
+	local power = upgradeValue(d, "PumpPower")
+	if hasPass(player, "DoubleAir") then
+		power = power * 2
+	end
+	return math.max(1, math.floor(power * Config.AirMultiplier(d.rebirths)))
 end
 
 local function sendState(player)
@@ -382,11 +394,19 @@ local function sendState(player)
 	if not d or not s then
 		return
 	end
+	local claimedList = {}
+	for index in pairs(s.giftsClaimed) do
+		table.insert(claimedList, index)
+	end
 	StateEvent:FireClient(player, {
 		cash = d.cash,
 		air = d.air,
 		maxAir = upgradeValue(d, "BalloonSize"),
-		pumpPower = upgradeValue(d, "PumpPower") * (hasPass(player, "DoubleAir") and 2 or 1),
+		pumpPower = airPerPump(player),
+		rebirths = d.rebirths or 0,
+		playSeconds = os.clock() - s.joinTime,
+		giftsClaimed = claimedList, -- plain list, sparse tables do not survive remotes
+		luckyFlights = s.luckyFlights,
 		upgrades = d.upgrades,
 		pets = d.pets,
 		equipped = s.equipped,
@@ -622,6 +642,9 @@ local function onPlayerAdded(player)
 		lastPump = 0,
 		flight = nil,
 		balloonColor = Color3.fromHSV(rng:NextNumber(), 0.75, 1),
+		joinTime = os.clock(),
+		giftsClaimed = {},
+		luckyFlights = 0,
 	}
 	data[player] = loadData(player)
 	checkPasses(player)
@@ -677,11 +700,7 @@ local function doPump(player)
 	if d.air >= maxAir then
 		return
 	end
-	local power = upgradeValue(d, "PumpPower")
-	if hasPass(player, "DoubleAir") then
-		power = power * 2
-	end
-	d.air = math.min(maxAir, d.air + power)
+	d.air = math.min(maxAir, d.air + airPerPump(player))
 	d.totalPumps = (d.totalPumps or 0) + 1
 	updateBalloon(player)
 	sendState(player)
@@ -717,6 +736,13 @@ local function rollPet(player, height)
 	if hasPass(player, "Lucky") then
 		luck = luck * 3
 	end
+	local s = session[player]
+	local giftLuck = 1
+	if s and s.luckyFlights > 0 then
+		s.luckyFlights = s.luckyFlights - 1
+		giftLuck = 3
+		luck = luck * giftLuck
+	end
 
 	local candidates = {}
 	local total = 0
@@ -742,7 +768,7 @@ local function rollPet(player, height)
 
 	local variant = "Normal"
 	local vr = rng:NextNumber()
-	local variantLuck = hasPass(player, "Lucky") and 3 or 1
+	local variantLuck = (hasPass(player, "Lucky") and 3 or 1) * giftLuck
 	if vr < Config.VariantById("Rainbow").chance * variantLuck then
 		variant = "Rainbow"
 	elseif vr < (Config.VariantById("Rainbow").chance + Config.VariantById("Golden").chance) * variantLuck then
@@ -879,6 +905,61 @@ BuyUpgradeEvent.OnServerEvent:Connect(function(player, name)
 	d.upgrades[name] = level + 1
 	updateBalloon(player)
 	petsChanged(player)
+end)
+
+------------------------------------------------------------
+-- Rebirth
+------------------------------------------------------------
+RebirthEvent.OnServerEvent:Connect(function(player)
+	local d = data[player]
+	local s = session[player]
+	if not d or not s or s.flight then
+		return
+	end
+	local cost = Config.RebirthCost(d.rebirths or 0)
+	if d.cash < cost then
+		NotifyEvent:FireClient(player, "You need $" .. Config.Format(cost) .. " to rebirth!")
+		return
+	end
+	d.cash = 0
+	d.air = 0
+	for name in pairs(Config.Upgrades) do
+		d.upgrades[name] = 1
+	end
+	d.rebirths = (d.rebirths or 0) + 1
+	updateBalloon(player)
+	petsChanged(player)
+	for _, other in ipairs(Players:GetPlayers()) do
+		NotifyEvent:FireClient(other, player.DisplayName .. " reached Rebirth " .. d.rebirths .. "!")
+	end
+end)
+
+------------------------------------------------------------
+-- Free gifts
+------------------------------------------------------------
+ClaimGiftEvent.OnServerEvent:Connect(function(player, index)
+	local d = data[player]
+	local s = session[player]
+	if not d or not s or type(index) ~= "number" then
+		return
+	end
+	local gift = Config.Gifts[index]
+	if not gift or s.giftsClaimed[index] then
+		return
+	end
+	if os.clock() - s.joinTime < gift.minutes * 60 - 1 then
+		return
+	end
+	s.giftsClaimed[index] = true
+	if gift.kind == "cash" then
+		local amount = math.max(gift.min, cashPerSecond(player) * gift.seconds)
+		d.cash = d.cash + amount
+		NotifyEvent:FireClient(player, "Gift: +$" .. Config.Format(amount) .. "!")
+	elseif gift.kind == "lucky" then
+		s.luckyFlights = s.luckyFlights + gift.flights
+		NotifyEvent:FireClient(player, "Gift: 3x luck for your next " .. gift.flights .. " flights!")
+	end
+	sendState(player)
 end)
 
 ------------------------------------------------------------
