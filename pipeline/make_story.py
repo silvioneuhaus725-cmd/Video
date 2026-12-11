@@ -644,9 +644,9 @@ def build_audio(beats, total, seed, out_wav):
     cs = np.concatenate([[0.0], np.cumsum(np.abs(voice), dtype=np.float64)])
     idx = np.clip(np.arange(n) + k // 2, 0, n)
     env = ((cs[idx] - cs[np.clip(idx - k, 0, n)]) / k).astype(np.float32)
-    duck = 1 - 0.55 * np.clip(env / 0.02, 0, 1)
+    duck = 1 - 0.7 * np.clip(env / 0.02, 0, 1)
     # Im Countdown Musik voll
-    mix = voice + sfx + music * 0.55 * duck
+    mix = voice + sfx + music * 0.3 * duck  # Musik deutlich im Hintergrund
     mix = np.clip(mix, -1, 1)
     raw = out_wav.with_suffix(".raw.wav")
     pcm = (mix * 32767).astype(np.int16)
