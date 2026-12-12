@@ -1,0 +1,4 @@
+{
+ "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added.",
+ "topics": []
+}

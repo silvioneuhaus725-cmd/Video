@@ -4,6 +4,9 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 (10.000 Follower, 100.000 Aufrufe in 30 Tagen, nur Videos über 1 Minute zählen).
 **Nur TikTok. Jedes Video über 60 s (ideal 63–80 s). Fokus: Follower.**
 
+**Zuerst `agents/BESTES-ICH.md` lesen** (Entscheidungsregeln, Agenten-Rollen, Entscheidungs-Log).
+Themenvorrat: `content/backlog.json`.
+
 ## Feste Werte
 - Metricool blogId `8356699`, Zeitzone Europe/Berlin. Free-Plan: 20 Posts pro Monat und Netzwerk.
 - Video-URL für Metricool (Drive-Connector nimmt nur ca. 7,5 MB, deshalb Repo):
