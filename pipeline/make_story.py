@@ -716,8 +716,10 @@ def add_host(beats, raw, tmp, world, total, script, fps=15):
         end = beats[i + 1]["start"] if i + 1 < len(beats) else total + 0.2
         i0, i1 = int(b["start"] * fps), min(n, int(end * fps))
         fr = lipsync.build(b["audio"], SR, b["words"], b["times"], fps, (i1 - i0) / fps)
+        skip = int(2.2 * fps) if (script.get("hook") and script.get("hook_shot")) else 0  # Hook-Bild bleibt Welt
         for k in range(i1 - i0):
-            mouth[i0 + k] = fr[k] if k < len(fr) else {}
+            if i0 + k >= skip:
+                mouth[i0 + k] = fr[k] if k < len(fr) else {}
     (tmp / "mouth.json").write_text(json.dumps(mouth))
     hdir = tmp / "frames_host"
     hdir.mkdir(exist_ok=True)

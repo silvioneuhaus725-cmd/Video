@@ -4791,5 +4791,191 @@
   "samples": 8,
   "hook_shot": "sink",
   "hook_ev": {}
+ },
+ {
+  "id": "ueberleben-8-strom",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 8,
+  "hook": [
+   "Teil 8: ER HÄNGT",
+   "AM STROM!",
+   "Was machst du?"
+  ],
+  "cards": {
+   "luft": [
+    "Ihm schnell Wasser geben",
+    "Kräftig auf den Rücken schlagen",
+    "Mit dem Finger tief in den Hals"
+   ],
+   "strom": [
+    "Erst Strom aus: Stecker oder Sicherung",
+    "Mit den Händen wegziehen",
+    "Schnell Wasser drüberkippen"
+   ]
+  },
+  "hook_emoji": "⚡",
+  "world": "blender:kitchen",
+  "hook_shot": "stove",
+  "hook_ev": {},
+  "samples": 8,
+  "beats": [
+   {
+    "say": "Hey, ich bin Nick. In Teil sieben hat sich dein Kumpel verschluckt und kriegte keine Luft. Was war richtig?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "AUFLÖSUNG TEIL 7"
+   },
+   {
+    "say": "Richtig ist Antwort B: kräftig zwischen die Schulterblätter schlagen.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "cards": "luft",
+    "reveal": true,
+    "correct": 1,
+    "hot": [
+     "b:",
+     "schulterblätter."
+    ]
+   },
+   {
+    "say": "Er beugt sich nach vorne, und du schlägst bis zu fünfmal mit der flachen Hand zwischen seine Schulterblätter.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "big": "5×",
+    "big_size": 170,
+    "hot": [
+     "fünfmal"
+    ]
+   },
+   {
+    "say": "Hilft das nicht, kommt der Heimlich-Griff: Faust auf den Oberbauch und bis zu fünfmal kräftig nach hinten oben ziehen.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "heimlich-griff:"
+    ]
+   },
+   {
+    "say": "Dann immer abwechselnd. Und sofort jemanden die 112 rufen lassen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "112",
+    "big_size": 170,
+    "hot": [
+     "112"
+    ]
+   },
+   {
+    "say": "Und Finger in den Hals? Bloß nicht. Damit schiebst du das Essen nur noch tiefer rein.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "bloß",
+     "tiefer"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 8",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ]
+   },
+   {
+    "say": "Dein Mitbewohner fasst in der Küche an einen kaputten Wasserkocher.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "hot": [
+     "kaputten"
+    ]
+   },
+   {
+    "say": "Er zuckt, verkrampft und kommt nicht mehr los. Er hängt am Strom!",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "boom": true,
+    "big": "STROM!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "strom!"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Solange Strom fließt, verkrampfen seine Muskeln. Er kann einfach nicht loslassen. Was machst du?",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "hot": [
+     "muskeln."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Antwort A: Du ziehst den Stecker oder drehst die Sicherung raus.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "strom",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Du packst ihn mit beiden Händen und ziehst ihn weg.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "cards": "strom",
+    "card_in": 2
+   },
+   {
+    "say": "Oder Antwort C: Du kippst ihm schnell Wasser drüber.",
+    "scene": "room",
+    "shot": "sink",
+    "ev": {},
+    "cards": "strom",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "strom",
+    "shot": "stove",
+    "ev": {}
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil neun. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]

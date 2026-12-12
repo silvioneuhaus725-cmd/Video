@@ -11,7 +11,7 @@
     "B": "Erst Strom aus: Stecker oder Sicherung – oder mit etwas Nichtleitendem wegschieben",
     "C": "Wasser über ihn kippen"
    },
-   "correct": "B",
+   "correct": "A",
    "facts": [
     {
      "text": "DRK: Achte auf deine eigene Sicherheit, du darfst auf keinen Fall selbst in den Stromkreis geraten.",
@@ -53,9 +53,9 @@
    },
    "world": "kitchen",
    "score": 10,
-   "status": "open",
+   "status": "in_produktion",
    "added": "2026-12-12",
-   "notes": "Nächster Überleben-Teil (18.12.). Wasser-falsch vorsichtig formulieren ('kostet nur Zeit'). C (Wasser) falsch: Wasser leitet Strom – Allgemeinwissen, DRK warnt vor Strom bei Nässe. Nur 112 nennen."
+   "notes": "Nächster Überleben-Teil (18.12.). Wasser-falsch vorsichtig formulieren ('kostet nur Zeit'). C (Wasser) falsch: Wasser leitet Strom – Allgemeinwissen, DRK warnt vor Strom bei Nässe. Nur 112 nennen. Richtige Antwort im Video ist A (Strom aus), Reihenfolge gemischt gegen B-Muster."
   },
   {
    "id": "ueberleben-kohlenmonoxid",
