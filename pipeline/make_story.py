@@ -12,6 +12,7 @@ import json
 import os
 import math
 import re
+import shutil
 import subprocess
 import sys
 from functools import lru_cache
@@ -698,6 +699,40 @@ def actor_state(anim, x, y, size, lt, dur, seed):
     return x, y, sc
 
 
+def add_host(beats, raw, tmp, world, total, script, fps=15):
+    """Moderator Nick: Beats mit "host": true zeigen Nick, der den Text in die Kamera spricht.
+
+    Rendert nur diese Bilder (gleiche Nummern wie die Welt-Bilder) und gibt einen Ordner zurück,
+    in dem Welt- und Nick-Bilder gemischt liegen. Ohne Host-Beats: unverändert raw.
+    """
+    hb = [i for i, b in enumerate(beats) if b.get("host") and b.get("words")]
+    if not hb:
+        return raw
+    import lipsync
+    n = int(round((total + 0.2) * fps))
+    mouth = [None] * n
+    for i in hb:
+        b = beats[i]
+        end = beats[i + 1]["start"] if i + 1 < len(beats) else total + 0.2
+        i0, i1 = int(b["start"] * fps), min(n, int(end * fps))
+        fr = lipsync.build(b["audio"], SR, b["words"], b["times"], fps, (i1 - i0) / fps)
+        for k in range(i1 - i0):
+            mouth[i0 + k] = fr[k] if k < len(fr) else {}
+    (tmp / "mouth.json").write_text(json.dumps(mouth))
+    hdir = tmp / "frames_host"
+    hdir.mkdir(exist_ok=True)
+    subprocess.run([sys.executable, str(ROOT / "blender" / "host_clip.py"), world, str(tmp / "mouth.json"),
+                    str(fps), str(hdir), str(script.get("samples", 16))], check=True)
+    mix = tmp / "frames_mix"
+    if mix.exists():
+        shutil.rmtree(mix)
+    mix.mkdir()
+    for f in sorted(raw.glob("*.jpg")):
+        h = hdir / f.name
+        os.symlink(h if h.exists() else f, mix / f.name)
+    return mix
+
+
 def render(script, out_path):
     seed = int(hashlib.md5(script["id"].encode()).hexdigest(), 16) % 10_000
     tmp = OUT_DIR / f"_tmp_{script['id']}{os.environ.get('TMP_SUFFIX', '')}"   # TMP_SUFFIX: eigener Arbeitsordner (z. B. andere Stimme)
@@ -748,6 +783,7 @@ def render(script, out_path):
                             str(tmp / "tl.json"), "15", f"{total + 0.2:.3f}", str(raw),
                             str(script.get("samples", 16))], check=True)
             frames3d.mkdir(exist_ok=True)
+            raw = add_host(beats, raw, tmp, world.split(":", 1)[1], total, script)
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "15", "-i", str(raw / "%05d.jpg"),
                             "-vf", "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=fdiff,"
                                    "scale=1080:1920:flags=lanczos,unsharp=5:5:0.6",

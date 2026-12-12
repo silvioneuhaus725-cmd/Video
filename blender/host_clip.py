@@ -69,12 +69,13 @@ def main():
     cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 2.8
     cam.data.dof.focus_distance = (Vector(cpos) - Vector(ctgt)).length
     setk(kbs, 'mouthSmileLeft', 0.22); setk(kbs, 'mouthSmileRight', 0.22)
-    vis_names = sorted({k for f in mouth for k in f})
+    vis_names = sorted({k for f in mouth if f for k in f})
     n = len(mouth); t0 = time.time(); done = 0
+    todo = sum(1 for f in mouth if f is not None)
     for i in range(n):
         fp = os.path.join(out, '%05d.jpg' % i)
-        if os.path.exists(fp):
-            continue
+        if mouth[i] is None or os.path.exists(fp):
+            continue  # None = an dieser Stelle kein Nick (Welt-Bild bleibt)
         t = i / fps
         for v in vis_names:
             setk(kbs, v, mouth[i].get(v, 0.0))
@@ -97,7 +98,7 @@ def main():
         bpy.ops.render.render(write_still=True)
         done += 1
         if done % 10 == 1:
-            print('NICK %d/%d  %.1fs/Bild' % (i + 1, n, (time.time() - t0) / done), file=sys.stderr, flush=True)
+            print('NICK %d/%d  %.1fs/Bild' % (done, todo, (time.time() - t0) / done), file=sys.stderr, flush=True)
 
 
 if __name__ == '__main__':

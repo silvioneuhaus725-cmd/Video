@@ -54,6 +54,8 @@ Jede Entscheidung beantwortet eine Frage: *Bringt das mehr Follower pro Woche?*
 ## Entscheidungs-Log
 Neueste oben. Format: Datum – Entscheidung – Grund – woran wir merken, ob es wirkt.
 
+- 12.12.2026 – Nick freigegeben (Lippentest 2 sauber) und in die Pipeline eingebaut; ab Teil 8 (18.12.) in Einstieg + Schluss – Besitzer-Wunsch – Kommentare/Video und Follower/Video vs. Videos ohne Nick.
+
 - 12.12.2026 – Musik dauerhaft leiser (0.3, starkes Ducking) – Wunsch Besitzer – keine Beschwerden mehr.
 - 12.12.2026 – Moderator „Nick“ (warum eigentlich NICHt) kommt in Hook + Schluss, sobald der Lippen-
   Test sauber ist; erster Einsatz im nächsten neu produzierten Video – Besitzer will eine Person, die

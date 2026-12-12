@@ -48,6 +48,14 @@ Themenvorrat: `content/backlog.json`.
 - Texte in gesprochener Sprache schreiben („Klingt erstmal harmlos, oder?“, „gab's“, „kriegst“).
 - Alternativen: `TTS_ENGINE=chatterbox` (setup_chatterbox.sh), `TTS_ENGINE=piper` (alt).
 
+## Moderator Nick
+Nick (CC0-Figur, `blender/host.py`) spricht in Beats mit `"host": true` direkt in die Kamera, sonst läuft
+die 3D-Welt. Standard für neue Videos: **erster gesprochener Beat nach dem Hook** (Frage stellen, z. B.
+„Was passiert eigentlich mit dir, wenn …?“) und **CTA-Beat am Schluss** bekommen `"host": true`.
+Kostet ca. 10 s Rendern pro Nick-Bild (15 Bilder/s). Lippen: `pipeline/lipsync.py`, Renderer
+`blender/host_clip.py` (Welt-Standplätze in SPOTS). Nur in Welten mit SPOTS-Eintrag (kitchen, bedroom) –
+bedroom-Platz vor erstem Einsatz mit einem Einzelbild prüfen.
+
 ## Musik
 Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −70 % (make_story.py). Nicht wieder lauter machen (Wunsch Besitzer 11.12.).
 
