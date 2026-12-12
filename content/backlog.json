@@ -53,9 +53,11 @@
    },
    "world": "kitchen",
    "score": 10,
-   "status": "in_produktion",
+   "status": "done",
    "added": "2026-12-12",
-   "notes": "Nächster Überleben-Teil (18.12.). Wasser-falsch vorsichtig formulieren ('kostet nur Zeit'). C (Wasser) falsch: Wasser leitet Strom – Allgemeinwissen, DRK warnt vor Strom bei Nässe. Nur 112 nennen. Richtige Antwort im Video ist A (Strom aus), Reihenfolge gemischt gegen B-Muster."
+   "notes": "Nächster Überleben-Teil (18.12.). Wasser-falsch vorsichtig formulieren ('kostet nur Zeit'). C (Wasser) falsch: Wasser leitet Strom – Allgemeinwissen, DRK warnt vor Strom bei Nässe. Nur 112 nennen. Richtige Antwort im Video ist A (Strom aus), Reihenfolge gemischt gegen B-Muster.",
+   "metricool_id": 465528787,
+   "termin": "18.12. 20:30"
   },
   {
    "id": "ueberleben-kohlenmonoxid",
