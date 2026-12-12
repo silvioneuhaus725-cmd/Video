@@ -45,6 +45,9 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 - Texte in gesprochener Sprache schreiben („Klingt erstmal harmlos, oder?“, „gab's“, „kriegst“).
 - Alternativen: `TTS_ENGINE=chatterbox` (setup_chatterbox.sh), `TTS_ENGINE=piper` (alt).
 
+## Musik
+Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −70 % (make_story.py). Nicht wieder lauter machen (Wunsch Besitzer 11.12.).
+
 ## Ablauf pro Video
 1. Quellen prüfen (WebSearch), Skript schreiben (ca. 170–230 Wörter).
 2. `HF_HUB_DISABLE_XET=1 python3 pipeline/make_story.py <id>` (ca. 3–8 Minuten).
@@ -67,7 +70,7 @@ Ziel: bis Juni 2027 mindestens 2.000 € über das TikTok Creator Rewards Progra
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
 Fotorealistisch (Blender) ab 11.12. 13.12 Knaller Bettruhe (DLR-Studie, Schlafzimmer-Welt), 14.12 Teil 6 (Gas, Küchen-Welt).
-15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee: Video fertig + geprüft (media/knaller-kaffee.mp4, Stimme D), NOCH NICHT in Metricool eingeplant (Metricool-Verbindung war am 10.12 abgemeldet) – beim nächsten Lauf zuerst einplanen, 20:30 falls Inhaber 18:30 hat, sonst 20:00. Text: „Was passiert mit dir, wenn du richtig viel Kaffee trinkst? ☕\n\nSchon 1–2 Teelöffel reines Koffeinpulver können lebensgefährlich sein.\n\nWie viele Tassen trinkst du am Tag? 👇\n\n#kaffee #koffein #wissen #körper“. Nächstes: 18.12 Teil 8 (Auflösung Verschlucken). Idee: Menschenfigur in die Küche für „guy“-Einstellung.
+15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee (Küche, Stimme D, id 465073226). Nächstes: 18.12 Teil 8 (Auflösung Verschlucken). Idee: Menschenfigur in die Küche für „guy“-Einstellung.
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
