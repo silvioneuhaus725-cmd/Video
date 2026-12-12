@@ -78,6 +78,9 @@ def main():
         t = i / fps
         for v in vis_names:
             setk(kbs, v, mouth[i].get(v, 0.0))
+        # Kiefer mitöffnen: Vokale weit, Konsonanten wenig, m/b/p/f geschlossen
+        jaw = sum(v for k, v in mouth[i].items() if k not in ('p_b_m_21', 'f_v_18'))
+        setk(kbs, 'jawOpen', min(0.55, 0.45 * jaw))
         # Blinzeln alle ~3,3 s (0,2 s lang)
         ph = (t + 0.7) % 3.3
         bl = math.sin(min(1, ph / 0.2) * math.pi) if ph < 0.2 else 0
