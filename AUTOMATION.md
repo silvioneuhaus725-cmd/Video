@@ -81,6 +81,8 @@ Ideen Knaller: Weltall ohne Raumanzug, Sonne verschwindet (8 Minuten Lichtlaufze
 Sturz in ein Schwarzes Loch, 11 Tage ohne Schlaf.
 
 ## Auswertung
+Trend-Check 12.12.: keine belastbaren öffentlichen Zahlen zu Formaten auf TikTok DE. Belegt: Jugendliche schauen v. a. passiv (JIM 2026), viel Fake News -> sichtbare seriöse Quellen + Serienformat + Kommentar-Frage beibehalten.
+
 Wöchentlich: Metricool `getAnalyticsDataByMetrics` (TKPO02, 05, 06, 07, 08, 09, 10, 15) und die
 Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterführen.
 

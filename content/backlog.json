@@ -1,4 +1,539 @@
 {
  "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added.",
- "topics": []
+ "topics": [
+  {
+   "id": "ueberleben-8-strom",
+   "format": "ueberleben",
+   "hook": "Dein Kumpel hängt am Wasserkocher fest. Was jetzt?",
+   "situation": "Du stehst in der Küche und dein Mitbewohner fasst an einen kaputten Wasserkocher. Er zuckt, krampft und kommt nicht mehr los.",
+   "answers": {
+    "A": "Ihn mit den Händen wegziehen",
+    "B": "Erst Strom aus: Stecker oder Sicherung – oder mit etwas Nichtleitendem wegschieben",
+    "C": "Wasser über ihn kippen"
+   },
+   "correct": "B",
+   "facts": [
+    {
+     "text": "DRK: Achte auf deine eigene Sicherheit, du darfst auf keinen Fall selbst in den Stromkreis geraten.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/"
+    },
+    {
+     "text": "Im Haushalt unterbrichst du den Strom, indem du den Stecker ziehst oder die Sicherung bzw. den Hauptschalter umlegst.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/"
+    },
+    {
+     "text": "Kommst du nicht an Stecker oder Sicherung, ziehst du die Person mit etwas Nichtleitendem wie einer Decke oder einem Holzstiel weg.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/"
+    },
+    {
+     "text": "Solange Strom fließt, verkrampfen die Muskeln, deshalb kann sich die Person nicht selbst lösen.",
+     "source": "https://flexikon.doccheck.com/de/Stromunfall"
+    },
+    {
+     "text": "Berühr die Person nie direkt, solange sie unter Spannung stehen könnte.",
+     "source": "https://www.suva.ch/de-ch/ueber-uns/magazin-und-medien/magazin/stromschlag-was-tun"
+    },
+    {
+     "text": "Dann 112. Bewusstlos und keine normale Atmung: Wiederbelebung. Atmet sie: stabile Seitenlage.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stromschlag/"
+    },
+    {
+     "text": "Auch wenn es der Person gut geht: zum Arzt, Herzprobleme können bis zu 24 Stunden später auftreten.",
+     "source": "https://www.suva.ch/de-ch/ueber-uns/magazin-und-medien/magazin/stromschlag-was-tun"
+    }
+   ],
+   "resolves": {
+    "correct": "B",
+    "text": "Richtig war B. Er beugt sich vor, du schlägst bis zu fünfmal mit der flachen Hand kräftig zwischen die Schulterblätter und schaust nach jedem Schlag, ob es sich gelöst hat. Hilft das nicht: Heimlich-Griff – hinter ihn stellen, Faust zwischen Bauchnabel und Brustbein-Ende, mit der anderen Hand umfassen, bis zu fünfmal kräftig nach hinten oben ziehen. Weiter abwechseln: fünf Schläge, fünf Griffe. Sofort 112 rufen lassen. Wird er bewusstlos: Wiederbelebung. Nach dem Heimlich-Griff zum Arzt. Blind mit dem Finger in den Hals ist laut europäischen Leitlinien verboten. Trinken befreit die Atemwege nicht und kostet Zeit.",
+    "sources": [
+     "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/",
+     "https://www.resuscitationjournal.com/article/S0300-9572(25)00264-3/fulltext",
+     "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-verschlucken-so-rettest-du-leben.html"
+    ]
+   },
+   "world": "kitchen",
+   "score": 10,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Nächster Überleben-Teil (18.12.). Wasser-falsch vorsichtig formulieren ('kostet nur Zeit'). C (Wasser) falsch: Wasser leitet Strom – Allgemeinwissen, DRK warnt vor Strom bei Nässe. Nur 112 nennen."
+  },
+  {
+   "id": "ueberleben-kohlenmonoxid",
+   "format": "ueberleben",
+   "hook": "Du wachst nachts mit Kopfweh auf. Was jetzt?",
+   "situation": "Es ist mitten in der Nacht, du wachst mit Kopfschmerzen, Schwindel und Übelkeit auf, und deinem Partner geht's genauso. In der Wohnung läuft eine Gastherme.",
+   "answers": {
+    "A": "Eine Schmerztablette nehmen und weiterschlafen.",
+    "B": "Fenster auf, alle sofort raus und draußen die 112 anrufen.",
+    "C": "Heizung hochdrehen und selbst nach der Therme schauen."
+   },
+   "correct": "B",
+   "facts": [
+    {
+     "text": "Kohlenmonoxid kann man nicht sehen, riechen, schmecken oder hören.",
+     "source": "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf"
+    },
+    {
+     "text": "Erste Anzeichen sind Übelkeit, Schwindel und Kopfschmerzen; später Herzrasen, Bewusstseinsstörungen und Muskelschwäche, die dich hindern, noch rauszukommen.",
+     "source": "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf"
+    },
+    {
+     "text": "Kohlenmonoxid verdrängt im Blut den Sauerstoff; bei hoher Konzentration wirst du bewusstlos und wachst nicht mehr auf.",
+     "source": "https://www.co-macht-ko.de/"
+    },
+    {
+     "text": "In hoher Konzentration tötet Kohlenmonoxid innerhalb von Minuten, viele Vergiftungen passieren im Schlaf.",
+     "source": "https://diehelferwiens.wien.gv.at/kohlenmonoxid"
+    },
+    {
+     "text": "2021 starben in Deutschland 117 Menschen unbeabsichtigt an einer Kohlenmonoxidvergiftung (insgesamt 397 Todesfälle inkl. Suizide); 2.199 kamen ins Krankenhaus.",
+     "source": "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf"
+    },
+    {
+     "text": "Ein normaler Rauchmelder warnt nicht vor Kohlenmonoxid, nur ein CO-Melder; laut BfR-Umfrage 2019 hatten nur etwa 15 Prozent einen.",
+     "source": "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf"
+    },
+    {
+     "text": "Kohlenmonoxid geht durch Wände und Decken, eine defekte Therme gefährdet ein ganzes Haus.",
+     "source": "https://www.co-macht-ko.de/"
+    },
+    {
+     "text": "Im Ernstfall: alle raus, Fenster und Türen öffnen wenn möglich, 112 wählen und draußen warten, nicht zurück ins Haus.",
+     "source": "https://www.co-macht-ko.de/"
+    }
+   ],
+   "world": "bedroom",
+   "score": 10,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Nur 117 unbeabsichtigte Todesfälle nennen (nicht 397). Nur 112 nennen. Wintersaison = aktuell."
+  },
+  {
+   "id": "ueberleben-nasenbluten",
+   "format": "ueberleben",
+   "hook": "Kopf in den Nacken? Genau das ist falsch!",
+   "situation": "Mitten im Gespräch fängt deine Nase plötzlich stark an zu bluten.",
+   "answers": {
+    "A": "Kopf in den Nacken legen",
+    "B": "Kopf nach vorne, weichen Teil der Nase 10–15 Minuten zusammendrücken",
+    "C": "Dich flach auf den Rücken legen"
+   },
+   "correct": "B",
+   "facts": [
+    {
+     "text": "Aufrecht hinsetzen und leicht nach vorne beugen, damit das Blut nicht in den Rachen läuft; Blut ausspucken.",
+     "source": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+    },
+    {
+     "text": "Nasenflügel ununterbrochen fest zusammendrücken, bei Erwachsenen 10 bis 15 Minuten, durch den Mund atmen.",
+     "source": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+    },
+    {
+     "text": "Am besten einen Timer stellen, weil sich Minuten ewig anfühlen.",
+     "source": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+    },
+    {
+     "text": "Ein Kühlpack oder kalter Waschlappen im Nacken hilft, die Gefäße ziehen sich reflexartig zusammen.",
+     "source": "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/sofortmassnahmen.html"
+    },
+    {
+     "text": "Kopf in den Nacken ist falsch: Blut läuft in Rachen und Magen, kann Übelkeit und Erbrechen auslösen und in die Atemwege geraten.",
+     "source": "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/sofortmassnahmen.html"
+    },
+    {
+     "text": "Hört es bei Erwachsenen nach 20 Minuten nicht auf: sofort zum Arzt.",
+     "source": "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/wann-muss-man-zum-arzt.html"
+    },
+    {
+     "text": "112 bei sehr starker Blutung, Blut im Rachen trotz Vorbeugen, nach einem Schlag auf die Nase oder bei Schwindel und Atemnot.",
+     "source": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+    }
+   ],
+   "world": "bedroom",
+   "score": 9,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "C falsch wird aus 'aufrecht + vorbeugen' abgeleitet, so formulieren. Riesiger Mythos (Kopf nach hinten) = guter Kommentar-Treiber."
+  },
+  {
+   "id": "ueberleben-verbrennung",
+   "format": "ueberleben",
+   "hook": "Kochendes Wasser auf der Hand. Was rettet deine Haut?",
+   "situation": "Du gießt Nudelwasser ab und es schwappt dir kochend über die Hand.",
+   "answers": {
+    "A": "Eiswürfel drauflegen",
+    "B": "Unter kühles, nicht eiskaltes Leitungswasser halten",
+    "C": "Butter oder Mehl drauf"
+   },
+   "correct": "B",
+   "facts": [
+    {
+     "text": "DRK: Verbrennungen sofort mit kühlem, aber nicht eisigem Wasser kühlen.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/"
+    },
+    {
+     "text": "Bei kleinen Verbrennungen reicht Leitungswasser mit etwa 20 Grad; zu starkes Kühlen kann den Hautschaden vergrößern.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Keine Eiswürfel, das schädigt die verbrannte Haut zusätzlich.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Keine Hausmittel wie Mehl, Öl, Backpulver oder Honig: Sie verschmutzen die Wunde und verhindern teils das Abkühlen.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Ringe und Schmuck vorsichtig ab, Wunde locker und keimfrei abdecken, Blasen nicht aufstechen.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Ab Blasenbildung zum Arzt; Verbrennungen an Händen und Gesicht gehören in spezialisierte Zentren.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Schon ab 52 Grad können Flüssigkeiten die Haut schädigen, kochendes Wasser hat 100 Grad.",
+     "source": "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+    },
+    {
+     "text": "Bei Babys, Kleinkindern und großen Verbrennungen nicht lange kühlen (Auskühlung), direkt 112.",
+     "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/"
+    }
+   ],
+   "world": "kitchen",
+   "score": 9,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Kühldauer umstritten (DRK bis 20 min, Stiftung 5–10 min): sagen 'kühlen, bis der Schmerz nachlässt, etwa 10 bis 20 Minuten'."
+  },
+  {
+   "id": "knaller-salz",
+   "format": "knaller",
+   "hook": [
+    "Unter 4 Esslöffel Salz",
+    "auf einmal können",
+    "tödlich sein."
+   ],
+   "facts": [
+    {
+     "text": "Die DGE sagt: maximal 6 Gramm Salz am Tag, ungefähr ein Teelöffel.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Frauen in Deutschland essen im Schnitt 8,4 Gramm, Männer 10 Gramm Salz pro Tag; fast jeder vierte Mann über 15 Gramm.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Das meiste Salz steckt in Brot, Fleisch, Wurst und Käse.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Laugenbrezel etwa 1 Gramm Salz, 30 Gramm Salami 1,2 Gramm, 150 Gramm Salzhering 15 Gramm.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Zu viel Salz treibt den Blutdruck hoch; zwei Drittel aller Schlaganfälle gehen auf zu hohen Blutdruck zurück.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Bei 30 bis 50 Prozent der Menschen mit Bluthochdruck reagiert der Blutdruck besonders empfindlich auf Salz.",
+     "source": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+    },
+    {
+     "text": "Raumfahrt-Simulation: mit 6 Gramm mehr Salz tranken Männer weniger, weil der Körper selbst mehr Wasser festhielt.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/28414302/"
+    },
+    {
+     "text": "Übersichtsstudie: 35 dokumentierte Todesfälle durch Salz, meist große Mengen auf einmal; geschätzt bei Erwachsenen unter 4 Esslöffel, bei Kindern unter 5 Teelöffel.",
+     "source": "https://www.mdpi.com/2072-6643/9/7/648"
+    }
+   ],
+   "cta_question": "Wie viele Teelöffel Salz isst du wohl am Tag, ohne es zu merken?",
+   "world": "kitchen",
+   "score": 9,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Tödliche Dosis = Schätzung aus wenigen Fällen, immer 'auf einmal' und 'können' sagen. Raumfahrt-Studie klein, vorsichtig formulieren."
+  },
+  {
+   "id": "knaller-zaehne",
+   "format": "knaller",
+   "hook": [
+    "Hör auf Zähne zu putzen –",
+    "in 1 bis 3 Wochen",
+    "blutet dein Zahnfleisch."
+   ],
+   "facts": [
+    {
+     "text": "Bakterien bilden mit Essensresten und Speichel eine klebrige Schicht auf den Zähnen: Plaque.",
+     "source": "https://www.kzbv.de/patienten/medizinische-infos/karies-und-fuellungen/wie-entsteht-karies/"
+    },
+    {
+     "text": "Die Bakterien machen aus Zucker Säure, die den Zahnschmelz entkalkt; so entsteht Karies.",
+     "source": "https://www.kzbv.de/patienten/medizinische-infos/karies-und-fuellungen/wie-entsteht-karies/"
+    },
+    {
+     "text": "Ohne Putzen kann sich das Zahnfleisch schon in wenigen Tagen entzünden, Belag härtet zu Zahnstein; Zahnfleischtaschen können mehrere Millimeter tief werden.",
+     "source": "https://www.gesundheitsinformation.de/zahnfleischentzuendung-und-parodontitis.html"
+    },
+    {
+     "text": "Experiment 1965: 12 junge Freiwillige hörten auf zu putzen, nach 9 bis 21 Tagen war ihr Zahnfleisch entzündet und blutete; mit Putzen ging es zurück.",
+     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599942/"
+    },
+    {
+     "text": "Deutsche Studie: 37 junge Gesunde putzten 21 Tage teilweise nicht; Zahnfleischbluten plus 34 Prozent, Entzündungswerte im Blut (CRP, IL-6) stiegen.",
+     "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055265"
+    },
+    {
+     "text": "Europäische Parodontologie-Gesellschaft und World Heart Federation: schwere Parodontitis hängt deutlich mit Herz-Kreislauf-Erkrankungen zusammen.",
+     "source": "https://www.efp.org/news-events/news/consensus-report-on-periodontitis-and-cardiovascular-diseases-provides-recommendations-for-dentists-doctors-and-patients-30401/"
+    },
+    {
+     "text": "Korea, 161.000 Menschen: wer dreimal täglich putzte, hatte 10 Prozent weniger Vorhofflimmern und 12 Prozent weniger Herzschwäche – ein Zusammenhang, kein Beweis.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/31786965/"
+    },
+    {
+     "text": "KZBV empfiehlt: mindestens zweimal täglich drei Minuten putzen.",
+     "source": "https://www.kzbv.de/patienten/medizinische-infos/karies-und-fuellungen/wie-entsteht-karies/"
+    }
+   ],
+   "cta_question": "Sei ehrlich: Putzt du wirklich jeden Abend, auch wenn du todmüde bist?",
+   "world": "bedroom",
+   "score": 9,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Herz: 'hängt zusammen mit', nicht 'verursacht'. Keine 24-h-Zahl für Plaque."
+  },
+  {
+   "id": "knaller-schimmel",
+   "format": "knaller",
+   "hook": [
+    "Dieses Gift",
+    "überlebt sogar",
+    "den Backofen."
+   ],
+   "facts": [
+    {
+     "text": "Über 400 Schimmelpilzarten können mehr als 650 verschiedene Gifte bilden, Mykotoxine.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    },
+    {
+     "text": "Fast alle halten Hitze und Säure aus; Kochen, Braten oder Essig machen sie nicht unschädlich.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    },
+    {
+     "text": "Die Pilzfäden wachsen unsichtbar tief ins Lebensmittel.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    },
+    {
+     "text": "BfR: Verschimmeltes komplett wegwerfen; Ausnahmen nur luftgetrocknete Salami und Schinken am Stück.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/"
+    },
+    {
+     "text": "Marmelade ganz weg; beim Brot können sich Sporen im ganzen Laib verteilen.",
+     "source": "https://www.br.de/radio/bayern1/schimmel-essen-wegwerfen-100.html"
+    },
+    {
+     "text": "Aflatoxin gehört zu den stärksten Giften der Natur, schädigt Leber und Nieren, kann Krebs auslösen; eine sichere Menge gibt es nicht.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-aflatoxinen-in-lebensmitteln-und-futtermitteln/"
+    },
+    {
+     "text": "Eine verschimmelte Nuss im Müsli: ganze Packung weg.",
+     "source": "https://www.br.de/radio/bayern1/schimmel-essen-wegwerfen-100.html"
+    },
+    {
+     "text": "Ein Bissen aus Versehen führt laut Experte des Max Rubner-Instituts sehr wahrscheinlich nicht zu einer akuten Vergiftung; gefährlich ist regelmäßiges Essen.",
+     "source": "https://www.oekotest.de/essen-trinken/Schimmel-gegessen-Ein-Experte-gibt-Entwarnung--bis-auf-wenige-Faelle_14361_1.html"
+    }
+   ],
+   "cta_question": "Schneidest du Schimmel einfach ab oder fliegt bei dir alles in den Müll?",
+   "world": "kitchen",
+   "score": 8,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Hartkäse-Ausnahme nur Verbraucherzentrale Bayern, BfR strenger -> BfR-Linie nehmen. Besitzer-Post 18.12. über Brot: nicht direkt daneben planen."
+  },
+  {
+   "id": "knaller-handy-bett",
+   "format": "knaller",
+   "hook": [
+    "Dein Handy im Bett",
+    "drückt dein Schlafhormon –",
+    "aber ist es wirklich schuld?"
+   ],
+   "facts": [
+    {
+     "text": "Harvard-Studie: 12 Erwachsene lasen abends 4 Stunden am iPad statt im Buch; sie brauchten fast 10 Minuten länger zum Einschlafen und waren morgens müder.",
+     "source": "https://www.psu.edu/news/research/story/light-emitting-e-readers-detrimentally-shift-circadian-clock"
+    },
+    {
+     "text": "Nach dem Bildschirm wurde weniger Melatonin ausgeschüttet, die innere Uhr verschob sich nach hinten.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/25535358/"
+    },
+    {
+     "text": "Salzburg: 90 Minuten Handy vor dem Schlafen senkten Melatonin deutlich, der Schlaf selbst blieb aber weitgehend unverändert.",
+     "source": "https://uni-salzburg.elsevierpure.com/en/publications/effects-of-evening-smartphone-use-on-sleep-and-declarative-memory/"
+    },
+    {
+     "text": "Cochrane-Übersicht aus 17 Studien: Blaulichtfilter-Brillen bringen für den Schlaf wahrscheinlich nichts; Bildschirmlicht ist etwa ein Tausendstel des Tageslichts.",
+     "source": "https://www.cochrane.org/about-us/news/blue-light-filtering-spectacles-probably-make-no-difference-eye-strain-eye-health-or-sleep"
+    },
+    {
+     "text": "In fast der Hälfte untersuchter Wohnungen war das Abendlicht hell genug, Melatonin um 50 Prozent zu senken – die Deckenlampe, nicht das Handy.",
+     "source": "https://www.nature.com/articles/s41598-020-75622-4"
+    },
+    {
+     "text": "JIM-Studie 2025: rund 30 Prozent der 12- bis 19-Jährigen sind morgens oft müde, weil sie das Handy nachts zu spät weglegen.",
+     "source": "https://mpfs.de/studie/jim-studie-2025/"
+    }
+   ],
+   "cta_question": "Wie viele Minuten scrollst du abends noch im Bett?",
+   "world": "bedroom",
+   "score": 8,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Studienlage gemischt – als Mythos-Check erzählen. Keine 55-%-Zahl."
+  },
+  {
+   "id": "knaller-energydrink",
+   "format": "knaller",
+   "hook": [
+    "3 Dosen Energydrink",
+    "auf einmal – und du bist",
+    "über dem Limit."
+   ],
+   "facts": [
+    {
+     "text": "Eine 250-ml-Dose hat etwa 80 Milligramm Koffein, so viel wie ein Espresso.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "EFSA: 200 Milligramm auf einmal und 400 pro Tag gelten für gesunde Erwachsene als unbedenklich; 3 Dosen schnell hintereinander sind 240.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "Kinder und Jugendliche: 3 Milligramm pro Kilo Körpergewicht, bei 50 Kilo also 150, weniger als 2 Dosen.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "Eine Dose hat im Schnitt 25 Gramm Zucker, etwa 8 Zuckerwürfel.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "Zu viel kann Nervosität, Schlaflosigkeit, Schweißausbrüche und Herzrasen auslösen; mit viel Alkohol oder hartem Sport wurden Herzrhythmusstörungen beschrieben.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "BfR-Studie: fast die Hälfte jugendlicher Vieltrinker hatte schon Herzklopfen, schlechten Schlaf, Kopfschmerzen oder Druck auf der Brust.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "In Klasse 9 und 10 trinken 14 Prozent mindestens einmal pro Woche Energydrinks, 6 Prozent täglich.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    },
+    {
+     "text": "In Deutschland sind höchstens 320 Milligramm Koffein und 4.000 Milligramm Taurin pro Liter erlaubt.",
+     "source": "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+    }
+   ],
+   "cta_question": "Wie viele Energydrinks hast du schon mal an einem Tag getrunken? Ehrlich!",
+   "world": "bedroom",
+   "score": 7,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Nicht 'Energydrinks töten' sagen. Score gesenkt: zu nah am Kaffee-Video (17.12.), frühestens Januar."
+  },
+  {
+   "id": "ueberleben-eis",
+   "format": "ueberleben",
+   "hook": "Das Eis bricht unter dir. Du hast Minuten.",
+   "situation": "Du läufst über einen zugefrorenen See, plötzlich kracht es und du brichst ein.",
+   "answers": {
+    "A": "An der Bruchkante senkrecht hochdrücken und rausklettern.",
+    "B": "Arme flach aufs Eis, flach rausschieben und liegend wegkriechen.",
+    "C": "Ganz still im Wasser bleiben und warten."
+   },
+   "correct": "B",
+   "facts": [
+    {
+     "text": "Laut DLRG sollte Eis auf Seen mindestens 15 Zentimeter dick sein.",
+     "source": "https://dlrg.net/global/Apps/Asset/assetService.php?db=0209005&aid=00000547&v=o&file=PM%20Eis%20DLRG.pdf"
+    },
+    {
+     "text": "Dunkle Stellen, Zu- und Abflüsse und bewachsene Ufer sind besonders gefährlich; Knistern oder Knacken ist die letzte Warnung.",
+     "source": "https://dlrg.net/global/Apps/Asset/assetService.php?db=0209005&aid=00000547&v=o&file=PM%20Eis%20DLRG.pdf"
+    },
+    {
+     "text": "DLRG: Arme vor dir übers Eis breiten, langsam flach auf die Eisfläche schieben und zum Ufer kriechen.",
+     "source": "https://dlrg.net/global/Apps/Asset/assetService.php?db=0209005&aid=00000547&v=o&file=PM%20Eis%20DLRG.pdf"
+    },
+    {
+     "text": "Der Kälteschock ist nach etwa 30 Sekunden am stärksten; Luftanhalten geht dann nur noch unter zehn Sekunden.",
+     "source": "https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/sturz-ins-kalte-wasser.pdf/@@download/file/Ueberleben%20nach%20Sturz%20ins%20kalte%20Wasser.pdf"
+    },
+    {
+     "text": "Im kalten Wasser lassen Kraft und Geschick in Armen und Händen schnell um 60 bis 80 Prozent nach, du hast nur wenige Minuten.",
+     "source": "https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/sturz-ins-kalte-wasser.pdf/@@download/file/Ueberleben%20nach%20Sturz%20ins%20kalte%20Wasser.pdf"
+    },
+    {
+     "text": "Bricht jemand anderes ein: 112 rufen, nicht aufs Eis rennen, Ast, Leiter, Seil oder Schal reichen, nie die bloße Hand.",
+     "source": "https://dlrg.net/global/Apps/Asset/assetService.php?db=0209005&aid=00000547&v=o&file=PM%20Eis%20DLRG.pdf"
+    },
+    {
+     "text": "Gerettete vor Kälte schützen, aber nicht aktiv aufwärmen, flach lagern, wenig bewegen, 112.",
+     "source": "https://dlrg.net/global/Apps/Asset/assetService.php?db=0209005&aid=00000547&v=o&file=PM%20Eis%20DLRG.pdf"
+    }
+   ],
+   "world": "new:zugefrorener See im Winter, Einbruchloch, verschneites Ufer",
+   "score": 6,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Braucht neue Welt (See). Strampeln nicht belegt -> weglassen. Saisonal: Januar/Februar."
+  },
+  {
+   "id": "knaller-fasten",
+   "format": "knaller",
+   "hook": [
+    "Nach 24 Stunden ohne Essen",
+    "ist dein Zuckerspeicher",
+    "leer."
+   ],
+   "facts": [
+    {
+     "text": "Die Leber hält in den ersten etwa 24 Stunden ohne Essen den Blutzucker stabil, dann ist der Glykogenspeicher leer.",
+     "source": "https://www.ncbi.nlm.nih.gov/books/NBK534877/"
+    },
+    {
+     "text": "Laut Spektrum der Wissenschaft sind die Leber-Reserven schon nach etwa 20 Stunden aufgebraucht, kurz fluten Stresshormone den Körper.",
+     "source": "https://www.spektrum.de/news/wie-gesund-ist-fasten/1777830"
+    },
+    {
+     "text": "Dann baut die Leber Fett zu Ketonkörpern um, davon kann auch das Gehirn leben.",
+     "source": "https://www.spektrum.de/news/wie-gesund-ist-fasten/1777830"
+    },
+    {
+     "text": "Gleichzeitig baut der Körper Eiweiß ab, auch aus Muskeln, um neuen Zucker zu machen.",
+     "source": "https://www.ncbi.nlm.nih.gov/books/NBK534877/"
+    },
+    {
+     "text": "Studie: 12 Freiwillige 7 Tage nur Wasser; große Veränderungen erst nach etwa 3 Tagen, im Schnitt 5,7 Kilo weniger.",
+     "source": "https://www.eurekalert.org/news-releases/1035921"
+    },
+    {
+     "text": "Autophagie ('Zellputz') ist beim Menschen bisher nicht eindeutig belegt.",
+     "source": "https://portlandpress.com/biochemsoctrans/article/54/10/1497/238169/Increasing-autophagy-with-fasting-and-diet"
+    },
+    {
+     "text": "DGE: Fasten nicht für Kinder, Jugendliche, Schwangere, bei Essstörungen oder Medikamenten ohne Arzt.",
+     "source": "https://ernaehrungs-umschau.de/download/deutsche-gesellschaft-fuer-ernaehrung-fasten-eignet-sich-nicht-als-diaet/"
+    }
+   ],
+   "cta_question": "Wie lange hast du schon mal am Stück nichts gegessen?",
+   "world": "kitchen",
+   "score": 5,
+   "status": "open",
+   "added": "2026-12-12",
+   "notes": "Junges Publikum: klarer Hinweis 'nicht unter 18, nicht bei Essstörungen'. Niedriger Score wegen Risiko, kein Fasten-Aufruf."
+  }
+ ]
 }
