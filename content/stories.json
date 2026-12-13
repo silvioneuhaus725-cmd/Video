@@ -4977,5 +4977,339 @@
     ]
    }
   ]
+ },
+ {
+  "id": "knaller-salz",
+  "hook": [
+   "Weniger als 4 EL Salz",
+   "auf einmal können",
+   "tödlich sein."
+  ],
+  "beats": [
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich mit dir, wenn du zu viel Salz isst?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Die Deutsche Gesellschaft für Ernährung sagt: höchstens sechs Gramm am Tag. Das ist ungefähr ein Teelöffel.",
+    "scene": "room",
+    "actors": [
+     [
+      "🧂",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "big": "6 g",
+    "sub": "höchstens pro Tag",
+    "hot": [
+     "sechs",
+     "teelöffel."
+    ]
+   },
+   {
+    "say": "Aber Frauen in Deutschland essen im Schnitt über acht Gramm. Männer sogar zehn.",
+    "scene": "room",
+    "actors": [
+     [
+      "😳",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "big": "10 g",
+    "sub": "isst ein Mann im Schnitt",
+    "hot": [
+     "acht",
+     "zehn."
+    ]
+   },
+   {
+    "say": "Und fast jeder vierte Mann kommt auf mehr als fünfzehn Gramm am Tag.",
+    "scene": "room",
+    "actors": [
+     [
+      "😬",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "tag": "WAHR",
+    "hot": [
+     "vierte",
+     "fünfzehn"
+    ]
+   },
+   {
+    "say": "Das Verrückte: Du merkst es kaum. Das meiste Salz kommt nicht aus dem Salzstreuer, sondern aus Brot, Wurst und Käse.",
+    "scene": "room",
+    "actors": [
+     [
+      "🥨",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "brot,",
+     "wurst",
+     "käse."
+    ]
+   },
+   {
+    "say": "Eine Laugenbrezel hat ungefähr ein Gramm Salz. Dreißig Gramm Salami schon mehr als eins.",
+    "scene": "room",
+    "actors": [
+     [
+      "🥨",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "big": "1 g",
+    "sub": "pro Laugenbrezel",
+    "hot": [
+     "laugenbrezel",
+     "salami"
+    ]
+   },
+   {
+    "say": "Und ein Salzhering? Fünfzehn Gramm. Mehr als das Doppelte von dem, was du am ganzen Tag essen solltest.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🐟",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "boom": true,
+    "big": "15 g",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "in einem Salzhering",
+    "hot": [
+     "fünfzehn",
+     "doppelte"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Was macht das mit dir?",
+    "scene": "danger",
+    "actors": [
+     [
+      "🤔",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "dir?"
+    ]
+   },
+   {
+    "say": "Zu viel Salz treibt deinen Blutdruck hoch. Und zu hoher Blutdruck steckt hinter zwei Dritteln aller Schlaganfälle.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🫀",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "hood",
+    "ev": {},
+    "big": "2/3",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "aller Schlaganfälle",
+    "hot": [
+     "blutdruck",
+     "schlaganfälle."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Bei dreißig bis fünfzig Prozent der Menschen mit Bluthochdruck reagiert der Körper sogar besonders empfindlich auf Salz.",
+    "scene": "room",
+    "actors": [
+     [
+      "📈",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "door",
+    "ev": {},
+    "hot": [
+     "empfindlich"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's richtig krass.",
+    "scene": "danger",
+    "actors": [
+     [
+      "⚠️",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Forscher haben fünfunddreißig Todesfälle durch Salz gefunden. Meistens wurde dabei sehr viel auf einmal gegessen oder getrunken.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🚑",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "big": "35",
+    "sub": "dokumentierte Todesfälle",
+    "hot": [
+     "todesfälle",
+     "einmal"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Geschätzt können bei Erwachsenen schon weniger als vier Esslöffel auf einmal tödlich sein. Bei Kindern weniger als fünf Teelöffel.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🥄",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "table",
+    "ev": {},
+    "boom": true,
+    "big": "< 4 EL",
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "auf einmal",
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "vier",
+     "tödlich",
+     "kindern"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Also: Salz nie aus Spaß löffeln, und immer weg von kleinen Kindern.",
+    "scene": "room",
+    "actors": [
+     [
+      "🚫",
+      520,
+      1080,
+      320,
+      "pulse"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "nie",
+     "kindern."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viele Teelöffel Salz isst du wohl am Tag, ohne es zu merken? Schreib's in die Kommentare. Und folg mir für mehr verrückte Fakten über deinen Körper.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "shelf",
+  "hook_ev": {},
+  "sources": [
+   "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/",
+   "https://www.mdpi.com/2072-6643/9/7/648"
+  ]
  }
 ]
