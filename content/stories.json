@@ -5311,5 +5311,224 @@
    "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/",
    "https://www.mdpi.com/2072-6643/9/7/648"
   ]
+ },
+ {
+  "id": "ueberleben-9-co",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 9,
+  "hook": [
+   "Teil 9: 3 UHR NACHTS.",
+   "KOPFWEH, SCHWINDEL.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "strom": [
+    "Erst Strom aus: Stecker oder Sicherung",
+    "Mit den Händen wegziehen",
+    "Schnell Wasser drüberkippen"
+   ],
+   "co": [
+    "Schmerztablette, weiterschlafen",
+    "Fenster auf, alle raus, draußen 112",
+    "Heizung hoch, Therme checken"
+   ]
+  },
+  "hook_emoji": "☠️",
+  "world": "blender:bedroom",
+  "hook_shot": "clock",
+  "hook_ev": {},
+  "hook_w": {
+   "clock": "03:12"
+  },
+  "samples": 8,
+  "sources": [
+   "https://www.dguv.de (Erste Hilfe Stromunfall)",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/",
+   "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf",
+   "https://www.co-macht-ko.de/"
+  ],
+  "beats": [
+   {
+    "say": "Hey, ich bin Nick. In Teil acht hing dein Mitbewohner am Strom und kam nicht mehr los. Was war richtig?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "w": {
+     "clock": "03:12"
+    },
+    "host": true,
+    "tag": "AUFLÖSUNG TEIL 8"
+   },
+   {
+    "say": "Richtig ist Antwort A: zuerst den Strom abschalten. Stecker ziehen oder Sicherung raus.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "strom",
+    "reveal": true,
+    "correct": 0,
+    "hot": [
+     "a:",
+     "strom"
+    ]
+   },
+   {
+    "say": "Fasst du ihn an, solange Strom fließt, fließt er auch durch dich. Dann hängt ihr beide fest.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "dich."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und Wasser? Leitet den Strom noch besser. Bloß nicht.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "big": "NEIN!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "bloß"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ist der Strom aus: 112 rufen. Und auch wenn es ihm danach gut geht, muss er zum Arzt. Strom kann das Herz aus dem Takt bringen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "112",
+    "big_size": 170,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112",
+     "herz"
+    ]
+   },
+   {
+    "say": "Neue Situation.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 9",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ]
+   },
+   {
+    "say": "Es ist drei Uhr nachts. Du wachst auf, mit Kopfschmerzen, Schwindel und Übelkeit.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {
+     "nausea": 0.5
+    },
+    "w": {
+     "clock": "03:12"
+    },
+    "hot": [
+     "drei",
+     "nachts."
+    ]
+   },
+   {
+    "say": "Du weckst deinen Partner. Ihm geht's genauso. Und in der Wohnung läuft eine Gastherme.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {
+     "nausea": 0
+    },
+    "hot": [
+     "genauso.",
+     "gastherme."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Du riechst nichts. Du siehst nichts. Aber irgendwas stimmt hier nicht.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {
+     "nausea": 0,
+     "blink": 0
+    },
+    "boom": true,
+    "hot": [
+     "nichts."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Was machst du?",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {
+     "nausea": 0
+    }
+   },
+   {
+    "say": "Antwort A: Du nimmst eine Schmerztablette und schläfst weiter.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {
+     "nausea": 0
+    },
+    "cards": "co",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Fenster auf, alle sofort raus, und draußen die 112 anrufen.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {
+     "nausea": 0
+    },
+    "cards": "co",
+    "card_in": 2
+   },
+   {
+    "say": "Oder Antwort C: Du drehst die Heizung hoch und schaust selbst nach der Therme.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {
+     "nausea": 0
+    },
+    "cards": "co",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "co",
+    "shot": "clock",
+    "ev": {
+     "nausea": 0
+    },
+    "w": {
+     "clock": "03:14"
+    }
+   },
+   {
+    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil zehn. Folg mir, damit du sie nicht verpasst.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]

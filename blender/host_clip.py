@@ -13,7 +13,7 @@ from host import build_host  # noqa: E402
 # Standplatz je Welt: (Figur-Position, Blickrichtung z-Rotation, Kamera, Blickziel, Brennweite)
 SPOTS = {
     'kitchen': ((0.55, 1.95, 0), 0.0, (0.5, 0.95, 1.6), (0.55, 1.95, 1.5), 35),
-    'bedroom': ((0.0, 0.8, 0), 0.0, (0.0, -0.6, 1.58), (0.0, 0.8, 1.52), 32),
+    'bedroom': ((0.0, 0.8, 0), 0.0, (-0.05, -0.2, 1.6), (0.0, 0.8, 1.5), 35),
 }
 
 
