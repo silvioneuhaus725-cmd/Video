@@ -56,6 +56,9 @@ Kostet ca. 10 s Rendern pro Nick-Bild (15 Bilder/s). Lippen: `pipeline/lipsync.p
 `blender/host_clip.py` (Welt-Standplätze in SPOTS). Nur in Welten mit SPOTS-Eintrag (kitchen, bedroom) –
 bedroom-Platz vor erstem Einsatz mit einem Einzelbild prüfen.
 
+- Details (13.12.): Körper mit Subdivision, Poren stärker, Bartschatten (Vertex-Maske „stubble“ um Kinn/Oberlippe), Haar-Normal-Map + Gegenlicht.
+  Nick wird in 810x1440 gerendert (`host_res`, `host_samples` im Skript änderbar), ca. 20 s/Bild; Welt-Bilder werden dafür hochskaliert.
+
 ## Musik
 Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −70 % (make_story.py). Nicht wieder lauter machen (Wunsch Besitzer 11.12.).
 

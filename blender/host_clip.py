@@ -64,6 +64,10 @@ def main():
     bpy.ops.object.light_add(type='AREA', location=(loc[0] - 0.9, loc[1] - 1.1, 2.1))
     key = bpy.context.object; key.data.energy = 90; key.data.size = 1.0; key.data.color = (1.0, 0.92, 0.82)
     look_at(key, Vector((loc[0], loc[1], 1.55)))
+    # Gegenlicht von hinten oben: trennt Haare/Schultern vom Hintergrund, zeigt Strähnen
+    bpy.ops.object.light_add(type='AREA', location=(loc[0] + 0.7, loc[1] + 0.8, 2.2))
+    rim = bpy.context.object; rim.data.energy = 60; rim.data.size = 0.6; rim.data.color = (0.9, 0.95, 1.0)
+    look_at(rim, Vector((loc[0], loc[1], 1.6)))
     bpy.ops.object.camera_add(); cam = bpy.context.object; S.camera = cam
     cam.data.sensor_width = 36; cam.data.lens = lens
     cam.data.dof.use_dof = True; cam.data.dof.aperture_fstop = 2.8

@@ -721,17 +721,25 @@ def add_host(beats, raw, tmp, world, total, script, fps=15):
             if i0 + k >= skip:
                 mouth[i0 + k] = fr[k] if k < len(fr) else {}
     (tmp / "mouth.json").write_text(json.dumps(mouth))
-    hdir = tmp / "frames_host"
+    hw, hh = script.get("host_res", [810, 1440])   # Nick schärfer als die Welt (540x960)
+    hdir = tmp / (f"frames_host_{hw}" if hw != 540 else "frames_host")
     hdir.mkdir(exist_ok=True)
     subprocess.run([sys.executable, str(ROOT / "blender" / "host_clip.py"), world, str(tmp / "mouth.json"),
-                    str(fps), str(hdir), str(script.get("samples", 16))], check=True)
+                    str(fps), str(hdir), str(script.get("host_samples", 16)), str(hw), str(hh)], check=True)
+    # Nick wird höher aufgelöst gerendert (Gesichtsdetails); Welt-Bilder auf dieselbe Größe bringen
     mix = tmp / "frames_mix"
     if mix.exists():
         shutil.rmtree(mix)
     mix.mkdir()
     for f in sorted(raw.glob("*.jpg")):
         h = hdir / f.name
-        os.symlink(h if h.exists() else f, mix / f.name)
+        if h.exists():
+            os.symlink(h, mix / f.name)
+        else:
+            im = Image.open(f)
+            if im.size != (hw, hh):
+                im = im.resize((hw, hh), Image.LANCZOS)
+            im.save(mix / f.name, quality=94)
     return mix
 
 
