@@ -253,9 +253,11 @@
    "cta_question": "Wie viele Teelöffel Salz isst du wohl am Tag, ohne es zu merken?",
    "world": "kitchen",
    "score": 9,
-   "status": "open",
+   "status": "done",
    "added": "2026-12-12",
-   "notes": "Tödliche Dosis = Schätzung aus wenigen Fällen, immer 'auf einmal' und 'können' sagen. Raumfahrt-Studie klein, vorsichtig formulieren."
+   "notes": "Tödliche Dosis = Schätzung aus wenigen Fällen, immer 'auf einmal' und 'können' sagen. Raumfahrt-Studie klein, vorsichtig formulieren.",
+   "metricool_id": 466397938,
+   "termin": "19.12. 20:30"
   },
   {
    "id": "knaller-zaehne",

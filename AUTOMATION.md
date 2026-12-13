@@ -85,7 +85,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
 Fotorealistisch (Blender) ab 11.12. 13.12 Knaller Bettruhe (DLR-Studie, Schlafzimmer-Welt), 14.12 Teil 6 (Gas, Küchen-Welt).
-15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee (Küche, Stimme D, id 465073226). 18.12 Teil 8 (Auflösung Verschlucken + Strom, erstmals mit Nick, detailreiche Version v2, id 466078857). Nächstes Überleben: Teil 9 löst Strom mit A auf.
+15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee (Küche, Stimme D, id 465073226). 18.12 Teil 8 (Auflösung Verschlucken + Strom, erstmals mit Nick, detailreiche Version v2, id 466078857). 19.12 Knaller Salz (Küche, mit Nick, id 466397938). Nächstes Überleben: Teil 9 löst Strom mit A auf.
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
