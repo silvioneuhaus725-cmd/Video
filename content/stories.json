@@ -5317,8 +5317,8 @@
   "header": "WÜRDEST DU DAS ÜBERLEBEN?",
   "part": 9,
   "hook": [
-   "Teil 9: 3 UHR NACHTS.",
-   "KOPFWEH, SCHWINDEL.",
+   "3 UHR NACHTS.",
+   "KOPFWEH. SCHWINDEL.",
    "Was machst du?"
   ],
   "cards": {
@@ -5349,88 +5349,11 @@
   ],
   "beats": [
    {
-    "say": "Hey, ich bin Nick. In Teil acht hing dein Mitbewohner am Strom und kam nicht mehr los. Was war richtig?",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "w": {
-     "clock": "03:12"
-    },
-    "host": true,
-    "tag": "AUFLÖSUNG TEIL 8"
-   },
-   {
-    "say": "Richtig ist Antwort A: zuerst den Strom abschalten. Stecker ziehen oder Sicherung raus.",
-    "scene": "room",
-    "shot": "desk",
-    "ev": {},
-    "cards": "strom",
-    "reveal": true,
-    "correct": 0,
-    "hot": [
-     "a:",
-     "strom"
-    ]
-   },
-   {
-    "say": "Fasst du ihn an, solange Strom fließt, fließt er auch durch dich. Dann hängt ihr beide fest.",
+    "say": "Drei Uhr nachts. Du wachst auf. Dein Kopf hämmert, dir ist schwindelig und übel.",
     "scene": "danger",
-    "shot": "desk",
-    "ev": {},
-    "hot": [
-     "dich."
-    ],
-    "hot_red": true
-   },
-   {
-    "say": "Und Wasser? Leitet den Strom noch besser. Bloß nicht.",
-    "scene": "danger",
-    "shot": "window",
-    "ev": {},
-    "big": "NEIN!",
-    "big_size": 150,
-    "big_color": [
-     255,
-     64,
-     64
-    ],
-    "hot": [
-     "bloß"
-    ],
-    "hot_red": true
-   },
-   {
-    "say": "Ist der Strom aus: 112 rufen. Und auch wenn es ihm danach gut geht, muss er zum Arzt. Strom kann das Herz aus dem Takt bringen.",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "big": "112",
-    "big_size": 170,
-    "tag": "MERK DIR DAS",
-    "hot": [
-     "112",
-     "herz"
-    ]
-   },
-   {
-    "say": "Neue Situation.",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "boom": true,
-    "tag": "TEIL 9",
-    "tag_bg": [
-     255,
-     64,
-     64
-    ]
-   },
-   {
-    "say": "Es ist drei Uhr nachts. Du wachst auf, mit Kopfschmerzen, Schwindel und Übelkeit.",
-    "scene": "room",
     "shot": "clock",
     "ev": {
-     "nausea": 0.5
+     "nausea": 0.3
     },
     "w": {
      "clock": "03:12"
@@ -5438,17 +5361,36 @@
     "hot": [
      "drei",
      "nachts."
-    ]
+    ],
+    "hot_red": true
    },
    {
-    "say": "Du weckst deinen Partner. Ihm geht's genauso. Und in der Wohnung läuft eine Gastherme.",
+    "say": "Du weckst deinen Partner. Ihm geht's genauso.",
     "scene": "danger",
     "shot": "bed",
     "ev": {
      "nausea": 0
     },
     "hot": [
-     "genauso.",
+     "genauso."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und im Flur läuft die Gastherme.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {
+     "nausea": 0
+    },
+    "boom": true,
+    "tag": "TEIL 9",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
      "gastherme."
     ],
     "hot_red": true
@@ -5456,27 +5398,26 @@
    {
     "say": "Du riechst nichts. Du siehst nichts. Aber irgendwas stimmt hier nicht.",
     "scene": "danger",
-    "shot": "wide",
+    "shot": "window",
     "ev": {
      "nausea": 0,
      "blink": 0
     },
-    "boom": true,
     "hot": [
      "nichts."
     ],
     "hot_red": true
    },
    {
-    "say": "Was machst du?",
-    "scene": "danger",
-    "shot": "window",
-    "ev": {
-     "nausea": 0
-    }
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
    },
    {
-    "say": "Antwort A: Du nimmst eine Schmerztablette und schläfst weiter.",
+    "say": "Antwort A: Schmerztablette und weiterschlafen.",
     "scene": "room",
     "shot": "bed",
     "ev": {
@@ -5486,7 +5427,7 @@
     "card_in": 1
    },
    {
-    "say": "Antwort B: Fenster auf, alle sofort raus, und draußen die 112 anrufen.",
+    "say": "Antwort B: Fenster auf, alle sofort raus, draußen die 112.",
     "scene": "room",
     "shot": "window",
     "ev": {
@@ -5496,7 +5437,7 @@
     "card_in": 2
    },
    {
-    "say": "Oder Antwort C: Du drehst die Heizung hoch und schaust selbst nach der Therme.",
+    "say": "Oder C: Heizung hoch und selbst nach der Therme schauen.",
     "scene": "room",
     "shot": "desk",
     "ev": {
@@ -5518,15 +5459,75 @@
     }
    },
    {
-    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil zehn. Folg mir, damit du sie nicht verpasst.",
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil zehn.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "03:14"
+    },
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil acht: Dein Mitbewohner hing am Strom. Richtig war A: zuerst Stecker ziehen oder Sicherung raus.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "strom",
+    "reveal": true,
+    "correct": 0,
+    "tag": "AUFLÖSUNG TEIL 8",
+    "hot": [
+     "a:",
+     "stecker",
+     "sicherung"
+    ]
+   },
+   {
+    "say": "Fasst du ihn an, solange Strom fließt, hängst du mit dran. Und Wasser leitet den Strom noch besser.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "big": "NEIN!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "dran.",
+     "wasser"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Danach 112. Und auch wenn's ihm gut geht: ab zum Arzt. Strom kann das Herz aus dem Takt bringen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "112",
+    "big_size": 170,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112",
+     "herz"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst wachst du irgendwann um drei Uhr nachts auf und weißt nicht, was zu tun ist.",
     "scene": "room",
     "shot": "wide",
     "ev": {},
     "host": true,
     "cta": true,
     "hot": [
-     "kommentare.",
-     "folg"
+     "folg",
+     "drei"
     ]
    }
   ]

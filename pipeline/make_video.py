@@ -122,6 +122,8 @@ TTS_ENGINE = os.environ.get("TTS_ENGINE", "qwen")
 QWEN_VENV = Path(os.environ.get("QWEN_VENV", "/home/user/qwenv"))
 QWEN_VOICE = os.environ.get("QWEN_VOICE", str(ROOT / "pipeline" / "voice" / "stimme"))
 # Mikrofon-Klang: wärmer, präsenter, leichter Raum (Gesamtlautheit macht build_audio)
+# Sprechtempo (13.12.: Top-Videos der Nische ~2,8 Wörter/s, wir lagen bei ~2,5)
+QWEN_TEMPO = float(os.environ.get("QWEN_TEMPO", "1.08"))
 QWEN_MIC = ("highpass=f=75,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.4:g=2.5,"
             "equalizer=f=9000:t=h:w=1:g=1.5,acompressor=threshold=-22dB:ratio=3:attack=6:release=90:makeup=2,"
             "aecho=0.85:0.6:14|27:0.05|0.03")
@@ -269,7 +271,7 @@ def tts(text, wav_path):
     if not (wav_path.exists() and key.exists() and key.read_text("utf-8") == sig):
         {"piper": _tts_synth, "qwen": _tts_qwen}.get(TTS_ENGINE, _tts_chatterbox)(text, wav_path)
         key.write_text(sig, "utf-8")
-    af = {"piper": [], "qwen": ["-af", QWEN_MIC]}.get(TTS_ENGINE, ["-af", f"atempo={CB_TEMPO}"])
+    af = {"piper": [], "qwen": ["-af", QWEN_MIC + (f",atempo={QWEN_TEMPO}" if QWEN_TEMPO != 1 else "")]}.get(TTS_ENGINE, ["-af", f"atempo={CB_TEMPO}"])
     raw = subprocess.run(
         ["ffmpeg", "-loglevel", "error", "-i", str(wav_path)]
         + af

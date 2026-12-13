@@ -26,6 +26,17 @@ Jede Entscheidung beantwortet eine Frage: *Bringt das mehr Follower pro Woche?*
    Nur was wirklich blockiert (fehlende Verbindung, Geld), geht an den Besitzer.
 8. **Kurz berichten.** Am Ende jedes Laufs: was fertig ist, was entschieden wurde, Zahlen.
 
+## Sucht-Regeln (Nischen-Analyse 13.12., verbindlich für jedes Skript)
+Grundlage: Top-Videos der Nische (z. B. „What if you fell off a cruise ship“ 29,7 Mio, „Würdest du eine Nacht mit … überleben?“ je 0,9–1,4 Mio bei 130–147 s, „Was passiert wenn du jeden Tag 3 Min Planks machst?“ 1,2 Mio) und unsere eigenen Zahlen (fast alles hängt bei 200–300 Aufrufen fest = Hook verliert im 200er-Testbatch; bestes eigenes Video: Rauchmelder „3 Uhr nachts“ 708).
+1. **Erster Satz = die Situation/Frage, in unter 2 s.** Kein „Hey, ich bin Nick“ am Anfang. Nick stellt sich erst nach dem Hook vor (z. B. vor den Antworten).
+2. **Du-Perspektive, Gegenwart, konkrete Details** (Uhrzeit, Zahl, Ort): „Drei Uhr nachts. Du wachst auf.“ statt „Stell dir vor…“.
+3. **Kurze Sätze, alle 2–3 s ein neuer Reiz** (neuer Satz, Schnitt, Zahl, Ton). Sprechtempo ~2,8 Wörter/s (QWEN_TEMPO 1.08).
+4. **Eskalation statt Liste:** Zeitleiste („Sekunde 1 … Minute 5 … Tag 30“) oder Situation, die schlimmer wird. Das Krasseste kommt spät, aber vorher angekündigt („und jetzt wird’s krass“).
+5. **Überleben-Serie: neue Situation ZUERST.** Auflösung des vorigen Teils kommt erst NACH dem Countdown am Ende → Neue sehen sofort den Hook, Wiederkehrer schauen bis zum Schluss.
+6. **Loop-Ende:** Der letzte Satz führt zurück zum ersten (z. B. CTA endet mit „…um drei Uhr nachts“), damit das Video nahtlos neu startet.
+7. **Themen, die in DE gerade ziehen:** „Was passiert, wenn du 30 Tage lang X“ (Körper/Gewohnheit), nächtliche/unsichtbare Gefahr, Grusel-Survival (Winter/Krampus-Saison). Alltagsnah > Weltall.
+8. Länge bleibt >60 s (Creator Rewards); längere Videos (bis ~2 min) funktionieren, wenn jede Sekunde Spannung hat.
+
 ## Die Agenten
 
 ### 1. Rechercheur (Di + Fr)
