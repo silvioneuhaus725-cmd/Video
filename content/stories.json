@@ -5564,5 +5564,232 @@
     ]
    }
   ]
+ },
+ {
+  "id": "knaller-30tage-zaehne",
+  "format": "knaller",
+  "hook": [
+   "30 TAGE",
+   "KEINE ZAHNBÜRSTE.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "calendar",
+  "hook_ev": {},
+  "hook_emoji": "🦷",
+  "sources": [
+   "https://www.kzbv.de/patienten/medizinische-infos/karies-und-fuellungen/wie-entsteht-karies/",
+   "https://www.gesundheitsinformation.de/zahnfleischentzuendung-und-parodontitis.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599942/",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055265",
+   "https://www.efp.org/news-events/news/consensus-report-on-periodontitis-and-cardiovascular-diseases-provides-recommendations-for-dentists-doctors-and-patients-30401/"
+  ],
+  "beats": [
+   {
+    "say": "Du hörst auf, Zähne zu putzen. Dreißig Tage lang. Und irgendwann blutet dein Zahnfleisch.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "hot": [
+     "dreißig",
+     "blutet"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Und das ist kein Gedankenspiel. Forscher haben genau das getestet.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Tag eins. Auf deinen Zähnen bildet sich eine klebrige Schicht aus Bakterien, Essensresten und Speichel. Plaque.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "TAG 1",
+    "big_size": 150,
+    "hot": [
+     "plaque."
+    ]
+   },
+   {
+    "say": "Die Bakterien futtern Zucker und machen daraus Säure. Die greift deinen Zahnschmelz an.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "säure.",
+     "zahnschmelz"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag drei. Dein Zahnfleisch kann sich jetzt schon entzünden. Es wird rot und schwillt an.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "big": "TAG 3",
+    "big_size": 150,
+    "hot": [
+     "entzünden."
+    ]
+   },
+   {
+    "say": "Und der Belag wird hart. Aus Plaque wird Zahnstein. Den kriegst du mit keiner Bürste mehr weg.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "zahnstein.",
+     "keiner"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Neunzehnhundertfünfundsechzig haben zwölf junge Leute genau das gemacht. Einfach nicht mehr geputzt.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "tag": "WAHR",
+    "hot": [
+     "zwölf"
+    ]
+   },
+   {
+    "say": "Nach neun bis einundzwanzig Tagen war ihr Zahnfleisch entzündet. Und es hat geblutet.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "big": "TAG 9–21",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "entzündet.",
+     "geblutet."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag einundzwanzig. In einer deutschen Studie blutete das Zahnfleisch um ein Drittel mehr.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "big": "+34 %",
+    "big_size": 150,
+    "sub": "mehr Zahnfleischbluten",
+    "hot": [
+     "drittel"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die Entzündung bleibt nicht im Mund. Auch im Blut stiegen die Entzündungswerte.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {
+     "nausea": 0
+    },
+    "hot": [
+     "blut"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag dreißig. Ohne Putzen bleibt die Entzündung. Und wenn das so weitergeht, bilden sich Zahnfleischtaschen, mehrere Millimeter tief.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "big": "TAG 30",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "taschen,",
+     "millimeter"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Schwere Zahnfleischentzündungen hängen sogar mit Herzkrankheiten zusammen. Das sagen Zahnärzte und Herzexperten.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "herzkrankheiten"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die gute Nachricht: Als die Leute wieder geputzt haben, ging alles zurück.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "zurück."
+    ]
+   },
+   {
+    "say": "Zweimal am Tag drei Minuten. Mehr braucht's nicht.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "big": "2× 3 Min",
+    "big_size": 140,
+    "hot": [
+     "zweimal",
+     "drei"
+    ]
+   },
+   {
+    "say": "Und jetzt sei ehrlich: Putzt du wirklich jeden Abend, auch wenn du todmüde bist? Schreib's in die Kommentare. Und folg mir. Sonst merkst du's erst, wenn's blutet.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]
