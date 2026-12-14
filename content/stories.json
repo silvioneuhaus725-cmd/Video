@@ -4422,7 +4422,27 @@
   ],
   "beats": [
    {
-    "say": "Was passiert eigentlich mit dir, wenn du richtig viel Kaffee trinkst?",
+    "say": "Zwei Teelöffel davon können dich umbringen. Und du trinkst es jeden Morgen.",
+    "scene": "danger",
+    "actors": [
+     [
+      "☕",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "sink",
+    "ev": {},
+    "hot": [
+     "umbringen.",
+     "morgen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Was passiert mit dir, wenn du richtig viel Kaffee trinkst?",
     "scene": "room",
     "actors": [
      [
@@ -4433,8 +4453,11 @@
       "pulse"
      ]
     ],
-    "shot": "sink",
-    "ev": {}
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "kaffee"
+    ]
    },
    {
     "say": "Erstmal was Gutes: Nach 15 bis 30 Minuten bist du wacher.",
@@ -4766,7 +4789,7 @@
     ]
    },
    {
-    "say": "Und jetzt du: Wie viele Tassen Kaffee trinkst du am Tag? Schreib's mir in die Kommentare! Und folg mir für mehr verrückte Fakten über deinen Körper.",
+    "say": "Und jetzt du: Wie viele Tassen trinkst du am Tag? Schreib's in die Kommentare. Und folg mir. Denn zwei Teelöffel davon können dich umbringen.",
     "scene": "room",
     "actors": [
      [
@@ -4782,8 +4805,9 @@
     "big": "DU?",
     "big_size": 140,
     "hot": [
-     "kommentare!",
-     "folg"
+     "kommentare.",
+     "folg",
+     "umbringen."
     ]
    }
   ],
@@ -4797,8 +4821,8 @@
   "header": "WÜRDEST DU DAS ÜBERLEBEN?",
   "part": 8,
   "hook": [
-   "Teil 8: ER HÄNGT",
-   "AM STROM!",
+   "ER HÄNGT AM STROM.",
+   "ER KOMMT NICHT LOS.",
    "Was machst du?"
   ],
   "cards": {
@@ -4820,90 +4844,14 @@
   "samples": 8,
   "beats": [
    {
-    "say": "Hey, ich bin Nick. In Teil sieben hat sich dein Kumpel verschluckt und kriegte keine Luft. Was war richtig?",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "host": true,
-    "tag": "AUFLÖSUNG TEIL 7"
-   },
-   {
-    "say": "Richtig ist Antwort B: kräftig zwischen die Schulterblätter schlagen.",
-    "scene": "room",
-    "shot": "guy",
-    "ev": {},
-    "cards": "luft",
-    "reveal": true,
-    "correct": 1,
-    "hot": [
-     "b:",
-     "schulterblätter."
-    ]
-   },
-   {
-    "say": "Er beugt sich nach vorne, und du schlägst bis zu fünfmal mit der flachen Hand zwischen seine Schulterblätter.",
-    "scene": "room",
-    "shot": "guy",
-    "ev": {},
-    "big": "5×",
-    "big_size": 170,
-    "hot": [
-     "fünfmal"
-    ]
-   },
-   {
-    "say": "Hilft das nicht, kommt der Heimlich-Griff: Faust auf den Oberbauch und bis zu fünfmal kräftig nach hinten oben ziehen.",
-    "scene": "room",
-    "shot": "table",
-    "ev": {},
-    "tag": "MERK DIR DAS",
-    "hot": [
-     "heimlich-griff:"
-    ]
-   },
-   {
-    "say": "Dann immer abwechselnd. Und sofort jemanden die 112 rufen lassen.",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "big": "112",
-    "big_size": 170,
-    "hot": [
-     "112"
-    ]
-   },
-   {
-    "say": "Und Finger in den Hals? Bloß nicht. Damit schiebst du das Essen nur noch tiefer rein.",
-    "scene": "danger",
-    "shot": "table",
-    "ev": {},
-    "hot": [
-     "bloß",
-     "tiefer"
-    ],
-    "hot_red": true
-   },
-   {
-    "say": "Neue Situation.",
-    "scene": "room",
-    "shot": "wide",
-    "ev": {},
-    "boom": true,
-    "tag": "TEIL 8",
-    "tag_bg": [
-     255,
-     64,
-     64
-    ]
-   },
-   {
     "say": "Dein Mitbewohner fasst in der Küche an einen kaputten Wasserkocher.",
-    "scene": "room",
+    "scene": "danger",
     "shot": "stove",
     "ev": {},
     "hot": [
      "kaputten"
-    ]
+    ],
+    "hot_red": true
    },
    {
     "say": "Er zuckt, verkrampft und kommt nicht mehr los. Er hängt am Strom!",
@@ -4918,20 +4866,35 @@
      64,
      64
     ],
+    "tag": "TEIL 8",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
     "hot": [
      "strom!"
     ],
     "hot_red": true
    },
    {
-    "say": "Solange Strom fließt, verkrampfen seine Muskeln. Er kann einfach nicht loslassen. Was machst du?",
+    "say": "Solange Strom fließt, verkrampfen seine Muskeln. Er kann einfach nicht loslassen.",
     "scene": "danger",
     "shot": "hood",
     "ev": {},
     "hot": [
-     "muskeln."
+     "muskeln.",
+     "loslassen."
     ],
     "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
    },
    {
     "say": "Antwort A: Du ziehst den Stecker oder drehst die Sicherung raus.",
@@ -4950,7 +4913,7 @@
     "card_in": 2
    },
    {
-    "say": "Oder Antwort C: Du kippst ihm schnell Wasser drüber.",
+    "say": "Oder C: Du kippst ihm schnell Wasser drüber.",
     "scene": "room",
     "shot": "sink",
     "ev": {},
@@ -4965,14 +4928,64 @@
     "ev": {}
    },
    {
-    "say": "Schreib deine Antwort in die Kommentare. Die Auflösung kommt in Teil neun. Folg mir, damit du sie nicht verpasst.",
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil neun.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "strom",
+    "hot": [
+     "kommentare."
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil sieben: Dein Kumpel hatte sich verschluckt. Richtig war B: kräftig zwischen die Schulterblätter schlagen.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "cards": "luft",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 7",
+    "hot": [
+     "b:",
+     "schulterblätter."
+    ]
+   },
+   {
+    "say": "Bis zu fünfmal mit der flachen Hand. Hilft das nicht, kommt der Heimlich-Griff: Faust auf den Oberbauch und kräftig nach hinten oben ziehen.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "5×",
+    "big_size": 170,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "fünfmal",
+     "heimlich-griff:"
+    ]
+   },
+   {
+    "say": "Immer abwechselnd, und sofort die 112. Und Finger in den Hals? Bloß nicht. Damit schiebst du das Essen nur tiefer rein.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "big": "112",
+    "big_size": 170,
+    "hot": [
+     "112.",
+     "bloß",
+     "tiefer"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Folg mir. Sonst stehst du irgendwann neben ihm am Wasserkocher und weißt nicht, was zu tun ist.",
     "scene": "room",
     "shot": "wide",
     "ev": {},
     "host": true,
     "cta": true,
     "hot": [
-     "kommentare.",
      "folg"
     ]
    }
@@ -4987,7 +5000,27 @@
   ],
   "beats": [
    {
-    "say": "Hey, ich bin Nick. Was passiert eigentlich mit dir, wenn du zu viel Salz isst?",
+    "say": "Weniger als vier Esslöffel Salz auf einmal können dich töten. Und das meiste davon isst du, ohne es zu merken.",
+    "scene": "danger",
+    "actors": [
+     [
+      "🧂",
+      520,
+      1080,
+      320,
+      "shake"
+     ]
+    ],
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "töten.",
+     "merken."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert mit dir, wenn du zu viel Salz isst?",
     "scene": "room",
     "shot": "wide",
     "ev": {},
@@ -5291,7 +5324,7 @@
     ]
    },
    {
-    "say": "Und jetzt du: Wie viele Teelöffel Salz isst du wohl am Tag, ohne es zu merken? Schreib's in die Kommentare. Und folg mir für mehr verrückte Fakten über deinen Körper.",
+    "say": "Und jetzt du: Wie viele Teelöffel Salz isst du wohl am Tag, ohne es zu merken? Schreib's in die Kommentare. Und folg mir. Denn weniger als vier Esslöffel auf einmal können reichen.",
     "scene": "room",
     "shot": "wide",
     "ev": {},
