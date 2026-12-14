@@ -99,6 +99,17 @@ Trend-Check 12.12.: keine belastbaren öffentlichen Zahlen zu Formaten auf TikTo
 Wöchentlich: Metricool `getAnalyticsDataByMetrics` (TKPO02, 05, 06, 07, 08, 09, 10, 15) und die
 Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterführen.
 
+### Woche 07.–14.12. (Stratege 14.12.)
+- **Seit 10.12. scheitert jeder TikTok-Post in Metricool: "You have reached your Metricool account limit."**
+  Betroffen u. a. Sonne (9.12.), Teil 4 (10.12.), Schlaf (11.12.), Teil 5 (12.12.), Bettruhe (13.12.)
+  und die 18:30-Posts des Besitzers. Letztes veröffentlichtes Video: Finger schrumpelig 9.12.
+- Veröffentlicht 07.–09.12.: Umluft 221 Aufrufe/11 Likes, Weltall 37/0, Flugzeugfenster 233/4,
+  Teil 3 195/5, Finger 478/28. Kommentare 0, Shares fast 0.
+- Follower: 1. Aufrufe der letzten 30 Tage (nach Veröffentlichungstag) ca. 9.300.
+- Abstand zum Ziel: 9.999 Follower, ca. 90.700 Aufrufe in 30 Tagen.
+- Keine Format-Entscheidung möglich (zu wenige veröffentlichte Videos pro Gruppe). Erst muss das
+  Veröffentlichen wieder laufen.
+
 ### Woche 30.11.–07.12.
 - Fast jedes Video landet bei ca. 220–300 Aufrufen, 0 Kommentare, 0 Shares.
 - Bestes Video: Rauchmelder (Alltag) 701 Aufrufe, 48 Likes; Flamingo 444.
