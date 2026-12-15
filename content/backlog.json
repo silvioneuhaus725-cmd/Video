@@ -306,9 +306,10 @@
       "cta_question": "Sei ehrlich: Putzt du wirklich jeden Abend, auch wenn du todmüde bist?",
       "world": "bedroom",
       "score": 9,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "Herz: 'hängt zusammen mit', nicht 'verursacht'. Keine 24-h-Zahl für Plaque."
+      "notes": "Herz: 'hängt zusammen mit', nicht 'verursacht'. Keine 24-h-Zahl für Plaque.",
+      "story_id": "knaller-30tage-zaehne"
     },
     {
       "id": "knaller-schimmel",
