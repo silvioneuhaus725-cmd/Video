@@ -541,6 +541,202 @@
       "status": "open",
       "added": "2026-12-12",
       "notes": "Junges Publikum: klarer Hinweis 'nicht unter 18, nicht bei Essstörungen'. Niedriger Score wegen Risiko, kein Fasten-Aufruf."
+    },
+    {
+      "id": "ueberleben-krampfanfall",
+      "format": "ueberleben",
+      "hook": "Fast jeder macht hier instinktiv das Falsche – mit den Händen.",
+      "situation": "Jemand neben dir bricht plötzlich zusammen, verkrampft sich und zuckt am ganzen Körper. Er reagiert nicht mehr.",
+      "answers": {
+        "A": "Gefährliches wegräumen, NICHT festhalten, nichts in den Mund, auf die Uhr schauen – spätestens nach 5 Minuten 112",
+        "B": "Arme und Beine festhalten und etwas zwischen die Zähne schieben",
+        "C": "Ihn aufrichten und ihm Wasser geben"
+      },
+      "correct": "A",
+      "facts": [
+        {
+          "text": "DRK: Krampfende Arme und Beine nicht festhalten, Gegenstände entfernen, an denen sich die Person verletzen könnte.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hirnbedingte-krampfanfaelle/"
+        },
+        {
+          "text": "Ist die Person nach dem Anfall weiter bewusstlos und atmet: stabile Seitenlage, dabeibleiben, Bewusstsein und Atmung kontrollieren (DRK).",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hirnbedingte-krampfanfaelle/"
+        },
+        {
+          "text": "Deutsche Epilepsievereinigung: NICHTS in den Mund schieben, ungehindert krampfen lassen, auf die Uhr schauen.",
+          "source": "https://www.epilepsie-vereinigung.de/wp-content/uploads/2024/11/Plakat-Erste-Hilfe-11-2024.pdf"
+        },
+        {
+          "text": "Die meisten Anfälle hören nach 2 bis 3 Minuten von selbst auf.",
+          "source": "https://www.epilepsie-vereinigung.de/wp-content/uploads/2024/11/Plakat-Erste-Hilfe-11-2024.pdf"
+        },
+        {
+          "text": "Dauert der Anfall 5 Minuten oder länger: sofort Notarzt, möglicher Status epilepticus.",
+          "source": "https://www.epilepsie-vereinigung.de/erste-hilfe/"
+        },
+        {
+          "text": "Ein einzelner Anfall schädigt das Gehirn nicht; Ersthelfer sichern vor allem die Umgebung.",
+          "source": "https://www.epilepsie-vereinigung.de/erste-hilfe/"
+        },
+        {
+          "text": "Etwas Weiches unter den Kopf; nicht aufrichten, nichts zu trinken geben (Schweizerische Epilepsie-Liga).",
+          "source": "https://www.epi.ch/epilepsie/einstieg/erste-hilfe-bei-einem-anfall/"
+        },
+        {
+          "text": "Bewegungen nicht unterdrücken, nicht festhalten, nicht anschreien, nicht schütteln.",
+          "source": "https://www.epilepsie-vereinigung.de/verhalten-beim-grand-mal/"
+        }
+      ],
+      "world": "bedroom",
+      "score": 8,
+      "status": "open",
+      "added": "2026-12-15",
+      "notes": "Notruf-Grenze: DE-Vereinigung 5 Min, epi.ch schon ab 3 Min ärztliche Hilfe -> 'spätestens nach 5 Minuten'. Erster Anfall/Verletzung/Atemprobleme: immer ärztliche Hilfe. 'Zunge verschlucken' nicht als Fakt behaupten."
+    },
+    {
+      "id": "ueberleben-wespe-allergie",
+      "format": "ueberleben",
+      "hook": "Ein Wespenstich – und plötzlich zählt jede Minute.",
+      "situation": "Dein Freund wird beim Essen von einer Wespe gestochen. Sein Gesicht schwillt an, er kriegt immer schlechter Luft.",
+      "answers": {
+        "A": "Flach hinlegen, Beine hoch",
+        "B": "Kühlen, Allergietablette, abwarten",
+        "C": "Sofort 112, sein Notfallset mit Adrenalin benutzen, bei Atemnot aufrecht hinsetzen"
+      },
+      "correct": "C",
+      "facts": [
+        {
+          "text": "Bei schwerer Reaktion (z. B. Atembeschwerden) möglichst rasch Adrenalin spritzen, dann 112; schon bei ersten Anaphylaxie-Zeichen 112 und 'vermutlich Anaphylaxie' sagen.",
+          "source": "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html"
+        },
+        {
+          "text": "Lagerung je nach Beschwerden: bei Atemnot (halb) sitzend, bei Bewusstseinsstörung stabile Seitenlage, bei Schock Beine hoch.",
+          "source": "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html"
+        },
+        {
+          "text": "Adrenalin ist das wichtigste Medikament, wirkt in wenigen Minuten, meist in den Oberschenkelmuskel.",
+          "source": "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html"
+        },
+        {
+          "text": "Antihistaminikum und Kortison wirken langsamer und ergänzen nur.",
+          "source": "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html"
+        },
+        {
+          "text": "Bei Atemnot, Kreislaufproblemen oder Schwellung in Mund/Rachen möglichst schnell Adrenalin.",
+          "source": "https://gesund.bund.de/insektengiftallergie"
+        },
+        {
+          "text": "Etwa 2 Prozent reagieren auf Insektenstiche über die Einstichstelle hinaus.",
+          "source": "https://gesund.bund.de/insektengiftallergie"
+        },
+        {
+          "text": "In Deutschland werden jährlich etwa 20 Todesfälle durch Bienen-, Wespen- und Hornissenstiche gemeldet, wahrscheinlich etwas mehr.",
+          "source": "https://gesund.bund.de/insektengiftallergie"
+        },
+        {
+          "text": "Bei Erwachsenen sind Insektengifte die häufigsten Anaphylaxie-Auslöser; Beschwerden können bis zu einem Tag später wiederkommen.",
+          "source": "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html"
+        }
+      ],
+      "world": "kitchen",
+      "score": 9,
+      "status": "open",
+      "added": "2026-12-15",
+      "notes": "A ist nur hier falsch (Atemnot -> sitzen). 'Falls er sein Notfallset dabei hat' sagen. Nur 2 % und ca. 20 Tote nennen. Saisonal eher Sommer-Thema, im Winter niedriger priorisieren."
+    },
+    {
+      "id": "knaller-30tage-zucker",
+      "format": "knaller",
+      "hook": [
+        "30 TAGE",
+        "KEIN ZUCKER.",
+        "Was passiert?"
+      ],
+      "facts": [
+        {
+          "text": "WHO: freier Zucker unter 10 % der Energie, besser unter 5 % (etwa 25 g bzw. 6 Teelöffel am Tag); Zucker in frischem Obst, Gemüse und Milch zählt nicht.",
+          "source": "https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children"
+        },
+        {
+          "text": "DGE, Diabetes- und Adipositas-Gesellschaft: höchstens 10 % der Energie, bei 2.000 kcal maximal 50 g; auch Honig, Sirup, Fruchtsaft zählen.",
+          "source": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/stellungnahmen/quantitative-recommendation-on-sugar-intake-in-germany/"
+        },
+        {
+          "text": "Laut Nationaler Verzehrsstudie liegen alle Gruppen deutlich über 10 %; 15- bis 24-Jährige bei 16,2 bis 18,5 %.",
+          "source": "https://www.dge.de/fileadmin/dok/wissenschaft/stellungnahmen/EU02_2019_WuF_Zucker_Eng_72.pdf"
+        },
+        {
+          "text": "Hauptquellen: Süßwaren 36 %, Säfte und Nektare 26 %, Softdrinks 12 %; 200 ml Zuckergetränk liefern 20 bis 34 g freien Zucker.",
+          "source": "https://www.dge.de/fileadmin/dok/wissenschaft/stellungnahmen/EU02_2019_WuF_Zucker_Eng_72.pdf"
+        },
+        {
+          "text": "Meta-Analyse: weniger Zucker im Schnitt 0,8 kg weniger Gewicht – aber nur über weniger Kalorien.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/23321486/"
+        },
+        {
+          "text": "Studie: im 1. Monat weniger Zucker noch kein Unterschied beim Süßempfinden; ab Monat 2 Effekt, im 3. Monat Pudding etwa 40 % süßer empfunden.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/26607941/"
+        },
+        {
+          "text": "Kinder mit Adipositas: 9 Tage weniger Zucker (durch Stärke ersetzt) – besserer Zucker-/Insulinstoffwechsel, Triglyceride runter, diastolischer Blutdruck −5 mmHg.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/26499447/"
+        },
+        {
+          "text": "Übersichtsarbeit: beim Menschen wenig Belege für echte Zuckersucht.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/27372453/"
+        }
+      ],
+      "cta_question": "Wie viele Tage würdest du ohne zugesetzten Zucker schaffen?",
+      "world": "kitchen",
+      "score": 8,
+      "status": "open",
+      "added": "2026-12-15",
+      "notes": "Twist fürs Video: Nach 30 Tagen schmeckt Süßes noch NICHT anders – erst ab Monat 2/3. Kein 'Entzug' behaupten. Tag 10 nur Kinder mit Adipositas, keine Kontrollgruppe -> vorsichtig. Nur freier Zucker, nicht Obst. NVS-Daten älter."
+    },
+    {
+      "id": "knaller-14tage-handy",
+      "format": "knaller",
+      "hook": [
+        "2 WOCHEN",
+        "KEIN MOBILES INTERNET.",
+        "Was passiert mit deinem Kopf?"
+      ],
+      "facts": [
+        {
+          "text": "Bitkom-Umfrage 2026: im Schnitt 180 Minuten Smartphone am Tag, 16- bis 29-Jährige 216 Minuten.",
+          "source": "https://www.bitkom.org/Presse/Presseinformation/Nutzung-Smartphone-180-Minuten-pro-Tag"
+        },
+        {
+          "text": "PNAS Nexus 2025, 467 Teilnehmende: 2 Wochen mobiles Internet gesperrt (Anrufe/SMS gingen), Bildschirmzeit sank von 314 auf 161 Minuten.",
+          "source": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+        },
+        {
+          "text": "Danach war die gemessene Daueraufmerksamkeit so viel besser, wie sie sonst in etwa 10 Lebensjahren nachlässt.",
+          "source": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+        },
+        {
+          "text": "90,7 % verbesserten sich in mindestens einem Bereich: psychische Gesundheit, Wohlbefinden oder Aufmerksamkeit.",
+          "source": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+        },
+        {
+          "text": "Mehr Offline-Zeit, mehr soziale Verbundenheit, länger geschlafen (7,10 -> 7,39 Stunden, Selbstangabe).",
+          "source": "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017"
+        },
+        {
+          "text": "24 Stunden ohne Smartphone: nur das Verlangen stieg, Stimmung und Angst änderten sich nicht.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/31430621/"
+        },
+        {
+          "text": "Studierende mit 10 Minuten Social Media pro App und Tag für 3 Wochen: weniger einsam und weniger depressiv als die Kontrollgruppe.",
+          "source": "https://guilfordjournals.com/doi/10.1521/jscp.2018.37.10.751"
+        }
+      ],
+      "cta_question": "Wie viele Stunden zeigt deine Bildschirmzeit gerade an?",
+      "world": "bedroom",
+      "score": 9,
+      "status": "open",
+      "added": "2026-12-15",
+      "notes": "Nicht '30 Tage ohne Handy' – belegt sind 2 Wochen ohne mobiles Internet. Nur 25,5 % hielten die Sperre voll durch, US/Kanada, Erwartungseffekte möglich. Antidepressiva-Vergleich weglassen. Bitkom = Branchenverband, Umfrage."
     }
   ]
 }
