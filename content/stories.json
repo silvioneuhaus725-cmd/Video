@@ -5791,5 +5791,203 @@
     ]
    }
   ]
+ },
+ {
+  "id": "knaller-14tage-handy",
+  "format": "knaller",
+  "hook": [
+   "2 WOCHEN",
+   "KEIN HANDY-INTERNET.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "calendar",
+  "hook_ev": {},
+  "hook_w": {
+   "cal": "TAG 1"
+  },
+  "hook_emoji": "📵",
+  "sources": [
+   "https://academic.oup.com/pnasnexus/article/4/2/pgaf017/8016017",
+   "https://www.bitkom.org/Presse/Presseinformation/Nutzung-Smartphone-180-Minuten-pro-Tag",
+   "https://pubmed.ncbi.nlm.nih.gov/31430621/"
+  ],
+  "beats": [
+   {
+    "say": "Du sperrst das Internet auf deinem Handy. Zwei Wochen lang. Und deine Konzentration springt zurück, als wärst du zehn Jahre jünger.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "hot": [
+     "zwei",
+     "zehn"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Klingt übertrieben? Forscher haben genau das getestet. Mit fast fünfhundert Leuten.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Erst mal: Wie viel hängst du eigentlich dran? Im Schnitt drei Stunden am Tag. Junge Leute sogar über dreieinhalb.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "big": "3 h",
+    "big_size": 150,
+    "sub": "Handy pro Tag im Schnitt",
+    "hot": [
+     "drei"
+    ]
+   },
+   {
+    "say": "Das Experiment: Kein Internet mehr auf dem Handy. Nur noch Anrufe und SMS. Kein Scrollen, kein Feed, nichts.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "kein"
+    ]
+   },
+   {
+    "say": "Tag eins. Du greifst ständig zum Handy. Und da ist nichts. Das Verlangen steigt, das haben Forscher schon nach vierundzwanzig Stunden gemessen.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "big": "TAG 1",
+    "big_size": 150,
+    "hot": [
+     "verlangen"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Aber deine Laune wird davon nicht schlechter. Und du wirst auch nicht ängstlicher.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "nicht"
+    ]
+   },
+   {
+    "say": "Deine Bildschirmzeit halbiert sich. Von über fünf Stunden auf unter drei.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 7"
+    },
+    "big": "5 h → 2,7 h",
+    "big_size": 120,
+    "sub": "Bildschirmzeit pro Tag",
+    "hot": [
+     "halbiert"
+    ]
+   },
+   {
+    "say": "Die Zeit geht woanders hin. Mehr raus, mehr Freunde. Und du schläfst länger, fast zwanzig Minuten pro Nacht.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "schläfst",
+     "zwanzig"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag vierzehn. Die Forscher testen deine Konzentration. Und sie ist so viel besser, wie sie sonst in zehn Lebensjahren nachlässt.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 14"
+    },
+    "boom": true,
+    "big": "−10 JAHRE",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "bei der Konzentration",
+    "tag": "WAHR",
+    "hot": [
+     "zehn"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Neun von zehn ging es danach in mindestens einem Punkt besser. Stimmung, Wohlbefinden oder Konzentration.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "big": "90 %",
+    "big_size": 150,
+    "hot": [
+     "neun"
+    ]
+   },
+   {
+    "say": "Aber nur jeder Vierte hat die zwei Wochen komplett durchgehalten.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "big": "1 von 4",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "vierte"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt du: Wie viele Stunden zeigt deine Bildschirmzeit gerade an? Schreib's in die Kommentare. Und folg mir. Dann sperrst du vielleicht bald selbst das Internet auf deinem Handy.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]
