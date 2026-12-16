@@ -735,9 +735,11 @@
       "cta_question": "Wie viele Stunden zeigt deine Bildschirmzeit gerade an?",
       "world": "bedroom",
       "score": 9,
-      "status": "open",
+      "status": "fertig",
       "added": "2026-12-15",
-      "notes": "Nicht '30 Tage ohne Handy' – belegt sind 2 Wochen ohne mobiles Internet. Nur 25,5 % hielten die Sperre voll durch, US/Kanada, Erwartungseffekte möglich. Antidepressiva-Vergleich weglassen. Bitkom = Branchenverband, Umfrage."
+      "notes": "Nicht '30 Tage ohne Handy' – belegt sind 2 Wochen ohne mobiles Internet. Nur 25,5 % hielten die Sperre voll durch, US/Kanada, Erwartungseffekte möglich. Antidepressiva-Vergleich weglassen. Bitkom = Branchenverband, Umfrage.",
+      "story_id": "knaller-14tage-handy",
+      "notiz_render": "16.12. gerendert+geprüft (76.4 s, -14.1 LUFS, 93 %), wartet auf Termin (Metricool-Limit)"
     }
   ]
 }
