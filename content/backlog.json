@@ -155,9 +155,10 @@
       ],
       "world": "bedroom",
       "score": 9,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "C falsch wird aus 'aufrecht + vorbeugen' abgeleitet, so formulieren. Riesiger Mythos (Kopf nach hinten) = guter Kommentar-Treiber."
+      "notes": "C falsch wird aus 'aufrecht + vorbeugen' abgeleitet, so formulieren. Riesiger Mythos (Kopf nach hinten) = guter Kommentar-Treiber.",
+      "story_id": "ueberleben-11-nasenbluten"
     },
     {
       "id": "ueberleben-verbrennung",
@@ -206,9 +207,10 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "Kühldauer umstritten (DRK bis 20 min, Stiftung 5–10 min): sagen 'kühlen, bis der Schmerz nachlässt, etwa 10 bis 20 Minuten'."
+      "notes": "Kühldauer umstritten (DRK bis 20 min, Stiftung 5–10 min): sagen 'kühlen, bis der Schmerz nachlässt, etwa 10 bis 20 Minuten'. Teil 10: richtige Antwort als C gestellt (Abwechslung nach B).",
+      "story_id": "ueberleben-10-verbrennung"
     },
     {
       "id": "knaller-salz",
@@ -306,11 +308,13 @@
       "cta_question": "Sei ehrlich: Putzt du wirklich jeden Abend, auch wenn du todmüde bist?",
       "world": "bedroom",
       "score": 9,
-      "status": "fertig",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "Herz: 'hängt zusammen mit', nicht 'verursacht'. Keine 24-h-Zahl für Plaque.",
       "story_id": "knaller-30tage-zaehne",
-      "notiz_render": "15.12. gerendert+geprüft (85.8 s, -14 LUFS, 91 %), wartet auf Termin (Metricool-Limit)"
+      "notiz_render": "15.12. gerendert+geprüft (85.8 s, -14 LUFS, 91 %), wartet auf Termin (Metricool-Limit)",
+      "metricool_id": 472849127,
+      "termin": "2026-12-21 20:00"
     },
     {
       "id": "knaller-schimmel",
@@ -357,9 +361,10 @@
       "cta_question": "Schneidest du Schimmel einfach ab oder fliegt bei dir alles in den Müll?",
       "world": "kitchen",
       "score": 8,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "Hartkäse-Ausnahme nur Verbraucherzentrale Bayern, BfR strenger -> BfR-Linie nehmen. Besitzer-Post 18.12. über Brot: nicht direkt daneben planen."
+      "notes": "Hartkäse-Ausnahme nur Verbraucherzentrale Bayern, BfR strenger -> BfR-Linie nehmen. Besitzer-Post 18.12. über Brot: nicht direkt daneben planen.",
+      "story_id": "knaller-schimmel"
     },
     {
       "id": "knaller-handy-bett",
@@ -398,9 +403,10 @@
       "cta_question": "Wie viele Minuten scrollst du abends noch im Bett?",
       "world": "bedroom",
       "score": 8,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "Studienlage gemischt – als Mythos-Check erzählen. Keine 55-%-Zahl."
+      "notes": "Studienlage gemischt – als Mythos-Check erzählen. Keine 55-%-Zahl.",
+      "story_id": "knaller-handy-bett"
     },
     {
       "id": "knaller-energydrink",
@@ -590,9 +596,10 @@
       ],
       "world": "bedroom",
       "score": 8,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-15",
-      "notes": "Notruf-Grenze: DE-Vereinigung 5 Min, epi.ch schon ab 3 Min ärztliche Hilfe -> 'spätestens nach 5 Minuten'. Erster Anfall/Verletzung/Atemprobleme: immer ärztliche Hilfe. 'Zunge verschlucken' nicht als Fakt behaupten."
+      "notes": "Notruf-Grenze: DE-Vereinigung 5 Min, epi.ch schon ab 3 Min ärztliche Hilfe -> 'spätestens nach 5 Minuten'. Erster Anfall/Verletzung/Atemprobleme: immer ärztliche Hilfe. 'Zunge verschlucken' nicht als Fakt behaupten.",
+      "story_id": "ueberleben-12-krampfanfall"
     },
     {
       "id": "ueberleben-wespe-allergie",
@@ -690,9 +697,10 @@
       "cta_question": "Wie viele Tage würdest du ohne zugesetzten Zucker schaffen?",
       "world": "kitchen",
       "score": 8,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-15",
-      "notes": "Twist fürs Video: Nach 30 Tagen schmeckt Süßes noch NICHT anders – erst ab Monat 2/3. Kein 'Entzug' behaupten. Tag 10 nur Kinder mit Adipositas, keine Kontrollgruppe -> vorsichtig. Nur freier Zucker, nicht Obst. NVS-Daten älter."
+      "notes": "Twist fürs Video: Nach 30 Tagen schmeckt Süßes noch NICHT anders – erst ab Monat 2/3. Kein 'Entzug' behaupten. Tag 10 nur Kinder mit Adipositas, keine Kontrollgruppe -> vorsichtig. Nur freier Zucker, nicht Obst. NVS-Daten älter.",
+      "story_id": "knaller-30tage-zucker"
     },
     {
       "id": "knaller-14tage-handy",

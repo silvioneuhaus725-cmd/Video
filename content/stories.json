@@ -5989,5 +5989,1117 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ueberleben-10-verbrennung",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 10,
+  "hook": [
+   "KOCHENDES WASSER.",
+   "AUF DEINER HAND.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "co": [
+    "Schmerztablette, weiterschlafen",
+    "Fenster auf, alle raus, draußen 112",
+    "Heizung hoch, Therme checken"
+   ],
+   "brand": [
+    "Eiswürfel drauf",
+    "Butter oder Mehl drauf",
+    "Kühles Leitungswasser, kein Eis"
+   ]
+  },
+  "hook_emoji": "🔥",
+  "world": "blender:kitchen",
+  "hook_shot": "stove",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/",
+   "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen",
+   "https://www.bfr.bund.de/cm/350/gesundheitsrisiken-durch-kohlenmonoxid.pdf",
+   "https://www.co-macht-ko.de/"
+  ],
+  "beats": [
+   {
+    "say": "Du gießt das Nudelwasser ab. Der Topf rutscht. Und das kochende Wasser schwappt dir über die Hand.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {
+     "sizzle": 0
+    },
+    "hot": [
+     "kochende"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hundert Grad. Deine Haut brennt wie Feuer.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {
+     "smoke": 0
+    },
+    "boom": true,
+    "big": "100 °C",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 10",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "hundert",
+     "feuer."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Schon ab zweiundfünfzig Grad wird Haut verletzt. Jede Sekunde zählt.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "hot": [
+     "sekunde"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Eiswürfel drauf.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "brand",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Butter oder Mehl drauf, wie bei Oma.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "brand",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Unter kühles Leitungswasser, aber kein Eis.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "cards": "brand",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "brand",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil elf.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil neun: Drei Uhr nachts, Kopfweh, Schwindel, und die Gastherme läuft. Richtig war B: Fenster auf, alle raus, draußen die 112.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "co",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 9",
+    "hot": [
+     "b:",
+     "raus,",
+     "112."
+    ]
+   },
+   {
+    "say": "Das war wahrscheinlich Kohlenmonoxid. Das riechst du nicht und siehst du nicht. Weiterschlafen kann tödlich sein.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "big": "CO",
+    "big_size": 170,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "tödlich"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und selbst an die Therme? Nein. Raus, Tür zu, Profis rein. Ein CO-Melder im Schlafzimmer hätte dich früher geweckt.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "big": "CO-MELDER",
+    "big_size": 120,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "raus,",
+     "melder"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst stehst du irgendwann mit verbrühter Hand in der Küche und greifst zur Butter.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "butter."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-11-nasenbluten",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 11,
+  "hook": [
+   "DEINE NASE BLUTET.",
+   "ES HÖRT NICHT AUF.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "brand": [
+    "Eiswürfel drauf",
+    "Butter oder Mehl drauf",
+    "Kühles Leitungswasser, kein Eis"
+   ],
+   "nase": [
+    "Kopf in den Nacken",
+    "Kopf nach vorn, Nase 10–15 Min. zudrücken",
+    "Flach auf den Rücken legen"
+   ]
+  },
+  "hook_emoji": "🩸",
+  "world": "blender:bedroom",
+  "hook_shot": "desk",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html",
+   "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/sofortmassnahmen.html",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/",
+   "https://www.stiftung-gesundheitswissen.de/erste-hilfe/verbrennungen"
+  ],
+  "beats": [
+   {
+    "say": "Du sitzt am Schreibtisch. Plötzlich tropft es auf deine Hände. Rot.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "rot."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Deine Nase blutet. Richtig stark. Und es hört nicht auf.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "boom": true,
+    "big": "BLUT!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 11",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "stark.",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Fast jeder macht jetzt instinktiv das Falsche.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "falsche."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Kopf in den Nacken.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "nase",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Kopf nach vorn und den weichen Teil der Nase zehn bis fünfzehn Minuten zudrücken.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "nase",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Flach auf den Rücken legen.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "nase",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "nase",
+    "shot": "clock",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil zwölf.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil zehn: Kochendes Wasser auf der Hand. Richtig war C: kühles Leitungswasser, aber kein Eis.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "brand",
+    "reveal": true,
+    "correct": 2,
+    "tag": "AUFLÖSUNG TEIL 10",
+    "hot": [
+     "c:",
+     "kühles"
+    ]
+   },
+   {
+    "say": "Eis schädigt die verbrannte Haut noch mehr. Und Butter oder Mehl verschmutzen die Wunde.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "big": "KEIN EIS!",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "eis",
+     "butter"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Kühlen, bis der Schmerz nachlässt, etwa zehn bis zwanzig Minuten. Ringe ab, Blasen nicht aufstechen. Und bei Blasen an der Hand: ab zum Arzt.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "10–20 MIN",
+    "big_size": 130,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "kühlen,",
+     "arzt."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst sitzt du irgendwann mit blutender Nase da und legst den Kopf in den Nacken.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "nacken."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-12-krampfanfall",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 12,
+  "hook": [
+   "ER BRICHT ZUSAMMEN.",
+   "SEIN KÖRPER ZUCKT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "nase": [
+    "Kopf in den Nacken",
+    "Kopf nach vorn, Nase 10–15 Min. zudrücken",
+    "Flach auf den Rücken legen"
+   ],
+   "krampf": [
+    "Wegräumen, nicht festhalten, Uhr im Blick",
+    "Festhalten, etwas zwischen die Zähne",
+    "Aufrichten und Wasser geben"
+   ]
+  },
+  "hook_emoji": "⚠️",
+  "world": "blender:kitchen",
+  "hook_shot": "table",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hirnbedingte-krampfanfaelle/",
+   "https://www.epilepsie-vereinigung.de/erste-hilfe/",
+   "https://www.epi.ch/epilepsie/einstieg/erste-hilfe-bei-einem-anfall/",
+   "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html",
+   "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/sofortmassnahmen.html"
+  ],
+  "beats": [
+   {
+    "say": "Dein Kumpel steht neben dir in der Küche. Plötzlich kippt er um.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {
+     "scared": 0
+    },
+    "hot": [
+     "kippt"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sein ganzer Körper verkrampft und zuckt. Er reagiert nicht mehr.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {
+     "quake": 0
+    },
+    "boom": true,
+    "big": "ANFALL!",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 12",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "zuckt.",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Fast jeder will ihn jetzt festhalten. Mit den Händen.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "festhalten."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Alles Gefährliche wegräumen, ihn nicht festhalten und auf die Uhr schauen.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "krampf",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Arme und Beine festhalten und ihm etwas zwischen die Zähne schieben.",
+    "scene": "room",
+    "shot": "guy",
+    "ev": {},
+    "cards": "krampf",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Ihn aufrichten und ihm Wasser geben.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "krampf",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "krampf",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil dreizehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil elf: Deine Nase hat geblutet. Richtig war B: Kopf nach vorn und den weichen Teil der Nase zudrücken.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "nase",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 11",
+    "hot": [
+     "b:",
+     "vorn"
+    ]
+   },
+   {
+    "say": "Kopf in den Nacken ist falsch. Das Blut läuft dir in den Rachen und in den Magen. Dir kann übel werden.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "big": "NICHT NACH HINTEN!",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "falsch.",
+     "magen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Zehn bis fünfzehn Minuten fest drücken, am besten mit Timer. Und hört's nach zwanzig Minuten nicht auf: ab zum Arzt.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "15 MIN",
+    "big_size": 150,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "timer.",
+     "arzt."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst steht irgendwann jemand neben dir, der zusammenbricht, und du hältst ihn fest.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "fest."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-30tage-zucker",
+  "format": "knaller",
+  "hook": [
+   "30 TAGE",
+   "KEIN ZUCKER.",
+   "Was passiert?"
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "shelf",
+  "hook_ev": {},
+  "hook_emoji": "🍬",
+  "sources": [
+   "https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children",
+   "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/stellungnahmen/quantitative-recommendation-on-sugar-intake-in-germany/",
+   "https://www.dge.de/fileadmin/dok/wissenschaft/stellungnahmen/EU02_2019_WuF_Zucker_Eng_72.pdf",
+   "https://pubmed.ncbi.nlm.nih.gov/26607941/",
+   "https://pubmed.ncbi.nlm.nih.gov/23321486/",
+   "https://pubmed.ncbi.nlm.nih.gov/27372453/"
+  ],
+  "beats": [
+   {
+    "say": "Du lässt den Zucker weg. Dreißig Tage lang. Und am Ende schmeckt Schokolade genau gleich. Warte, was?",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "dreißig",
+     "gleich."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Ich zeig dir, was in den dreißig Tagen wirklich passiert. Und was danach kommt.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Erst mal: Die Weltgesundheitsorganisation sagt, besser unter fünfundzwanzig Gramm freien Zucker am Tag. Das sind etwa sechs Teelöffel.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "25 g",
+    "big_size": 150,
+    "sub": "besser pro Tag (WHO)",
+    "hot": [
+     "sechs"
+    ]
+   },
+   {
+    "say": "Junge Leute in Deutschland liegen fast beim Doppelten der Obergrenze. Das meiste kommt aus Süßigkeiten und Säften.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "doppelten"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag eins. Du lässt Süßes, Saft und Limo weg. Obst und Milch zählen übrigens nicht dazu.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "TAG 1",
+    "big_size": 150,
+    "hot": [
+     "obst"
+    ]
+   },
+   {
+    "say": "Allein ein Glas Limo hat zwanzig bis vierunddreißig Gramm Zucker. Das fällt jetzt komplett weg.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "big": "bis 34 g",
+    "big_size": 150,
+    "sub": "pro Glas Limo",
+    "hot": [
+     "glas"
+    ]
+   },
+   {
+    "say": "Tag zehn. Und hier muss ich ehrlich sein: Viele sagen, man hat Entzug wie bei einer Droge. Dafür gibt's beim Menschen kaum Belege.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "big": "TAG 10",
+    "big_size": 150,
+    "tag": "MYTHOS",
+    "hot": [
+     "kaum"
+    ]
+   },
+   {
+    "say": "Tag dreißig. Wenn du dadurch weniger Kalorien isst, verlierst du vielleicht etwas Gewicht. Im Schnitt nicht mal ein Kilo.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "TAG 30",
+    "big_size": 150,
+    "hot": [
+     "kilo."
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In einer Studie schmeckte Süßes nach einem Monat noch genau gleich. Aber dann, im zweiten Monat, fing es an.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "gleich.",
+     "zweiten"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Nach drei Monaten fanden die Leute denselben Pudding plötzlich rund vierzig Prozent süßer.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "boom": true,
+    "big": "+40 %",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "süßer empfunden",
+    "tag": "WAHR",
+    "hot": [
+     "vierzig"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Dein Geschmack ändert sich also wirklich. Nur nicht in dreißig Tagen. Du musst länger durchhalten.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "länger"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viele Teelöffel Zucker isst du wohl am Tag? Schreib's in die Kommentare. Und folg mir. Denn nach dreißig Tagen schmeckt Schokolade genau gleich.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-schimmel",
+  "format": "knaller",
+  "hook": [
+   "DIESES GIFT",
+   "ÜBERLEBT SOGAR",
+   "DEN BACKOFEN."
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "stove",
+  "hook_ev": {},
+  "hook_emoji": "🦠",
+  "sources": [
+   "https://www.bfr.bund.de/fragen-und-antworten/thema/schimmelpilze-in-lebensmitteln-gesundheitliche-risiken-und-wie-sie-sich-vermeiden-lassen/",
+   "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-aflatoxinen-in-lebensmitteln-und-futtermitteln/",
+   "https://www.br.de/radio/bayern1/schimmel-essen-wegwerfen-100.html",
+   "https://www.oekotest.de/essen-trinken/Schimmel-gegessen-Ein-Experte-gibt-Entwarnung--bis-auf-wenige-Faelle_14361_1.html"
+  ],
+  "beats": [
+   {
+    "say": "Du schneidest den Schimmel einfach ab. Und isst den Rest. Aber das Gift ist längst überall.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "schimmel",
+     "überall."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich, wenn du Schimmel isst?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Über vierhundert Schimmelpilzarten können mehr als sechshundertfünfzig verschiedene Gifte bilden.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "big": "650",
+    "big_size": 170,
+    "sub": "verschiedene Schimmelgifte",
+    "hot": [
+     "sechshundertfünfzig"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und der grüne Fleck, den du siehst, ist nur die Spitze. Die Pilzfäden wachsen unsichtbar tief ins Essen rein.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "unsichtbar"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Also einfach aufbacken? Bringt nichts. Fast alle diese Gifte halten Hitze aus. Kochen, Braten, sogar der Backofen machen sie nicht kaputt.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {
+     "sizzle": 0
+    },
+    "big": "HITZEFEST",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "hitze",
+     "backofen"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Eins davon heißt Aflatoxin. Es gehört zu den stärksten Giften der Natur. Es schädigt Leber und Nieren und kann Krebs auslösen.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "stärksten",
+     "krebs"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und eine sichere Menge davon gibt es nicht.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "big": "0",
+    "big_size": 170,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "sichere Menge",
+    "hot": [
+     "nicht."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Eine schimmlige Nuss im Müsli? Dann die ganze Packung weg. Schimmel auf der Marmelade? Das ganze Glas weg.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "ganze"
+    ]
+   },
+   {
+    "say": "Die gute Nachricht: Hast du aus Versehen einmal abgebissen, wirst du davon sehr wahrscheinlich nicht akut krank. Gefährlich ist es, wenn du's immer wieder machst.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "einmal",
+     "immer"
+    ]
+   },
+   {
+    "say": "Die einzige Ausnahme laut Bundesinstitut: Luftgetrocknete Salami und Schinken am Stück. Da darfst du den Schimmel wegschneiden.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "salami",
+     "schinken"
+    ]
+   },
+   {
+    "say": "Und jetzt sei ehrlich: Hast du schon mal Schimmel einfach abgeschnitten? Schreib's in die Kommentare. Und folg mir. Denn das Gift ist längst überall.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-handy-bett",
+  "format": "knaller",
+  "hook": [
+   "DEIN HANDY IM BETT",
+   "KLAUT DIR SCHLAF?",
+   "Stimmt das wirklich?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "hook_emoji": "📱",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+   "https://uni-salzburg.elsevierpure.com/en/publications/effects-of-evening-smartphone-use-on-sleep-and-declarative-memory/",
+   "https://www.cochrane.org/about-us/news/blue-light-filtering-spectacles-probably-make-no-difference-eye-strain-eye-health-or-sleep",
+   "https://www.nature.com/articles/s41598-020-75622-4",
+   "https://mpfs.de/studie/jim-studie-2025/"
+  ],
+  "beats": [
+   {
+    "say": "Du liegst im Bett und scrollst. Alle sagen, das blaue Licht klaut dir den Schlaf. Aber der wahre Täter hängt über deinem Kopf.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "w": {
+     "clock": "00:47"
+    },
+    "hot": [
+     "blaue",
+     "täter"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Lass uns das mal checken. Mit echten Studien.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Harvard: Leute lasen abends vier Stunden auf einem Tablet statt im Buch. Sie brauchten fast zehn Minuten länger zum Einschlafen. Und waren morgens müder.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "00:47"
+    },
+    "big": "+10 MIN",
+    "big_size": 140,
+    "sub": "bis zum Einschlafen",
+    "hot": [
+     "zehn",
+     "müder."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ihr Körper hat weniger Melatonin gemacht. Das ist dein Schlafhormon. Die innere Uhr hat sich nach hinten verschoben.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "melatonin"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Aber: Eine Studie aus Salzburg hat's mit dem Handy getestet. Neunzig Minuten vor dem Schlafen. Melatonin ging runter. Der Schlaf selbst? Blieb fast gleich.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "tag": "ABER",
+    "hot": [
+     "fast",
+     "gleich."
+    ]
+   },
+   {
+    "say": "Und Blaulichtfilter-Brillen? Eine große Übersicht aus siebzehn Studien sagt: bringen für den Schlaf wahrscheinlich nichts.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "17 STUDIEN",
+    "big_size": 120,
+    "hot": [
+     "nichts."
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In fast der Hälfte untersuchter Wohnungen war das Licht abends so hell, dass es das Schlafhormon um die Hälfte drücken konnte. Und das kam nicht vom Handy.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "big": "−50 %",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "Schlafhormon",
+    "hot": [
+     "hälfte"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sondern von der Deckenlampe. Dein Handy ist im Vergleich zu Tageslicht nämlich ziemlich schwach.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "deckenlampe."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das größte Problem ist oft was anderes: Du legst es einfach zu spät weg. Fast jeder dritte Jugendliche ist deshalb morgens oft müde.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "01:30"
+    },
+    "big": "1 von 3",
+    "big_size": 150,
+    "hot": [
+     "spät"
+    ]
+   },
+   {
+    "say": "Also: Licht abends dimmen. Und das Handy früher weglegen. Nicht wegen der Farbe, sondern wegen der Zeit.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "dimmen.",
+     "zeit."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Um wie viel Uhr legst du dein Handy wirklich weg? Schreib's in die Kommentare. Und folg mir. Denn der wahre Täter hängt über deinem Kopf.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]
