@@ -135,3 +135,32 @@ Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterfü
 - Bausteine in `blender/common.py`: prozedurale Materialien (Holz, Fliesen, Stein, Stahl, Glas, Lack),
   volumetrisches Feuer und Rauch, Zeitleiste. Shots/Ereignisse wie in der three.js-Küche.
 - Lange Renders über Nacht laufen lassen (geplanter Durchlauf startet sie früh genug vor dem Posttermin).
+
+## Monatsplan 22.12.2026–20.01.2027 (Auftrag 17.12.: „Mach alles für den nächsten Monat“)
+Abwechselnd Überleben (gerade Tage im Dez. / ungerade im Jan.) und Knaller, jeweils 20:00 (20:30, falls um 18:30 ein Besitzer-Post liegt).
+Render-Warteschlange: content/render_queue.txt (Schleife /tmp/claude-0/queue.sh, done-Marker /tmp/claude-0/done_<id>). Nach jedem fertigen Video: prüfen → media/ → einplanen.
+
+| Datum | Video | Stand |
+|---|---|---|
+| 21.12. | Knaller 30 Tage keine Zahnbürste | eingeplant (472849127) |
+| 22.12. | Teil 10 Verbrennung (löst CO: B) | rendert |
+| 23.12. | Knaller 14 Tage ohne Handy-Internet | fertig |
+| 24.12. | Teil 11 Nasenbluten (löst 10: C) | Warteschlange |
+| 25.12. | Knaller 30 Tage kein Zucker | Warteschlange |
+| 26.12. | Teil 12 Krampfanfall (löst 11: B) | Warteschlange |
+| 27.12. | Knaller Schimmel | Warteschlange |
+| 28.12. | Teil 13 Herzstillstand (löst 12: A) | Warteschlange |
+| 29.12. | Knaller Handy im Bett (Mythos-Check) | Warteschlange |
+| 30.12. | Teil 14 Rauch im Treppenhaus (löst 13: B) | Warteschlange |
+| 31.12. | Knaller Böller & Gehör | Warteschlange |
+| 01.01. | Teil 15 Bewusstlos nach Alkohol (löst 14: C) | Warteschlange |
+| 02.01. | Knaller Kater-Mythen | Warteschlange |
+| 03.01. | Teil 16 Nussallergie (löst 15: A) | Warteschlange |
+| 04.01. | Knaller 30 Tage kein Alkohol | Warteschlange |
+| 05.01. | Teil 17 Schlaganfall/FAST (löst 16: C) | Warteschlange |
+| 06.01. | Knaller Energydrink | Warteschlange |
+| 07.01. | Teil 18 Unterzucker (löst 17: B) | Warteschlange |
+| 08.01. | Knaller 30 Tage kalt duschen | Warteschlange |
+| 09.01. | Teil 19 Starke Blutung (löst 18: A) | Warteschlange |
+| 10.01. | Knaller Lüften/CO2 | Warteschlange |
+| 11.–20.01. | Teil 20–24 + 5 Knaller | Skripte folgen (Teil 20 löst 19: C) |
