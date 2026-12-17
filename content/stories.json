@@ -7101,5 +7101,937 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ueberleben-13-herzstillstand",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 13,
+  "hook": [
+   "ER ATMET NICHT MEHR.",
+   "ER REAGIERT NICHT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "krampf": [
+    "Wegräumen, nicht festhalten, Uhr im Blick",
+    "Festhalten, etwas zwischen die Zähne",
+    "Aufrichten und Wasser geben"
+   ],
+   "herz": [
+    "Stabile Seitenlage und warten",
+    "112, dann fest drücken: 100–120× pro Min.",
+    "Wasser ins Gesicht, schütteln"
+   ]
+  },
+  "hook_emoji": "💔",
+  "world": "blender:bedroom",
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/wiederbelebung-herzdruckmassage",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/",
+   "https://www.epilepsie-vereinigung.de/erste-hilfe/",
+   "https://www.epilepsie-vereinigung.de/wp-content/uploads/2024/11/Plakat-Erste-Hilfe-11-2024.pdf"
+  ],
+  "beats": [
+   {
+    "say": "Du kommst nach Hause. Dein Vater liegt im Schlafzimmer auf dem Boden.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "boden."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Du rüttelst ihn. Keine Reaktion. Und er atmet nicht mehr normal.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "big": "KEIN ATEM",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 13",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sein Herz steht still. Und ab jetzt zählt jede Minute.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "hot": [
+     "herz",
+     "minute."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Stabile Seitenlage und auf den Rettungsdienst warten.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "herz",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: 112 rufen, dann fest auf die Brust drücken, hundert bis hundertzwanzig Mal pro Minute.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "herz",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Wasser ins Gesicht und schütteln, bis er aufwacht.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "herz",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "herz",
+    "shot": "clock",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil vierzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil zwölf: Dein Kumpel hatte einen Krampfanfall. Richtig war A: Gefährliches wegräumen, nicht festhalten, auf die Uhr schauen.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "krampf",
+    "reveal": true,
+    "correct": 0,
+    "tag": "AUFLÖSUNG TEIL 12",
+    "hot": [
+     "a:",
+     "festhalten,"
+    ]
+   },
+   {
+    "say": "Und nie etwas in den Mund schieben. Die meisten Anfälle hören nach zwei bis drei Minuten von selbst auf.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "big": "NICHTS IN DEN MUND",
+    "big_size": 90,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "nie",
+     "mund"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Dauert der Anfall fünf Minuten oder länger: sofort 112.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {},
+    "big": "5 MIN → 112",
+    "big_size": 120,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "fünf",
+     "112."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst liegt irgendwann jemand vor dir am Boden und du weißt nicht, was zu tun ist.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "boden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-14-rauch",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 14,
+  "hook": [
+   "DAS TREPPENHAUS",
+   "IST VOLLER RAUCH.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "herz": [
+    "Stabile Seitenlage und warten",
+    "112, dann fest drücken: 100–120× pro Min.",
+    "Wasser ins Gesicht, schütteln"
+   ],
+   "rauch": [
+    "Luft anhalten, schnell runterrennen",
+    "Mit dem Aufzug runter",
+    "Tür zu, Ritzen nass abdichten, 112"
+   ]
+  },
+  "hook_emoji": "🔥",
+  "world": "blender:bedroom",
+  "hook_shot": "window",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.feuerwehrverband.de/app/uploads/2020/05/DFV_vfdb_Fachempfehlung_Verhalten_Brandfall_2019b.pdf",
+   "https://www.rauchmelder-lebensretter.de/verhalten-im-brandfall/",
+   "https://www.berliner-feuerwehr.de/ihre-sicherheit/im-notfall/verhalten-im-brandfall/",
+   "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/wiederbelebung-herzdruckmassage",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/"
+  ],
+  "beats": [
+   {
+    "say": "Es ist nachts. Du riechst was Verbranntes. Du machst die Wohnungstür auf.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "w": {
+     "clock": "02:40"
+    },
+    "hot": [
+     "verbranntes."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das ganze Treppenhaus ist voller Rauch. Schwarz. Du siehst nicht mal die Treppe.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {
+     "nausea": 0
+    },
+    "boom": true,
+    "big": "RAUCH!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 14",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "rauch.",
+     "schwarz."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und schon wenige Atemzüge davon können dich bewusstlos machen.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "wenige",
+     "bewusstlos"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Luft anhalten und so schnell wie möglich runterrennen.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "rauch",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Mit dem Aufzug runterfahren.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "rauch",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Tür wieder zu, Ritzen mit nassen Tüchern abdichten, 112 und ans Fenster.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "rauch",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "rauch",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "02:41"
+    }
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil fünfzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil dreizehn: Dein Vater hatte einen Herzstillstand. Richtig war B: 112 und dann fest drücken.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "herz",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 13",
+    "hot": [
+     "b:",
+     "drücken."
+    ]
+   },
+   {
+    "say": "Mit jeder Minute ohne Hilfe sinkt seine Chance um etwa zehn Prozent. Stabile Seitenlage hilft ihm da nicht. Sein Herz muss gepumpt werden.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "big": "−10 % / MIN",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "zehn",
+     "pumpt"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Fünf bis sechs Zentimeter tief, mitten auf die Brust, hundert bis hundertzwanzig Mal pro Minute. Bis Hilfe kommt. Du kannst nichts falsch machen, außer nichts zu tun.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "big": "100–120×",
+    "big_size": 140,
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "tief,",
+     "nichts"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst machst du irgendwann nachts die Tür auf und rennst direkt in den Rauch.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "rauch."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-15-alkohol",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 15,
+  "hook": [
+   "ER IST BEWUSSTLOS.",
+   "ZU VIEL GETRUNKEN.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "rauch": [
+    "Luft anhalten, schnell runterrennen",
+    "Mit dem Aufzug runter",
+    "Tür zu, Ritzen nass abdichten, 112"
+   ],
+   "alk": [
+    "Stabile Seitenlage, 112, nicht allein lassen",
+    "Ausschlafen lassen",
+    "Kalt duschen und Kaffee"
+   ]
+  },
+  "hook_emoji": "🍾",
+  "world": "blender:bedroom",
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.spektrum.de/news/sicher-helfen-wie-hilft-man-bei-einer-alkoholvergiftung/2109156",
+   "https://viamedici.thieme.de/informieren/klinischer-alltag/krankheitsbilder/ach-lass-ihn-doch-schlafen-umgang-mit-alkoholvergifteten",
+   "https://www.aok.de/pk/magazin/koerper-psyche/stoffwechsel/alkoholvergiftung-bei-diesen-symptomen-muessen-sie-handeln/",
+   "https://www.feuerwehrverband.de/app/uploads/2020/05/DFV_vfdb_Fachempfehlung_Verhalten_Brandfall_2019b.pdf",
+   "https://www.rauchmelder-lebensretter.de/verhalten-im-brandfall/",
+   "https://www.berliner-feuerwehr.de/ihre-sicherheit/im-notfall/verhalten-im-brandfall/"
+  ],
+  "beats": [
+   {
+    "say": "Silvesterparty. Dein Kumpel hat zu viel getrunken. Jetzt liegt er im Schlafzimmer und reagiert nicht mehr.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "w": {
+     "clock": "01:23"
+    },
+    "hot": [
+     "reagiert",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er atmet. Aber er hat sich übergeben. Und er wird nicht wach.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "big": "BEWUSSTLOS",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 15",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "übergeben.",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Die anderen sagen: Lass ihn einfach schlafen.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "01:24"
+    },
+    "hot": [
+     "schlafen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Stabile Seitenlage, 112 und ihn nicht allein lassen.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "alk",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Ausschlafen lassen. Morgen ist er wieder fit.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "alk",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Kalt duschen und einen Kaffee geben.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "alk",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "alk",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "01:25"
+    }
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil sechzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil vierzehn: Das Treppenhaus war voller Rauch. Richtig war C: Tür zu, Ritzen nass abdichten, 112 und ans Fenster.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "rauch",
+    "reveal": true,
+    "correct": 2,
+    "tag": "AUFLÖSUNG TEIL 14",
+    "hot": [
+     "c:",
+     "tür"
+    ]
+   },
+   {
+    "say": "Im Rauch reichen wenige Atemzüge, und du kippst um. Und der Aufzug kann zur tödlichen Falle werden.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "big": "NIE AUFZUG",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "atemzüge,",
+     "aufzug"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Deine Wohnungstür hält den Rauch eine Weile ab. Bleib drin, mach dich am Fenster bemerkbar. Die Feuerwehr holt dich.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "drin,",
+     "fenster"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst sagt irgendwann jemand: Lass ihn einfach schlafen. Und du hörst drauf.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "schlafen."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-boeller",
+  "format": "knaller",
+  "hook": [
+   "EIN BÖLLER",
+   "NEBEN DEINEM OHR.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "window",
+  "hook_ev": {},
+  "hook_emoji": "🧨",
+  "sources": [
+   "https://www.uniklinikum-jena.de/Uniklinikum+Jena/Aktuelles/Archiv/PM_Archiv+2017/Bleibende+H%C3%B6rsch%C3%A4den+durch+Silvesterb%C3%B6ller.html",
+   "https://www.forschung-und-lehre.de/forschung/vergleichbar-mit-einer-abgefeuerten-pistole-6850",
+   "https://www.helios-gesundheit.de/standorte-angebote/ambulant/news/gifhorn-mvz-campus-gifhorn/silvesterknaller-folgen-ohr/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9815053/"
+  ],
+  "beats": [
+   {
+    "say": "Ein einziger Knall. Zwei Meter neben deinem Ohr. Und das Pfeifen geht vielleicht nie wieder weg.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "w": {
+     "clock": "00:00"
+    },
+    "hot": [
+     "einziger",
+     "nie"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Heute ist Silvester. Und ich zeig dir, was so ein Böller mit deinem Ohr macht.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Ein Böller, der direkt vor deinem Ohr explodiert, ist lauter als ein startendes Flugzeug.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "lauter",
+     "flugzeug."
+    ]
+   },
+   {
+    "say": "Messungen zeigen: Explodiert er zwei Meter neben deinem Ohr, sind das bis zu hundertsechzig Dezibel.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "boom": true,
+    "big": "160 dB",
+    "big_size": 160,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "hundertsechzig"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ärzte vergleichen das mit einem Pistolenschuss direkt am Ohr.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "pistolenschuss"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In deinem Innenohr sitzen winzige Haarzellen. Sie machen aus Schall das, was du hörst.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "haarzellen."
+    ]
+   },
+   {
+    "say": "Ab etwa hundertvierzig Dezibel kann ein einziger Knall sie schädigen. Ärzte nennen das Knalltrauma.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "big": "KNALLTRAUMA",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "einziger",
+     "knalltrauma."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Kaputte Haarzellen wachsen nicht nach. Der Hörverlust kann bleiben. Und manche hören danach für immer ein Pfeifen. Tinnitus.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "nicht",
+     "immer",
+     "tinnitus."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Also: Abstand halten. Nie einen Böller in der Hand zünden. Und Ohrstöpsel rein, die kosten fast nichts.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "abstand",
+     "ohrstöpsel"
+    ]
+   },
+   {
+    "say": "Und pfeift's nach einem Knall und hört nicht wieder auf: nicht abwarten, ab zum Arzt.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "arzt."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Böllerst du an Silvester selbst? Schreib's in die Kommentare. Und folg mir. Denn ein einziger Knall kann reichen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-kater",
+  "format": "knaller",
+  "hook": [
+   "DEIN KATER",
+   "HAT NICHTS MIT",
+   "WASSER ZU TUN."
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "table",
+  "hook_ev": {},
+  "hook_emoji": "🤕",
+  "sources": [
+   "https://deutsch.medscape.com/artikelansicht/4914389",
+   "https://www.telepolis.de/article/Mythos-Wassertrinken-Hilft-es-wirklich-gegen-den-Kater-9957727.html"
+  ],
+  "beats": [
+   {
+    "say": "Du trinkst vor dem Schlafen extra viel Wasser. Und am nächsten Morgen hast du trotzdem einen fetten Kater.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "wasser.",
+     "trotzdem"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich bei einem Kater in deinem Körper? Und was hilft wirklich?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Alkohol lässt dich mehr pinkeln. Du verlierst Wasser. Deshalb denken alle: Kater gleich zu wenig Wasser.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "pinkeln."
+    ]
+   },
+   {
+    "say": "Aber Forscher haben was gefunden: Austrocknen und Kater hängen gar nicht direkt zusammen. Das sind zwei getrennte Folgen vom Alkohol.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "gar",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Mythos eins: viel Wasser trinken. Gut für deinen Körper. Aber gegen den Kater hilft's kaum.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "big": "MYTHOS 1",
+    "big_size": 130,
+    "hot": [
+     "kaum."
+    ]
+   },
+   {
+    "say": "Mythos zwei: das Konterbier. Das kann die Beschwerden kurz überdecken. Aber dass es den Kater heilt, ist nicht belegt.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "big": "MYTHOS 2",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "konterbier.",
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Mythos drei: Elektrolyt-Pulver. Wird überall beworben. Aber Alkohol bringt deine Salze im Blut kaum durcheinander.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "big": "MYTHOS 3",
+    "big_size": 130,
+    "hot": [
+     "kaum"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Beim Kater läuft in deinem Körper eine Art Entzündung ab. Darum fühlst du dich wie krank. Kopfweh, Übelkeit, alles tut weh.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "hot": [
+     "entzündung.",
+     "krank."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und ein Wundermittel dagegen? Gibt es nicht. Das sagen Ärzte, die sich die Studien angeschaut haben.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "big": "0",
+    "big_size": 170,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "Wundermittel",
+    "hot": [
+     "nicht."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das Einzige, was sicher hilft: weniger trinken. Langweilig, ich weiß. Aber es stimmt.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "weniger"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Was ist dein Geheimtipp gegen den Kater? Schreib's in die Kommentare. Und folg mir. Denn dein Kater hat nichts mit Wasser zu tun.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]

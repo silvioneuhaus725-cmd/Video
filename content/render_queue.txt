@@ -5,3 +5,8 @@ knaller-30tage-zucker
 ueberleben-12-krampfanfall
 knaller-schimmel
 knaller-handy-bett
+ueberleben-13-herzstillstand
+ueberleben-14-rauch
+knaller-boeller
+ueberleben-15-alkohol
+knaller-kater
