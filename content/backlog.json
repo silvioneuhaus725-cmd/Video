@@ -453,9 +453,10 @@
       "cta_question": "Wie viele Energydrinks hast du schon mal an einem Tag getrunken? Ehrlich!",
       "world": "bedroom",
       "score": 7,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-12",
-      "notes": "Nicht 'Energydrinks töten' sagen. Score gesenkt: zu nah am Kaffee-Video (17.12.), frühestens Januar."
+      "notes": "Nicht 'Energydrinks töten' sagen. Score gesenkt: zu nah am Kaffee-Video (17.12.), frühestens Januar.",
+      "story_id": "knaller-energydrink"
     },
     {
       "id": "ueberleben-eis",
@@ -748,6 +749,102 @@
       "notes": "Nicht '30 Tage ohne Handy' – belegt sind 2 Wochen ohne mobiles Internet. Nur 25,5 % hielten die Sperre voll durch, US/Kanada, Erwartungseffekte möglich. Antidepressiva-Vergleich weglassen. Bitkom = Branchenverband, Umfrage.",
       "story_id": "knaller-14tage-handy",
       "notiz_render": "16.12. gerendert+geprüft (76.4 s, -14.1 LUFS, 93 %), wartet auf Termin (Metricool-Limit)"
+    },
+    {
+      "id": "ueberleben-herzstillstand",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-13-herzstillstand",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-rauch",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-14-rauch",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-alkohol",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-15-alkohol",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-nuss",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-16-nuss",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-schlaganfall",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-17-schlaganfall",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-unterzucker",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-18-unterzucker",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-blutung",
+      "format": "ueberleben",
+      "status": "in_produktion",
+      "story_id": "ueberleben-19-blutung",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "knaller-boeller",
+      "format": "knaller",
+      "status": "in_produktion",
+      "story_id": "knaller-boeller",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "knaller-kater",
+      "format": "knaller",
+      "status": "in_produktion",
+      "story_id": "knaller-kater",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "knaller-30tage-alkohol",
+      "format": "knaller",
+      "status": "in_produktion",
+      "story_id": "knaller-30tage-alkohol",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "knaller-30tage-kaltduschen",
+      "format": "knaller",
+      "status": "in_produktion",
+      "story_id": "knaller-30tage-kaltduschen",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "knaller-lueften",
+      "format": "knaller",
+      "status": "in_produktion",
+      "story_id": "knaller-lueften",
+      "added": "2026-12-17",
+      "notes": "Monatsproduktion; Quellen in stories.json"
     }
   ]
 }

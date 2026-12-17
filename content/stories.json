@@ -8033,5 +8033,1478 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ueberleben-16-nuss",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 16,
+  "hook": [
+   "EIN BISSEN.",
+   "ER KRIEGT KEINE LUFT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "alk": [
+    "Stabile Seitenlage, 112, nicht allein lassen",
+    "Ausschlafen lassen",
+    "Kalt duschen und Kaffee"
+   ],
+   "nuss": [
+    "Flach hinlegen, Beine hoch",
+    "Kühlen, Allergietablette, abwarten",
+    "112, sein Adrenalin-Pen, aufrecht sitzen"
+   ]
+  },
+  "hook_emoji": "🥜",
+  "world": "blender:kitchen",
+  "hook_shot": "table",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.allergieinformationsdienst.de/krankheitsbilder/anaphylaxie/behandlung",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8560215/",
+   "https://www.barmer.de/gesundheit-verstehen/koerper/allergie/anaphylaktischer-schock-1057084",
+   "https://www.spektrum.de/news/sicher-helfen-wie-hilft-man-bei-einer-alkoholvergiftung/2109156",
+   "https://viamedici.thieme.de/informieren/klinischer-alltag/krankheitsbilder/ach-lass-ihn-doch-schlafen-umgang-mit-alkoholvergifteten",
+   "https://www.aok.de/pk/magazin/koerper-psyche/stoffwechsel/alkoholvergiftung-bei-diesen-symptomen-muessen-sie-handeln/"
+  ],
+  "beats": [
+   {
+    "say": "Ihr esst zusammen. Dein Freund beißt in einen Keks. Da waren Nüsse drin. Und er ist allergisch.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "nüsse",
+     "allergisch."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sein Gesicht schwillt an. Seine Stimme wird heiser. Er kriegt immer schlechter Luft.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "boom": true,
+    "big": "SCHOCK!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 16",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "schwillt",
+     "luft."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In seiner Jackentasche steckt ein Notfallset.",
+    "scene": "danger",
+    "shot": "door",
+    "ev": {},
+    "hot": [
+     "notfallset."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Flach hinlegen und die Beine hoch.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "nuss",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Kühlen, Allergietablette und abwarten.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "nuss",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Sofort 112, seinen Adrenalin-Pen benutzen, und weil er schlecht Luft kriegt: aufrecht hinsetzen.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "cards": "nuss",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "nuss",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil siebzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil fünfzehn: Dein Kumpel war nach zu viel Alkohol bewusstlos. Richtig war A: stabile Seitenlage, 112, und ihn nicht allein lassen.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "alk",
+    "reveal": true,
+    "correct": 0,
+    "tag": "AUFLÖSUNG TEIL 15",
+    "hot": [
+     "a:",
+     "seitenlage,"
+    ]
+   },
+   {
+    "say": "Ausschlafen lassen kann tödlich sein. Die Atmung kann aussetzen, und er kann an seinem Erbrochenen ersticken.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "big": "NIE ALLEIN",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "tödlich",
+     "ersticken."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Kaffee und kalte Dusche machen ihn nicht nüchtern. Seitenlage, Notruf, dabei bleiben, bis Hilfe da ist.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "seitenlage,",
+     "dabei"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst sitzt du irgendwann neben jemandem, der keine Luft mehr kriegt, und wartest einfach ab.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "ab."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-17-schlaganfall",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 17,
+  "hook": [
+   "SEIN MUNDWINKEL",
+   "HÄNGT PLÖTZLICH.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "nuss": [
+    "Flach hinlegen, Beine hoch",
+    "Kühlen, Allergietablette, abwarten",
+    "112, sein Adrenalin-Pen, aufrecht sitzen"
+   ],
+   "fast": [
+    "Hinlegen, ausruhen, morgen zum Arzt",
+    "Lächeln, Arme hoch, Satz sagen → 112",
+    "Kopfschmerztablette und Wasser"
+   ]
+  },
+  "hook_emoji": "🧠",
+  "world": "blender:bedroom",
+  "hook_shot": "desk",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test",
+   "https://www.allergieinformationsdienst.de/krankheitsbilder/anaphylaxie/behandlung",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8560215/",
+   "https://www.barmer.de/gesundheit-verstehen/koerper/allergie/anaphylaktischer-schock-1057084"
+  ],
+  "beats": [
+   {
+    "say": "Dein Opa sitzt neben dir. Mitten im Satz redet er plötzlich komisch. Verwaschen.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "komisch.",
+     "verwaschen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sein Mundwinkel hängt. Und sein Arm fühlt sich taub an, sagt er.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "big": "ALARM!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 17",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "hängt.",
+     "taub"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er sagt: Geht schon wieder. Ich leg mich kurz hin.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "kurz"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Hinlegen, ausruhen und morgen zum Arzt.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "fast",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Lächeln lassen, beide Arme hoch, einen Satz nachsprechen lassen. Und bei einem Zeichen sofort 112.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "fast",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Eine Kopfschmerztablette und ein Glas Wasser.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "cards": "fast",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "fast",
+    "shot": "clock",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil achtzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil sechzehn: Dein Freund hatte einen allergischen Schock nach Nüssen. Richtig war C: 112, sein Adrenalin-Pen und aufrecht hinsetzen.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "nuss",
+    "reveal": true,
+    "correct": 2,
+    "tag": "AUFLÖSUNG TEIL 16",
+    "hot": [
+     "c:",
+     "adrenalin"
+    ]
+   },
+   {
+    "say": "Adrenalin ist das Wichtigste. Den Pen außen an den Oberschenkel, das geht sogar durch die Hose. Eine Tablette wirkt viel zu langsam.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "big": "ADRENALIN",
+    "big_size": 120,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "oberschenkel,",
+     "langsam."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Kriegt er schlecht Luft: aufrecht sitzen lassen. Und beim Notruf sagen: schwere allergische Reaktion.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "aufrecht",
+     "allergische"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst sagt irgendwann jemand neben dir: Ich leg mich kurz hin. Und du lässt ihn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "kurz"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-18-unterzucker",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 18,
+  "hook": [
+   "ER ZITTERT.",
+   "ER SCHWITZT. ER IST VERWIRRT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "fast": [
+    "Hinlegen, ausruhen, morgen zum Arzt",
+    "Lächeln, Arme hoch, Satz sagen → 112",
+    "Kopfschmerztablette und Wasser"
+   ],
+   "zucker": [
+    "Traubenzucker oder Saft geben",
+    "Insulin spritzen",
+    "Hinlegen und schlafen lassen"
+   ]
+  },
+  "hook_emoji": "🍬",
+  "world": "blender:kitchen",
+  "hook_shot": "guy",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/unterzuckerung/",
+   "https://www.diabinfo.de/leben/behandlung/unterzuckerung.html",
+   "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-unterzuckerung.html",
+   "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test"
+  ],
+  "beats": [
+   {
+    "say": "Dein Mitbewohner hat Diabetes. Heute hat er kaum was gegessen.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "diabetes."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Jetzt zittert er, schwitzt, ist kreidebleich. Und er redet wirres Zeug.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "boom": true,
+    "big": "UNTERZUCKER",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 18",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "zittert,",
+     "wirres"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Aber er ist noch wach und kann schlucken.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "wach"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Seinem Gehirn fehlt gerade Zucker. Wird's schlimmer, kann er bewusstlos werden. Oder krampfen.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "bewusstlos"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Traubenzucker oder ein Glas Saft geben.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "zucker",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Ihm sein Insulin spritzen.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "zucker",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Hinlegen und schlafen lassen.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "cards": "zucker",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "zucker",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil neunzehn.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil siebzehn: Dein Opa hatte die Zeichen eines Schlaganfalls. Richtig war B: der Schnelltest und sofort 112.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "fast",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 17",
+    "hot": [
+     "b:",
+     "112."
+    ]
+   },
+   {
+    "say": "Gesicht, Arme, Sprache, Zeit. Hängt ein Mundwinkel, sinkt ein Arm, klingt die Sprache komisch: nicht abwarten.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "big": "F·A·S·T",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "nicht",
+     "abwarten."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Auch wenn's wieder besser wird: 112. Bei einem Schlaganfall zählt jede Minute.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112.",
+     "minute."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst zittert irgendwann jemand neben dir, und du lässt ihn einfach schlafen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "schlafen."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-19-blutung",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 19,
+  "hook": [
+   "DAS MESSER RUTSCHT AB.",
+   "ES BLUTET STARK.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "zucker": [
+    "Traubenzucker oder Saft geben",
+    "Insulin spritzen",
+    "Hinlegen und schlafen lassen"
+   ],
+   "blut": [
+    "Arm hochhalten und warten",
+    "Wunde mit Wasser ausspülen",
+    "Tuch drauf, fest drücken, 112"
+   ]
+  },
+  "hook_emoji": "🩸",
+  "world": "blender:kitchen",
+  "hook_shot": "table",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/blutungen/",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/unterzuckerung/",
+   "https://www.diabinfo.de/leben/behandlung/unterzuckerung.html",
+   "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-unterzuckerung.html"
+  ],
+  "beats": [
+   {
+    "say": "Du schneidest Gemüse. Das Messer rutscht ab. Tief in die Hand.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "tief"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das Blut läuft. Viel. Es tropft schon auf den Boden.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "boom": true,
+    "big": "BLUT!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "TEIL 19",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "viel.",
+     "boden."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und es hört nicht auf.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "hot": [
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jede starke Blutung kann dich in einen Schock bringen. Du wirst blass, kalt, dir wird schwindelig.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "schock"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Arm hochhalten und warten, bis es aufhört.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "blut",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Erst mal unter fließendem Wasser auswaschen.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "cards": "blut",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Ein sauberes Tuch drauf, fest drücken, und bei starker Blutung 112.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "blut",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "blut",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil zwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil achtzehn: Dein Mitbewohner war unterzuckert. Richtig war A: Traubenzucker oder Saft.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "zucker",
+    "reveal": true,
+    "correct": 0,
+    "tag": "AUFLÖSUNG TEIL 18",
+    "hot": [
+     "a:",
+     "traubenzucker"
+    ]
+   },
+   {
+    "say": "Insulin senkt den Zucker noch weiter. Das wäre das Schlimmste, was du tun kannst.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "big": "KEIN INSULIN",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "schlimmste"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und wird er bewusstlos: nichts mehr in den Mund. Stabile Seitenlage und 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "nichts",
+     "112."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst rutscht dir irgendwann das Messer ab, und du stehst nur da und schaust zu.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg",
+     "zu."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-30tage-alkohol",
+  "format": "knaller",
+  "hook": [
+   "30 TAGE",
+   "KEIN ALKOHOL.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "calendar",
+  "hook_ev": {},
+  "hook_w": {
+   "cal": "TAG 1"
+  },
+  "hook_emoji": "🍺",
+  "sources": [
+   "https://www.helios-gesundheit.de/standorte-angebote/ambulant/news/wipperfuerth-mvz-wipperfuerth/dry-january/",
+   "https://www.aponet.de/artikel/dry-january-wirkt-weniger-alkohol-verbessert-schlaf-gewicht-und-blutdruck-32605",
+   "https://doi.org/10.1093/alcalc/agaf057"
+  ],
+  "beats": [
+   {
+    "say": "Du trinkst einen Monat lang keinen Tropfen Alkohol. Und nach vier Wochen ist dein Blutdruck messbar runter.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "hot": [
+     "keinen",
+     "blutdruck"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Heute fängt der Dry January an. Ich zeig dir, was in den dreißig Tagen passiert.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Tag eins. Vielleicht denkst du: Ein Glas am Abend hilft mir beim Einschlafen. Stimmt sogar. Erst mal.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "big": "TAG 1",
+    "big_size": 150,
+    "w": {
+     "cal": "TAG 1"
+    },
+    "hot": [
+     "einschlafen."
+    ]
+   },
+   {
+    "say": "Aber Alkohol klaut dir den Tiefschlaf. Du wachst nachts öfter auf, oft so um drei oder vier Uhr. Und morgens bist du wie gerädert.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "03:58"
+    },
+    "hot": [
+     "tiefschlaf.",
+     "gerädert."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und solange Alkohol in deinem Blut ist, verbrennt dein Körper kaum Fett.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "kaum"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag vierzehn. Nach zwei bis drei Wochen schlafen viele ruhiger. Sind morgens wacher. Und haben abends weniger Heißhunger.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "w": {
+     "cal": "TAG 14"
+    },
+    "big": "TAG 14",
+    "big_size": 150,
+    "hot": [
+     "ruhiger.",
+     "wacher."
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag dreißig. In einer britischen Studie waren nach einem Monat Blutdruck und Zuckerstoffwechsel messbar besser. Viele hatten ein bis zwei Kilo verloren.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 30"
+    },
+    "boom": true,
+    "big": "TAG 30",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "WAHR",
+    "hot": [
+     "messbar",
+     "kilo"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Auch die Leberwerte sind danach oft deutlich besser. Und bei vielen geht sogar das Leberfett zurück.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "leber"
+    ]
+   },
+   {
+    "say": "Bei einer Umfrage schliefen über siebzig Prozent besser. Und rund zwei Drittel hatten mehr Energie.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 30"
+    },
+    "big": "70 %",
+    "big_size": 150,
+    "sub": "schlafen besser",
+    "hot": [
+     "siebzig"
+    ]
+   },
+   {
+    "say": "Und das Beste: Viele trinken auch sechs Monate später noch weniger als vorher.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "sechs"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Machst du beim Dry January mit? Schreib's in die Kommentare. Und folg mir. Denn nach vier Wochen ist dein Blutdruck messbar runter.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-30tage-kaltduschen",
+  "format": "knaller",
+  "hook": [
+   "30 TAGE",
+   "KALT DUSCHEN.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "calendar",
+  "hook_ev": {},
+  "hook_w": {
+   "cal": "TAG 1"
+  },
+  "hook_emoji": "🥶",
+  "sources": [
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0161749",
+   "https://doi.org/10.1371/journal.pone.0317615"
+  ],
+  "beats": [
+   {
+    "say": "Du drehst jeden Morgen am Ende der Dusche auf eiskalt. Dreißig Tage lang. Und du fehlst fast ein Drittel weniger bei der Arbeit.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "hot": [
+     "eiskalt.",
+     "drittel"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Das ist kein Influencer-Märchen. Forscher haben's mit über dreitausend Leuten getestet.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Holland, Winter. Die Leute duschen erst warm wie immer. Und dann am Ende dreißig, sechzig oder neunzig Sekunden kalt.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "big": "3.018",
+    "big_size": 150,
+    "sub": "Leute in der Studie",
+    "hot": [
+     "kalt."
+    ]
+   },
+   {
+    "say": "Tag eins. Dein Körper schreit. Dein Atem stockt. Du willst sofort wieder auf warm drehen.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 1"
+    },
+    "big": "TAG 1",
+    "big_size": 150,
+    "hot": [
+     "schreit."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag zehn. Und trotzdem: Fast vier von fünf haben die dreißig Tage durchgezogen.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 10"
+    },
+    "big": "79 %",
+    "big_size": 150,
+    "sub": "haben durchgehalten",
+    "hot": [
+     "vier"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Tag dreißig. Die Kaltduscher hatten neunundzwanzig Prozent weniger Krankmeldungen bei der Arbeit als die anderen.",
+    "scene": "danger",
+    "shot": "calendar",
+    "ev": {},
+    "w": {
+     "cal": "TAG 30"
+    },
+    "boom": true,
+    "big": "−29 %",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "sub": "Krankmeldungen",
+    "tag": "WAHR",
+    "hot": [
+     "neunundzwanzig"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und das Verrückte: Dreißig Sekunden haben genauso viel gebracht wie neunzig.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "hot": [
+     "dreißig",
+     "neunzig."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Aber Achtung, hier muss ich ehrlich sein: Krank wurden sie genauso oft. Sie haben sich nur seltener deswegen krankgemeldet.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "tag": "ABER",
+    "hot": [
+     "genauso",
+     "seltener"
+    ]
+   },
+   {
+    "say": "Also kein Wundermittel gegen Erkältung. Aber offenbar ein ziemlich guter Wachmacher.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "wachmacher."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Würdest du dreißig Tage kalt duschen? Schreib's in die Kommentare. Und folg mir. Denn dreißig Sekunden reichen schon.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-lueften",
+  "format": "knaller",
+  "hook": [
+   "DU SCHLÄFST",
+   "MIT GESCHLOSSENEM FENSTER?",
+   "Das passiert mit der Luft."
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "window",
+  "hook_ev": {},
+  "hook_emoji": "🪟",
+  "sources": [
+   "https://www.umweltbundesamt.de/system/files/medien/pdfs/kohlendioxid_2008.pdf",
+   "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/wie-luefte-ich-richtig-tipps-tricks-zur"
+  ],
+  "beats": [
+   {
+    "say": "Du machst im Winter das Fenster zu und schläfst. Und am Morgen ist die Luft in deinem Zimmer bis zu zehnmal so verbraucht wie draußen.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "w": {
+     "clock": "06:30"
+    },
+    "hot": [
+     "zehnmal"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich nachts in deinem Schlafzimmer?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Du atmest aus. Die ganze Nacht. Und mit jedem Atemzug kommt Kohlendioxid in die Luft.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "w": {
+     "clock": "23:10"
+    },
+    "hot": [
+     "kohlendioxid"
+    ]
+   },
+   {
+    "say": "Draußen sind das etwa vierhundert Teilchen pro Million. Forscher messen das in ppm.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "big": "400 ppm",
+    "big_size": 130,
+    "sub": "draußen",
+    "hot": [
+     "vierhundert"
+    ]
+   },
+   {
+    "say": "Das Umweltbundesamt sagt: Unter tausend ist alles okay. Ab zweitausend ist die Luft nicht mehr akzeptabel.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "1.000 / 2.000",
+    "big_size": 120,
+    "hot": [
+     "tausend.",
+     "zweitausend"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In echten Schlafzimmern wurden nachts bis zu viertausenddreihundert gemessen. Mehr als das Doppelte vom Grenzwert.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "04:12"
+    },
+    "boom": true,
+    "big": "4.300 ppm",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "viertausenddreihundert"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In Untersuchungen klagten Leute bei solcher Luft über Kopfweh, Müdigkeit und Schwindel.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "kopfweh,",
+     "müdigkeit"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das ist nicht giftig wie Kohlenmonoxid. Aber vielleicht der Grund, warum du morgens wie erschlagen bist.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "erschlagen"
+    ]
+   },
+   {
+    "say": "Der Trick: Stoßlüften. Vor dem Schlafen und nach dem Aufstehen das Fenster ein paar Minuten weit auf. Nicht dauernd kippen.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {
+     "day": 0
+    },
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "stoßlüften."
+    ]
+   },
+   {
+    "say": "Und jetzt du: Schläfst du mit offenem oder geschlossenem Fenster? Schreib's in die Kommentare. Und folg mir. Denn deine Luft ist morgens bis zu zehnmal so verbraucht.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-energydrink",
+  "format": "knaller",
+  "hook": [
+   "3 DOSEN",
+   "ENERGYDRINK.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "desk",
+  "hook_ev": {},
+  "hook_emoji": "⚡",
+  "sources": [
+   "https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-koffein-und-koffeinhaltigen-lebensmitteln-einschliesslich-energy-drinks/"
+  ],
+  "beats": [
+   {
+    "say": "Du kippst drei Dosen Energydrink hintereinander. Fürs Zocken, fürs Lernen. Und dein Herz fängt an zu rasen.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "w": {
+     "clock": "01:40"
+    },
+    "hot": [
+     "drei",
+     "rasen."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich mit dir, wenn du zu viel Energydrink trinkst?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Eine normale Dose hat etwa achtzig Milligramm Koffein. So viel wie ein Espresso.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "80 mg",
+    "big_size": 150,
+    "sub": "Koffein pro Dose",
+    "hot": [
+     "achtzig"
+    ]
+   },
+   {
+    "say": "Für gesunde Erwachsene gelten zweihundert Milligramm auf einmal als unbedenklich. Drei Dosen schnell hintereinander sind zweihundertvierzig.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "big": "240 mg",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "zweihundertvierzig."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Bist du jünger, liegt deine Grenze noch tiefer. Bei fünfzig Kilo sind's hundertfünfzig Milligramm. Das sind keine zwei Dosen.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "keine",
+     "zwei"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und dazu kommt Zucker. Eine Dose hat im Schnitt so viel wie acht Zuckerwürfel.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "8",
+    "big_size": 170,
+    "sub": "Zuckerwürfel pro Dose",
+    "hot": [
+     "acht"
+    ]
+   },
+   {
+    "say": "Zu viel Koffein macht dich nervös und zittrig. Du schwitzt, kannst nicht schlafen. Und dein Herz rast.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "03:20"
+    },
+    "hot": [
+     "nervös",
+     "herz"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "krass."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In einer Studie vom Bundesinstitut hatte fast die Hälfte der Jugendlichen, die viel davon trinken, schon Herzklopfen, Kopfweh oder Druck auf der Brust.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "big": "FAST 50 %",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "hälfte",
+     "brust."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und zusammen mit viel Alkohol oder hartem Sport wurden sogar Herzrhythmusstörungen beschrieben.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "herzrhythmusstörungen"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Also: Eine Dose ist kein Drama. Aber nicht mehrere hintereinander. Und nie mit Alkohol mischen.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "nie"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viele Dosen hast du schon mal an einem Tag getrunken? Schreib's in die Kommentare. Und folg mir. Bevor dein Herz anfängt zu rasen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]

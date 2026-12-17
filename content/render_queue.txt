@@ -10,3 +10,11 @@ ueberleben-14-rauch
 knaller-boeller
 ueberleben-15-alkohol
 knaller-kater
+ueberleben-16-nuss
+knaller-30tage-alkohol
+ueberleben-17-schlaganfall
+knaller-energydrink
+ueberleben-18-unterzucker
+knaller-30tage-kaltduschen
+ueberleben-19-blutung
+knaller-lueften
