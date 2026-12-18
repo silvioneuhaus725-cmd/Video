@@ -9506,5 +9506,1804 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ueberleben-20-auge",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 20,
+  "hook": [
+   "REINIGER",
+   "IN DEINEM AUGE.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "blut": [
+    "Arm hochhalten und warten",
+    "Wunde mit Wasser ausspülen",
+    "Tuch drauf, fest drücken, 112"
+   ],
+   "auge": [
+    "Kurz ausspülen, dann abwarten",
+    "10–15 Minuten mit Wasser spülen",
+    "Tuch drauf, Auge zu"
+   ]
+  },
+  "hook_emoji": "👁️",
+  "world": "blender:kitchen",
+  "hook_shot": "stove",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://gesund.bund.de/erste-hilfe-bei-vergiftungen",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/veraetzungen/",
+   "https://www.augeninfo.de/offen/pressetext_aad.php?meldung=255",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/blutungen/"
+  ],
+  "beats": [
+   {
+    "say": "Du sprühst den Backofen mit Reiniger ein. Der Sprühkopf spritzt zurück. Mitten in dein Auge.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "hot": [
+     "auge."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Es brennt wie Feuer. Du kneifst das Auge zu und siehst nichts mehr.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 20",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "feuer."
+    ],
+    "big": "AUGE!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Backofenreiniger ist oft eine Lauge. Und Laugen dringen schnell ins Gewebe ein, bis ins Augeninnere.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "lauge."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Augenärzte warnen: Verätzungen können dich blind machen.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "hot": [
+     "blind"
+    ],
+    "big": "BLIND?",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Kurz mit Wasser ausspülen und dann abwarten.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "auge",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Zehn bis fünfzehn Minuten unter fließendem Wasser spülen.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "cards": "auge",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Ein Tuch drauf und das Auge geschlossen halten.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "auge",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "auge",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil einundzwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil neunzehn: das Messer in der Hand. Richtig war C: ein sauberes Tuch drauf, fest drücken, und bei starker Blutung 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "blut",
+    "reveal": true,
+    "correct": 2,
+    "tag": "AUFLÖSUNG TEIL 19"
+   },
+   {
+    "say": "Druck ist das, was die Blutung stoppt. Nur hochhalten und warten kostet dich Zeit.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "druck"
+    ],
+    "big": "DRÜCKEN",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und Auswaschen kommt später. Erst muss die Blutung stehen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "später."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst spritzt dir irgendwann Reiniger ins Auge, und du spülst nur zwei Sekunden.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-niesen",
+  "format": "knaller",
+  "hook": [
+   "NIESEN UNTERDRÜCKT.",
+   "HALS GERISSEN.",
+   "Das ist wirklich passiert."
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "guy",
+  "hook_ev": {},
+  "hook_emoji": "🤧",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10693861/",
+   "https://pubmed.ncbi.nlm.nih.gov/38050389/",
+   "https://doi.org/10.1371/journal.pone.0059970",
+   "https://www.infektionsschutz.de/hygienetipps/hygiene-beim-husten-und-niesen/"
+  ],
+  "beats": [
+   {
+    "say": "Du musst niesen. Aber gerade passt es nicht. Also hältst du dir die Nase zu und machst den Mund zu.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "nase"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert eigentlich, wenn du ein Niesen unterdrückst?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Beim normalen Niesen liegt der Druck in deinen Atemwegen bei ein bis zwei Kilopascal. Das ist nicht viel.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "1–2 kPa",
+    "big_size": 130
+   },
+   {
+    "say": "Hältst du Nase und Mund zu, kann er bis aufs Zwanzigfache steigen. Und die Luft muss irgendwo hin.",
+    "scene": "danger",
+    "shot": "hood",
+    "ev": {},
+    "hot": [
+     "zwanzigfache"
+    ],
+    "big": "BIS 20×",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "krass."
+    ],
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Ein vierunddreißigjähriger Mann hat genau das gemacht. Er spürte ein Ploppen im Hals. Dann schwoll alles an.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "boom": true,
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "ploppen"
+    ],
+    "big": "RISS!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Im CT sahen die Ärzte einen Riss im Rachen. Und Luft im Gewebe, vom Schädel bis runter in den Brustkorb.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "riss"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er bekam eine Magensonde und Antibiotika. Erst nach sieben Tagen war das Loch wieder zu.",
+    "scene": "room",
+    "shot": "door",
+    "ev": {},
+    "big": "7 TAGE",
+    "big_size": 130
+   },
+   {
+    "say": "Und 2023 riss sich ein anderer Mann so sogar ein Loch in die Luftröhre.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "luftröhre."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Übrigens: Du denkst, Niesen ist superschnell? Gemessen wurden höchstens etwa sechzehn Stundenkilometer.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "big": "16 km/h",
+    "big_size": 130
+   },
+   {
+    "say": "Also: Lass es raus. In die Armbeuge, nicht in die Hand. Aber nie mit zugehaltener Nase.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "armbeuge,"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Hältst du dir beim Niesen die Nase zu? Schreib's in die Kommentare. Und folg mir. Denn ein Niesen hat schon einen Hals zerrissen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-21-verschluckt",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 21,
+  "hook": [
+   "ABFLUSSREINIGER",
+   "GETRUNKEN.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "auge": [
+    "Kurz ausspülen, dann abwarten",
+    "10–15 Minuten mit Wasser spülen",
+    "Tuch drauf, Auge zu"
+   ],
+   "gift": [
+    "Giftnotruf oder 112, Packung holen",
+    "Finger in den Hals",
+    "Schnell Milch trinken lassen"
+   ]
+  },
+  "hook_emoji": "☠️",
+  "world": "blender:kitchen",
+  "hook_shot": "shelf",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://gesund.bund.de/erste-hilfe-bei-vergiftungen",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/veraetzungen/",
+   "https://www.bfr.bund.de/presseinformation/kinder-vor-vergiftungen-schuetzen-2/"
+  ],
+  "beats": [
+   {
+    "say": "Du drehst dich nur kurz um. Dein kleiner Bruder hat die Flasche unter der Spüle aufgemacht. Abflussreiniger.",
+    "scene": "danger",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "abflussreiniger."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er weint. Er hat Reste am Mund. Er hat davon getrunken.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 21",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "getrunken."
+    ],
+    "big": "GIFT!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Abflussreiniger ist ätzend. Er kann Mund und Speiseröhre verätzen.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "hot": [
+     "ätzend."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und du musst jetzt sofort entscheiden.",
+    "scene": "danger",
+    "shot": "run",
+    "ev": {},
+    "hot": [
+     "sofort"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Sofort Giftnotruf oder 112 anrufen und die Packung holen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "gift",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Finger in den Hals, damit er alles ausspuckt.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "cards": "gift",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Schnell ein Glas Milch, das hilft doch.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "cards": "gift",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "gift",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil zweiundzwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil zwanzig: Reiniger im Auge. Richtig war B: zehn bis fünfzehn Minuten unter fließendem Wasser spülen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "auge",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 20"
+   },
+   {
+    "say": "Dreh den Kopf so, dass das verletzte Auge unten liegt. Dann läuft nichts ins gesunde Auge.",
+    "scene": "room",
+    "shot": "stove",
+    "ev": {},
+    "hot": [
+     "unten"
+    ]
+   },
+   {
+    "say": "Kurz ausspülen reicht nicht. Und Tuch drauf ohne Spülen lässt den Reiniger einfach drin.",
+    "scene": "danger",
+    "shot": "stove",
+    "ev": {},
+    "hot": [
+     "drin."
+    ],
+    "big": "SPÜLEN!",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Erst nach dem Spülen ein sauberer Verband und dann 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst greifst du irgendwann zur Milch, und machst alles nur schlimmer.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-wattestaebchen",
+  "format": "knaller",
+  "hook": [
+   "WATTESTÄBCHEN",
+   "IM OHR?",
+   "HNO-Ärzte sagen: Finger weg."
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "desk",
+  "hook_ev": {},
+  "hook_emoji": "👂",
+  "sources": [
+   "https://www.hno-aerzte-im-netz.de/unsere-sinne/hno-hygiene/tipps-zur-richtigen-ohrenpflege.html",
+   "https://pubmed.ncbi.nlm.nih.gov/28473166/"
+  ],
+  "beats": [
+   {
+    "say": "Du kommst aus der Dusche und putzt dir die Ohren mit einem Wattestäbchen. Fühlt sich sauber an. Ist es aber nicht.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "nicht."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert da eigentlich in deinem Ohr?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Dein Ohr putzt sich selbst. Rund um die Uhr. Feine Härchen schieben Schmalz, Hautschuppen und Staub nach außen.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "selbst."
+    ]
+   },
+   {
+    "say": "Und Ohrenschmalz ist kein Dreck. Es fettet die Haut im Ohr und hilft, Keime abzuwehren.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "KEIN DRECK",
+    "big_size": 120
+   },
+   {
+    "say": "Mit dem Stäbchen schiebst du das Schmalz oft tiefer. Bis vors Trommelfell. Dort kann es eintrocknen, zu einem harten Pfropf.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "trommelfell.",
+     "pfropf."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "krass."
+    ],
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "In den USA kamen in einundzwanzig Jahren über zweihundertsechzigtausend Kinder mit Wattestäbchen-Verletzungen am Ohr in die Notaufnahme.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "notaufnahme."
+    ],
+    "big": "263.000",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Bei jedem vierten war ein Loch im Trommelfell.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "loch"
+    ],
+    "big": "1 VON 4",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und in drei von vier Fällen hatten die Kinder das Stäbchen selbst in der Hand.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "selbst"
+    ]
+   },
+   {
+    "say": "Also: Nur außen sauber machen. Und wenn es im Ohr drückt, geh zum HNO-Arzt.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "außen"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wattestäbchen, ja oder nein? Sei ehrlich. Schreib's in die Kommentare. Und folg mir. Denn dein Ohr putzt sich eigentlich ganz allein.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-22-asthma",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 22,
+  "hook": [
+   "DEIN KUMPEL",
+   "KRIEGT KEINE LUFT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "gift": [
+    "Giftnotruf oder 112, Packung holen",
+    "Finger in den Hals",
+    "Schnell Milch trinken lassen"
+   ],
+   "asthma": [
+    "Flach hinlegen lassen",
+    "Beruhigungstablette geben",
+    "Aufrecht sitzen, Spray, 112"
+   ]
+  },
+  "hook_emoji": "😮‍💨",
+  "world": "blender:bedroom",
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://gesund.bund.de/erste-hilfe-bei-vergiftungen",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/veraetzungen/",
+   "https://www.bfr.bund.de/presseinformation/kinder-vor-vergiftungen-schuetzen-2/",
+   "https://acht.johanniter.de/erste-hilfe/erste-hilfe-tipps-asthmaanfall/",
+   "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html",
+   "https://www.atemwegsliga.de/informationsmaterial-asthma.html"
+  ],
+  "beats": [
+   {
+    "say": "Ihr zockt bei dir im Zimmer. Plötzlich pfeift dein Kumpel beim Atmen. Er ringt nach Luft.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "luft."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er kann kaum noch sprechen. Seine Lippen werden blau.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 22",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "blau."
+    ],
+    "big": "KEINE LUFT!",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Sein Asthmaspray liegt auf dem Schreibtisch. Und ein Asthmaanfall ist immer ein Notfall.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "notfall."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Flach auf den Rücken legen, damit er sich ausruht.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "asthma",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Eine Beruhigungstablette, damit er runterkommt.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "asthma",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Aufrecht hinsetzen, sein Spray geben und 112 rufen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "asthma",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "asthma",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil dreiundzwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil einundzwanzig: Abflussreiniger getrunken. Richtig war A: Giftnotruf oder 112, und die Packung holen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "gift",
+    "reveal": true,
+    "correct": 0,
+    "tag": "AUFLÖSUNG TEIL 21"
+   },
+   {
+    "say": "Finger in den Hals? Nein. Erbrechen verätzt Mund und Speiseröhre ein zweites Mal.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "zweites"
+    ],
+    "big": "NICHT ERBRECHEN",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und Milch ist ein Mythos. Das Bundesinstitut für Risikobewertung warnt davor.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "mythos."
+    ],
+    "big": "MILCH = MYTHOS",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Beim Giftnotruf fragen sie: wer, was, wie viel und wann. Deshalb die Packung holen.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "packung"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst kriegt dein Kumpel irgendwann keine Luft mehr, und du weißt nicht, was du tun sollst.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-24h-wach",
+  "format": "knaller",
+  "hook": [
+   "24 STUNDEN WACH.",
+   "WIE 1 PROMILLE.",
+   "Was passiert?"
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "clock",
+  "hook_ev": {},
+  "hook_emoji": "🥱",
+  "sources": [
+   "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html",
+   "https://www.gesetze-im-internet.de/stvg/__24a.html",
+   "https://pubmed.ncbi.nlm.nih.gov/10984335/",
+   "https://newsarchive.berkeley.edu/news/media/releases/2007/10/22_sleeploss.shtml",
+   "https://pubmed.ncbi.nlm.nih.gov/29632177/"
+  ],
+  "beats": [
+   {
+    "say": "Du stehst um sieben auf. Und gehst einfach nicht mehr schlafen. Lernen, zocken, Party.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "07:00"
+    },
+    "hot": [
+     "nicht"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Was passiert mit dir, wenn du vierundzwanzig Stunden wach bist?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Nach siebzehn Stunden wach reagiert dein Gehirn ungefähr wie mit null Komma fünf Promille. Sagt die US-Arbeitsschutzbehörde.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "00:00"
+    },
+    "hot": [
+     "promille."
+    ],
+    "big": "0,5 ‰",
+    "big_size": 140
+   },
+   {
+    "say": "Und null Komma fünf Promille ist in Deutschland schon die Grenze fürs Autofahren. Bis zu dreitausend Euro Bußgeld.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "w": {
+     "clock": "00:30"
+    },
+    "hot": [
+     "grenze"
+    ]
+   },
+   {
+    "say": "In einer Studie waren die Reaktionen nach so langer Zeit wach bis zu fünfzig Prozent langsamer.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "w": {
+     "clock": "02:00"
+    },
+    "hot": [
+     "langsamer."
+    ],
+    "big": "50 % LANGSAMER",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Nach vierundzwanzig Stunden: ungefähr wie ein Promille.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "07:00"
+    },
+    "boom": true,
+    "hot": [
+     "promille."
+    ],
+    "big": "1 ‰",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "krass."
+    ],
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Nach einer durchwachten Nacht reagiert dein Gefühlszentrum im Gehirn über sechzig Prozent stärker. Kein Wunder, dass dich alles nervt.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "sechzig"
+    ],
+    "big": "+60 %",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und Forscher haben Gehirne gescannt. Schon nach einer einzigen Nacht ohne Schlaf stieg ein Eiweiß an, das bei Alzheimer verklumpt.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "alzheimer"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Das heißt nicht, dass du Alzheimer kriegst. Aber es zeigt: Schlaf ist für dein Gehirn kein Luxus.",
+    "scene": "room",
+    "shot": "morning",
+    "ev": {
+     "day": 0
+    },
+    "hot": [
+     "luxus."
+    ]
+   },
+   {
+    "say": "Also: Nach einer Nacht ohne Schlaf nicht Auto fahren. Und am nächsten Abend früh ins Bett.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "auto"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie lange warst du schon mal am Stück wach? Schreib's in die Kommentare. Und folg mir. Denn nach vierundzwanzig Stunden bist du wie betrunken.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-23-ohnmacht",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 23,
+  "hook": [
+   "SIE KIPPT",
+   "EINFACH UM.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "asthma": [
+    "Flach hinlegen lassen",
+    "Beruhigungstablette geben",
+    "Aufrecht sitzen, Spray, 112"
+   ],
+   "ohn": [
+    "Sofort hochziehen, hinsetzen",
+    "Ansprechen, Atmung prüfen, Beine hoch",
+    "Weggehen, wird schon wieder"
+   ]
+  },
+  "hook_emoji": "😵",
+  "world": "blender:bedroom",
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://www.aok.de/pk/magazin/koerper-psyche/herz-und-kreislauf/synkope-definition-ursachen-und-behandlung/",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/",
+   "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/",
+   "https://acht.johanniter.de/erste-hilfe/erste-hilfe-tipps-asthmaanfall/",
+   "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html",
+   "https://www.atemwegsliga.de/informationsmaterial-asthma.html"
+  ],
+  "beats": [
+   {
+    "say": "Deine Mitbewohnerin kommt aus der heißen Dusche. Sie wird kreidebleich.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "kreidebleich."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und sackt vor dir auf den Boden. Sie reagiert nicht.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 23",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "boden."
+    ],
+    "big": "UMGEKIPPT!",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Etwa jeder zweite Mensch kippt einmal im Leben um. Hitze, langes Stehen, zu schnelles Aufstehen.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "jeder"
+    ],
+    "big": "JEDER 2.",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Sofort hochziehen und auf einen Stuhl setzen.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "ohn",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Ansprechen, Atmung prüfen, Beine hochlegen.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "ohn",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Kurz weggehen. Die kommt schon wieder zu sich.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "ohn",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "ohn",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil vierundzwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil zweiundzwanzig: der Asthmaanfall. Richtig war C: aufrecht hinsetzen, sein Spray, und 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "asthma",
+    "reveal": true,
+    "correct": 2,
+    "tag": "AUFLÖSUNG TEIL 22"
+   },
+   {
+    "say": "Hilft auch: Kutschersitz. Sitzen, Hände auf die Knie, Oberkörper leicht nach vorn. Und langsam durch die Lippen ausatmen.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "kutschersitz."
+    ]
+   },
+   {
+    "say": "Die Atemwegsliga sagt klar: keine Beruhigungsmittel. Und nicht flach hinlegen, lieber sitzen.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "keine"
+    ],
+    "big": "KEINE TABLETTEN",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Wird es nach dem Spray nicht besser: sofort 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112."
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst kippt irgendwann jemand vor dir um, und du ziehst ihn genau falsch hoch.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-fingerknacken",
+  "format": "knaller",
+  "hook": [
+   "DU KNACKST",
+   "MIT DEN FINGERN?",
+   "Das passiert im Gelenk."
+  ],
+  "world": "blender:kitchen",
+  "samples": 8,
+  "hook_shot": "table",
+  "hook_ev": {},
+  "hook_emoji": "🤞",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/25875374/",
+   "https://pubmed.ncbi.nlm.nih.gov/21383216/",
+   "https://pubmed.ncbi.nlm.nih.gov/2344210/",
+   "https://pubmed.ncbi.nlm.nih.gov/9588755/"
+  ],
+  "beats": [
+   {
+    "say": "Du knackst mit den Fingern. Jeden Tag. Und irgendwer sagt immer: Davon kriegst du Arthrose.",
+    "scene": "danger",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "arthrose."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Stimmt das eigentlich? Und was knackt da überhaupt?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Forscher haben Finger im MRT gefilmt. Live, genau in dem Moment, in dem es knackt.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "hot": [
+     "mrt"
+    ]
+   },
+   {
+    "say": "Und da platzt keine Blase. Die Gelenkflächen kleben aneinander, bis sie plötzlich auseinanderschnellen. Dabei entsteht schlagartig ein Hohlraum. Das ist das Knacken.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "hohlraum."
+    ],
+    "big": "HOHLRAUM",
+    "big_size": 130
+   },
+   {
+    "say": "Und Arthrose? Bei über zweihundert älteren Menschen hatten Knacker nicht öfter Arthrose in der Hand. Achtzehn gegen einundzwanzig Prozent.",
+    "scene": "room",
+    "shot": "table",
+    "ev": {},
+    "big": "18 % vs. 21 %",
+    "big_size": 110
+   },
+   {
+    "say": "Selbst wer jahrzehntelang geknackt hat, hatte kein höheres Risiko.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "jahrzehntelang"
+    ]
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "krass."
+    ],
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Eine ältere Studie mit dreihundert Leuten fand bei Dauer-Knackern etwas anderes. Häufiger geschwollene Hände. Und weniger Kraft beim Greifen.",
+    "scene": "danger",
+    "shot": "guy",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "geschwollene",
+     "weniger"
+    ],
+    "big": "WENIGER KRAFT",
+    "big_size": 100,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und ein Arzt hat das sogar an sich selbst getestet und darüber in einer Fachzeitschrift geschrieben.",
+    "scene": "room",
+    "shot": "shelf",
+    "ev": {},
+    "hot": [
+     "selbst"
+    ]
+   },
+   {
+    "say": "Also: Arthrose kriegst du davon wohl nicht. Aber wenn's weh tut oder anschwillt, lass es sein.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "weh"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Knackst du gerade mit? Schreib's in die Kommentare. Und folg mir. Denn das Knacken ist keine platzende Blase.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ueberleben-24-kopf",
+  "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+  "part": 24,
+  "hook": [
+   "KOPF AUF GLATTEIS.",
+   "ER IST VERWIRRT.",
+   "Was machst du?"
+  ],
+  "cards": {
+   "ohn": [
+    "Sofort hochziehen, hinsetzen",
+    "Ansprechen, Atmung prüfen, Beine hoch",
+    "Weggehen, wird schon wieder"
+   ],
+   "kopf": [
+    "Warnzeichen? Sofort 112",
+    "Nur bei Blut zum Arzt",
+    "Abschütteln, weitermachen"
+   ]
+  },
+  "hook_emoji": "🧊",
+  "world": "blender:bedroom",
+  "hook_shot": "bed",
+  "hook_ev": {},
+  "samples": 8,
+  "sources": [
+   "https://gesund.bund.de/gehirnerschuetterung-erwachsene",
+   "https://www.aok.de/pk/magazin/koerper-psyche/herz-und-kreislauf/synkope-definition-ursachen-und-behandlung/",
+   "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/",
+   "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/"
+  ],
+  "beats": [
+   {
+    "say": "Dein Kumpel ist auf dem Heimweg auf Glatteis ausgerutscht. Mit dem Kopf voll auf die Stufe.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "kopf"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Jetzt sitzt er bei dir auf dem Bett. Er ist verwirrt. Und er muss sich übergeben.",
+    "scene": "danger",
+    "shot": "bed",
+    "ev": {},
+    "boom": true,
+    "tag": "TEIL 24",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "verwirrt.",
+     "übergeben."
+    ],
+    "big": "KOPF!",
+    "big_size": 150,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Er weiß nicht mehr, wie er hergekommen ist. Aber Blut siehst du keins.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "blut"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und manche Beschwerden kommen erst Stunden später.",
+    "scene": "danger",
+    "shot": "clock",
+    "ev": {},
+    "w": {
+     "clock": "23:40"
+    },
+    "hot": [
+     "später."
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+   },
+   {
+    "say": "Antwort A: Bei solchen Warnzeichen sofort 112.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "kopf",
+    "card_in": 1
+   },
+   {
+    "say": "Antwort B: Kein Blut, also kein Arzt.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "cards": "kopf",
+    "card_in": 2
+   },
+   {
+    "say": "Oder C: Abschütteln, Wasser trinken, weitermachen.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "cards": "kopf",
+    "card_in": 3
+   },
+   {
+    "countdown": true,
+    "scene": "room",
+    "cards": "kopf",
+    "shot": "wide",
+    "ev": {}
+   },
+   {
+    "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil fünfundzwanzig.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "hot": [
+     "a,",
+     "b",
+     "c"
+    ]
+   },
+   {
+    "say": "Und jetzt die Auflösung von Teil dreiundzwanzig: deine Mitbewohnerin ist umgekippt. Richtig war B: ansprechen, Atmung prüfen, Beine hoch.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "cards": "ohn",
+    "reveal": true,
+    "correct": 1,
+    "tag": "AUFLÖSUNG TEIL 23"
+   },
+   {
+    "say": "Im Liegen sind Herz und Kopf auf einer Höhe. Das Gehirn bekommt wieder Blut. Meist ist sie nach Sekunden wieder da.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "hot": [
+     "sekunden"
+    ]
+   },
+   {
+    "say": "Und danach nicht zu schnell aufstehen lassen. Sonst kippt sie gleich nochmal um.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "hot": [
+     "nochmal"
+    ],
+    "big": "LANGSAM!",
+    "big_size": 130,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Atmet sie nicht normal: sofort 112 und Herzdruckmassage.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "112"
+    ]
+   },
+   {
+    "say": "Folg mir. Sonst knallt irgendwann jemand mit dem Kopf auf, und du schickst ihn einfach ins Bett.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "folg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knaller-schritte",
+  "format": "knaller",
+  "hook": [
+   "10.000 SCHRITTE?",
+   "DIE ZAHL",
+   "war Werbung."
+  ],
+  "world": "blender:bedroom",
+  "samples": 8,
+  "hook_shot": "window",
+  "hook_ev": {},
+  "hook_emoji": "👟",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/",
+   "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+   "https://pubmed.ncbi.nlm.nih.gov/37555441/",
+   "https://pubmed.ncbi.nlm.nih.gov/24749966/"
+  ],
+  "beats": [
+   {
+    "say": "Zehntausend Schritte am Tag. Das hast du bestimmt schon gehört. Aber die Zahl haben sich keine Ärzte ausgedacht.",
+    "scene": "danger",
+    "shot": "window",
+    "ev": {},
+    "hot": [
+     "keine"
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Hey, ich bin Nick. Wie viel musst du wirklich gehen?",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true
+   },
+   {
+    "say": "Die Zehntausend stammen aus einer Werbekampagne in Japan. Das schreiben Forscher in einer großen Analyse.",
+    "scene": "danger",
+    "shot": "desk",
+    "ev": {},
+    "tag": "WAHR",
+    "tag_bg": [
+     255,
+     64,
+     64
+    ],
+    "hot": [
+     "werbekampagne"
+    ],
+    "big": "WERBUNG",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Eine Analyse mit über zweihundertzwanzigtausend Menschen: Jede tausend Schritte mehr am Tag hingen mit fünfzehn Prozent weniger Sterberisiko zusammen.",
+    "scene": "room",
+    "shot": "calendar",
+    "ev": {},
+    "hot": [
+     "fünfzehn"
+    ],
+    "big": "+1.000 = −15 %",
+    "big_size": 100
+   },
+   {
+    "say": "Fürs Herz war ein Vorteil schon ab etwa zweitausenddreihundert Schritten messbar.",
+    "scene": "room",
+    "shot": "desk",
+    "ev": {},
+    "big": "2.300",
+    "big_size": 140
+   },
+   {
+    "say": "Und jetzt wird's krass.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "krass."
+    ],
+    "big": "ACHTUNG",
+    "big_size": 110,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Bei siebenundvierzigtausend Menschen hatten die, die etwa elftausend Schritte gingen, ein nur halb so hohes Sterberisiko wie die mit dreieinhalbtausend.",
+    "scene": "danger",
+    "shot": "wide",
+    "ev": {},
+    "boom": true,
+    "hot": [
+     "halb"
+    ],
+    "big": "−53 %",
+    "big_size": 140,
+    "big_color": [
+     255,
+     64,
+     64
+    ],
+    "hot_red": true
+   },
+   {
+    "say": "Und ab sechzig flacht der Effekt bei sechs- bis achttausend Schritten ab. Bei Jüngeren bei acht- bis zehntausend.",
+    "scene": "room",
+    "shot": "window",
+    "ev": {},
+    "big": "6.000–8.000",
+    "big_size": 110
+   },
+   {
+    "say": "Bonus: In einem Versuch der Uni Stanford hatten acht von zehn Leuten beim Gehen kreativere Ideen.",
+    "scene": "room",
+    "shot": "notes",
+    "ev": {},
+    "hot": [
+     "kreativere"
+    ]
+   },
+   {
+    "say": "Das sind Zusammenhänge aus Beobachtungen, kein Wundermittel. Aber jeder Schritt zählt.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "tag": "MERK DIR DAS",
+    "hot": [
+     "jeder"
+    ]
+   },
+   {
+    "say": "Und jetzt du: Wie viele Schritte zeigt dein Handy heute? Schreib's in die Kommentare. Und folg mir. Denn die zehntausend waren Werbung.",
+    "scene": "room",
+    "shot": "wide",
+    "ev": {},
+    "host": true,
+    "cta": true,
+    "hot": [
+     "kommentare.",
+     "folg"
+    ]
+   }
+  ]
  }
 ]

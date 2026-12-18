@@ -164,4 +164,15 @@ Render-Warteschlange: content/render_queue.txt (Schleife /tmp/claude-0/queue.sh,
 | 08.01. | Knaller 30 Tage kalt duschen | Warteschlange |
 | 09.01. | Teil 19 Starke Blutung (löst 18: A) | Warteschlange |
 | 10.01. | Knaller Lüften/CO2 | Warteschlange |
-| 11.–20.01. | Teil 20–24 + 5 Knaller | Skripte folgen (Teil 20 löst 19: C) |
+| 11.01. | Teil 20 Reiniger im Auge (löst 19: C) | Warteschlange |
+| 12.01. | Knaller Niesen unterdrücken | Warteschlange |
+| 13.01. | Teil 21 Abflussreiniger getrunken (löst 20: B) | Warteschlange |
+| 14.01. | Knaller Wattestäbchen | Warteschlange |
+| 15.01. | Teil 22 Asthmaanfall (löst 21: A) | Warteschlange |
+| 16.01. | Knaller 24 Stunden wach | Warteschlange |
+| 17.01. | Teil 23 Ohnmacht (löst 22: C) | Warteschlange |
+| 18.01. | Knaller Fingerknacken | Warteschlange |
+| 19.01. | Teil 24 Kopf auf Glatteis (löst 23: B) | Warteschlange |
+| 20.01. | Knaller 10.000 Schritte | Warteschlange |
+
+Teil 25 muss Teil 24 mit A auflösen (Warnzeichen nach Kopfverletzung → 112; gesund.bund.de).

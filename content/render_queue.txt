@@ -18,3 +18,13 @@ ueberleben-18-unterzucker
 knaller-30tage-kaltduschen
 ueberleben-19-blutung
 knaller-lueften
+ueberleben-20-auge
+knaller-niesen
+ueberleben-21-verschluckt
+knaller-wattestaebchen
+ueberleben-22-asthma
+knaller-24h-wach
+ueberleben-23-ohnmacht
+knaller-fingerknacken
+ueberleben-24-kopf
+knaller-schritte

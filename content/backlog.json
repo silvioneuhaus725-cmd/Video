@@ -886,8 +886,9 @@
           "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
         }
       ],
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "ueberleben-20-auge"
     },
     {
       "id": "ueberleben-verschluckt",
@@ -928,8 +929,9 @@
         }
       ],
       "notes": "Nicht 'Spülmaschinentab = ätzend' behaupten (nicht belegt).",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "ueberleben-21-verschluckt"
     },
     {
       "id": "ueberleben-asthma",
@@ -969,8 +971,9 @@
           "url": "https://www.atemwegsliga.de/informationsmaterial-asthma.html?file=files/eigene-dateien/informationsmaterial/13-Asthmaanfall.pdf"
         }
       ],
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "ueberleben-22-asthma"
     },
     {
       "id": "ueberleben-ohnmacht",
@@ -1010,8 +1013,9 @@
           "url": "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/"
         }
       ],
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "ueberleben-23-ohnmacht"
     },
     {
       "id": "ueberleben-gehirnerschuetterung",
@@ -1048,8 +1052,9 @@
         }
       ],
       "notes": "Saisonal Januar/Glatteis.",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "ueberleben-24-kopf"
     },
     {
       "id": "knaller-niesen",
@@ -1088,8 +1093,9 @@
         }
       ],
       "format": "knaller",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "knaller-niesen"
     },
     {
       "id": "knaller-wattestaebchen",
@@ -1124,8 +1130,9 @@
         }
       ],
       "format": "knaller",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "knaller-wattestaebchen"
     },
     {
       "id": "knaller-24h-wach",
@@ -1161,8 +1168,9 @@
       ],
       "notes": "Nicht mit knaller-schlaf doppeln: Fokus Promille-Vergleich + Amyloid.",
       "format": "knaller",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "knaller-24h-wach"
     },
     {
       "id": "knaller-fingerknacken",
@@ -1194,8 +1202,9 @@
       ],
       "notes": "Hook-Details (60 Jahre, linke Hand, Ig-Nobel 2009) nur aus Suchauszug improbable.com – vor Nutzung selbst prüfen, sonst Hook umformulieren.",
       "format": "knaller",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "knaller-fingerknacken"
     },
     {
       "id": "knaller-30tage-gehen",
@@ -1230,8 +1239,9 @@
         }
       ],
       "format": "knaller",
-      "status": "open",
-      "added": "2026-12-18"
+      "status": "in_produktion",
+      "added": "2026-12-18",
+      "story_id": "knaller-schritte"
     }
   ]
 }
