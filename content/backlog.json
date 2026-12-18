@@ -700,10 +700,11 @@
       "cta_question": "Wie viele Tage würdest du ohne zugesetzten Zucker schaffen?",
       "world": "kitchen",
       "score": 8,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-15",
       "notes": "Twist fürs Video: Nach 30 Tagen schmeckt Süßes noch NICHT anders – erst ab Monat 2/3. Kein 'Entzug' behaupten. Tag 10 nur Kinder mit Adipositas, keine Kontrollgruppe -> vorsichtig. Nur freier Zucker, nicht Obst. NVS-Daten älter.",
-      "story_id": "knaller-30tage-zucker"
+      "story_id": "knaller-30tage-zucker",
+      "termin": "2027-01-02 20:00 (von Hand)"
     },
     {
       "id": "knaller-14tage-handy",

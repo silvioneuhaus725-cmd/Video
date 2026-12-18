@@ -217,3 +217,16 @@ A, B oder C – was machst du? 👇
 
 #nasenbluten #erstehilfe #wissen #würdestdudasüberleben
 ```
+## Sa 02.01. 20:00 – knaller-30tage-zucker
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-30tage-zucker.mp4
+
+```
+Was passiert, wenn du 30 Tage keinen Zucker isst? 🍫
+
+Eine Studie zeigt: Nach einem Monat schmeckt Schokolade noch genau gleich – die echte Veränderung kommt später.
+
+Wie viele Teelöffel Zucker isst du wohl am Tag? 👇
+
+#zucker #ernährung #wissen #experiment
+```
