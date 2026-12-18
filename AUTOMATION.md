@@ -177,3 +177,6 @@ Render-Warteschlange: content/render_queue.txt (Schleife /tmp/claude-0/queue.sh,
 | 20.01. | Knaller 10.000 Schritte | Warteschlange |
 
 Teil 25 muss Teil 24 mit A auflösen (Warnzeichen nach Kopfverletzung → 112; gesund.bund.de).
+
+## Stand 18.12.: Posten von Hand
+Metricool-Limit: seit 10.12. schlagen alle TikTok-Posts fehl. Besitzer bucht Starter erst, wenn Profit da ist. Bis dahin: jedes fertige, geprüfte Video in POSTEN.md anhängen (Datum, Raw-Link, Text); Besitzer postet von Hand um 20:00. Reihenfolge ab Teil 4 (18.12.), Teil 11 am 01.01.
