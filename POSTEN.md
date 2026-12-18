@@ -1,0 +1,219 @@
+# Posting-Liste (von Hand posten, solange Metricool gesperrt ist)
+
+So geht's, jeden Abend um 20:00 (ca. 1 Minute):
+1. Auf dem Handy den Download-Link öffnen und das Video speichern.
+2. In TikTok hochladen, Text unten komplett kopieren und einfügen.
+3. Unter „Weitere Optionen“ **„KI-generierte Inhalte“ einschalten** (Pflicht).
+4. Posten. Danach hier nichts abhaken nötig – sag mir einfach Bescheid, wenn du einen Tag auslässt.
+
+Reihenfolge ist wichtig: jedes „Teil N“ löst das vorherige auf. Seit 10.12. ist wegen des Metricool-Limits nichts mehr online gegangen, deshalb geht es mit Teil 4 weiter.
+
+## Fr 18.12. 20:00 – ueberleben-4-erdbeben-v2
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-4-erdbeben-v2.mp4
+
+```
+Würdest du das überleben? 🫨 Teil 4
+
+Auflösung des Grizzly-Angriffs – und dann bebt plötzlich deine Küche.
+
+Türrahmen, rausrennen oder unter den Tisch? Schreib nur A, B oder C 👇
+
+#überleben #würdestdudasüberleben #erdbeben #wissen
+```
+
+## Sa 19.12. 20:00 – knaller-schlaf-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-schlaf-real.mp4
+
+```
+Was passiert mit dir, wenn du nicht mehr schläfst? 😵‍💫
+
+Schon nach 24 Stunden wach reagierst du wie mit einem Promille.
+
+Wie lange warst du schon mal am Stück wach? 👇
+
+#schlaf #schlafmangel #wissen #körper
+```
+
+## So 20.12. 20:00 – ueberleben-5-fettbrand-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-5-fettbrand-real.mp4
+
+```
+Fettbrand in deiner Küche – würdest du das überleben? 🔥 Teil 5
+
+Du hast nur Sekunden, und die falsche Reaktion macht alles schlimmer.
+
+A, B oder C? Schreib deine Antwort in die Kommentare 👇
+
+#würdestdudasüberleben #fettbrand #küche #überleben
+```
+
+## Mo 21.12. 20:00 – knaller-bettruhe-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-bettruhe-real.mp4
+
+```
+Was passiert mit dir, wenn du 60 Tage nur im Bett liegst? 🛏️
+
+Für genau das zahlt eine Studie in Köln 18.000 Euro – aber dein Körper zahlt mit.
+
+Würdest du es für 18.000 Euro machen? 👇
+
+#wissen #körper #weltraum #bettruhe
+```
+
+## Di 22.12. 20:00 – ueberleben-6-gas-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-6-gas-real.mp4
+
+```
+Es riecht nach Gas – würdest du das überleben? 💥 Teil 6
+
+Erst die Auflösung zum Fettbrand, dann reicht ein einziger Funke.
+
+A, B oder C? Schreib deine Antwort in die Kommentare 👇
+
+#würdestdudasüberleben #gas #fettbrand #überleben
+```
+
+## Mi 23.12. 20:00 – knaller-wasser-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-wasser-real.mp4
+
+```
+Was passiert mit dir, wenn du viel zu viel Wasser trinkst? 💧
+
+Deine Nieren schaffen nur etwa einen Liter pro Stunde – alles darüber kann gefährlich werden.
+
+Wie viel Wasser trinkst du am Tag? 👇
+
+#wissen #körper #wasser #gesundheit
+```
+
+## Do 24.12. 20:00 – ueberleben-7-ersticken-real
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-7-ersticken-real.mp4
+
+```
+Dein Kumpel kriegt keine Luft – würdest du das überleben? 😱 Teil 7
+
+Er hat sich verschluckt, kann nicht mehr sprechen und nicht mehr husten.
+
+A, B oder C – was machst du? 👇
+
+#würdestdudasüberleben #erstehilfe #überleben #gas
+```
+
+## Fr 25.12. 20:00 – knaller-kaffee-v2
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-kaffee-v2.mp4
+
+```
+Was passiert mit dir, wenn du richtig viel Kaffee trinkst? ☕
+
+Schon 1–2 Teelöffel reines Koffeinpulver können lebensgefährlich sein.
+
+Wie viele Tassen trinkst du am Tag? 👇
+
+#kaffee #koffein #wissen #körper
+```
+
+## Sa 26.12. 20:00 – ueberleben-8-strom-v3
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-8-strom-v3.mp4
+
+```
+Dein Mitbewohner hängt am Strom – würdest du das überleben? ⚡ Teil 8
+
+Er zuckt, verkrampft und kommt nicht mehr los – jede Sekunde zählt.
+
+A, B oder C – was machst du? 👇
+
+#würdestdudasüberleben #erstehilfe #stromschlag #überleben
+```
+
+## So 27.12. 20:00 – knaller-salz-v2
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-salz-v2.mp4
+
+```
+Wie viel Salz ist zu viel? 🧂
+
+Das meiste Salz isst du, ohne es zu merken – und zu viel auf einmal kann sogar gefährlich werden.
+
+Wie viele Teelöffel Salz isst du wohl am Tag? 👇
+
+#salz #ernährung #gesundheit #wissen
+```
+
+## Mo 28.12. 20:00 – ueberleben-9-co
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-9-co.mp4
+
+```
+3 Uhr nachts, Kopfweh, Schwindel – was machst du? ☠️ Teil 9
+
+Du riechst nichts, du siehst nichts – aber irgendwas stimmt nicht.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#überleben #würdestdudasüberleben #kohlenmonoxid #wissen
+```
+
+## Di 29.12. 20:00 – knaller-30tage-zaehne
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-30tage-zaehne.mp4
+
+```
+Was passiert, wenn du 30 Tage keine Zahnbürste benutzt? 🦷
+
+Forscher haben es getestet – und nach ein paar Wochen blutete das Zahnfleisch.
+
+Putzt du wirklich jeden Abend? Sei ehrlich 👇
+
+#zähne #zahnpflege #gesundheit #wissen
+```
+
+## Mi 30.12. 20:00 – ueberleben-10-verbrennung
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-10-verbrennung.mp4
+
+```
+Kochendes Wasser auf deiner Hand – was machst du? Teil 10
+
+Eine falsche Antwort macht es schlimmer.
+
+A, B oder C? 👇
+
+#erstehilfe #würdestdudasüberleben #verbrennung #wissen
+```
+
+## Do 31.12. 20:00 – knaller-14tage-handy
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-14tage-handy.mp4
+
+```
+Was passiert mit deinem Kopf, wenn du 14 Tage kein Handy-Internet hast?
+
+Eine Studie hat genau das getestet.
+
+Würdest du 2 Wochen durchhalten? 👇
+
+#handy #wissen #experiment #psychologie
+```
+
+## Fr 01.01. 20:00 – ueberleben-11-nasenbluten
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-11-nasenbluten.mp4
+
+```
+Würdest du das überleben? Teil 11 🩸
+
+Deine Nase blutet und hört nicht auf.
+
+A, B oder C – was machst du? 👇
+
+#nasenbluten #erstehilfe #wissen #würdestdudasüberleben
+```
