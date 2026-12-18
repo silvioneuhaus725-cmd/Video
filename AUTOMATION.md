@@ -144,7 +144,7 @@ Render-Warteschlange: content/render_queue.txt (Schleife /tmp/claude-0/queue.sh,
 |---|---|---|
 | 21.12. | Knaller 30 Tage keine Zahnbürste | eingeplant (472849127) |
 | 22.12. | Teil 10 Verbrennung (löst CO: B) | rendert |
-| 23.12. | Knaller 14 Tage ohne Handy-Internet | fertig |
+| 23.12. | Knaller 14 Tage ohne Handy-Internet | eingeplant (id 474187705) |
 | 24.12. | Teil 11 Nasenbluten (löst 10: C) | Warteschlange |
 | 25.12. | Knaller 30 Tage kein Zucker | Warteschlange |
 | 26.12. | Teil 12 Krampfanfall (löst 11: B) | Warteschlange |

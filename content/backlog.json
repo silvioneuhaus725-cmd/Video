@@ -1,5 +1,5 @@
 {
-  "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added.",
+  "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added. | Trend-Check 18.12.: DE-TikTok Wissen/Körper läuft \"Was passiert wirklich in deinem Körper, wenn du jeden Tag…\" – passt zu X-Tage-Knallern.",
   "topics": [
     {
       "id": "ueberleben-8-strom",
@@ -744,11 +744,13 @@
       "cta_question": "Wie viele Stunden zeigt deine Bildschirmzeit gerade an?",
       "world": "bedroom",
       "score": 9,
-      "status": "fertig",
+      "status": "done",
       "added": "2026-12-15",
       "notes": "Nicht '30 Tage ohne Handy' – belegt sind 2 Wochen ohne mobiles Internet. Nur 25,5 % hielten die Sperre voll durch, US/Kanada, Erwartungseffekte möglich. Antidepressiva-Vergleich weglassen. Bitkom = Branchenverband, Umfrage.",
       "story_id": "knaller-14tage-handy",
-      "notiz_render": "16.12. gerendert+geprüft (76.4 s, -14.1 LUFS, 93 %), wartet auf Termin (Metricool-Limit)"
+      "notiz_render": "16.12. gerendert+geprüft (76.4 s, -14.1 LUFS, 93 %), wartet auf Termin (Metricool-Limit)",
+      "metricool_id": 474187705,
+      "termin": "2026-12-23 20:00"
     },
     {
       "id": "ueberleben-herzstillstand",
@@ -845,6 +847,391 @@
       "story_id": "knaller-lueften",
       "added": "2026-12-17",
       "notes": "Monatsproduktion; Quellen in stories.json"
+    },
+    {
+      "id": "ueberleben-auge-reiniger",
+      "format": "ueberleben",
+      "hook": "Backofenreiniger spritzt dir ins Auge – was machst du in den ersten Sekunden?",
+      "cards": [
+        "Kurz ausspülen, abwarten",
+        "10–15 Min. mit Wasser spülen",
+        "Tuch drauf, Auge zu"
+      ],
+      "correct": "B",
+      "world": "kitchen",
+      "score": 9,
+      "facts": [
+        {
+          "fact": "Bei Augenverätzung sofort 10–15 Minuten mit laufendem, lauwarmem Wasser spülen.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "fact": "Kopf so drehen, dass das verletzte Auge unten liegt – nichts läuft ins gesunde Auge.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "fact": "DRK: Wasser aus ca. 10 cm Höhe in den inneren Augenwinkel gießen, erst danach keimfreier Verband und 112.",
+          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/veraetzungen/"
+        },
+        {
+          "fact": "Laugen durchdringen schnell Zellmembranen und können bis ins Augeninnere gelangen; häufiger als Säureverätzungen, u. a. durch Reinigungsmittel.",
+          "url": "https://www.augeninfo.de/offen/pressetext_aad.php?meldung=255"
+        },
+        {
+          "fact": "Augenärzte (BVA): Verätzungen können zur Erblindung führen; erste Maßnahme ist immer Spülen.",
+          "url": "https://www.augeninfo.de/offen/pressetext_aad.php?meldung=255"
+        },
+        {
+          "fact": "Kein Wasserhahn? Mineralwasser oder nasses Tuch über dem Auge ausdrücken.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        }
+      ],
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "ueberleben-verschluckt",
+      "format": "ueberleben",
+      "hook": "Dein kleiner Bruder hat Abflussreiniger getrunken – Milch, Finger in den Hals oder …?",
+      "cards": [
+        "Erbrechen auslösen",
+        "Schnell Milch geben",
+        "Giftnotruf/112, Packung holen"
+      ],
+      "correct": "C",
+      "world": "kitchen",
+      "score": 9,
+      "facts": [
+        {
+          "fact": "Nach Säuren oder Laugen keinesfalls Erbrechen auslösen.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "fact": "DRK: Erbrechen bedeutet eine nochmalige Verätzung von Speiseröhre und Mund.",
+          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/veraetzungen/"
+        },
+        {
+          "fact": "Milch ist ein Mythos: Giftstoffe gelangen schneller ins Blut.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "fact": "BfR: 'Milch trinken' oder 'zum Erbrechen bringen' können schwere Folgen haben; bei Abflussreiniger Tee, Wasser oder Saft.",
+          "url": "https://www.bfr.bund.de/presseinformation/kinder-vor-vergiftungen-schuetzen-2/"
+        },
+        {
+          "fact": "Bei schäumenden Produkten wie Spülmittel nichts nachtrinken.",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "fact": "Lebensgefahr: 112. Sonst Giftnotruf (Vorwahl + 19240); Verpackung bereithalten (W-Fragen).",
+          "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        }
+      ],
+      "notes": "Nicht 'Spülmaschinentab = ätzend' behaupten (nicht belegt).",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "ueberleben-asthma",
+      "format": "ueberleben",
+      "hook": "Dein Freund kriegt plötzlich keine Luft mehr – Asthmaanfall. Was jetzt?",
+      "cards": [
+        "Flach hinlegen lassen",
+        "Sitzen, Spray, Lippenbremse",
+        "Beruhigungstablette geben"
+      ],
+      "correct": "B",
+      "world": "bedroom",
+      "score": 8,
+      "facts": [
+        {
+          "fact": "Johanniter: Ein Asthmaanfall ist immer als Notfall anzusehen; beim schweren Anfall Rettungsdienst.",
+          "url": "https://acht.johanniter.de/erste-hilfe/erste-hilfe-tipps-asthmaanfall/"
+        },
+        {
+          "fact": "Kutschersitz: sitzen, Hände auf die Knie, Oberkörper leicht nach vorn.",
+          "url": "https://acht.johanniter.de/erste-hilfe/erste-hilfe-tipps-asthmaanfall/"
+        },
+        {
+          "fact": "Lippenbremse verlängert die Ausatmung und hält die Atemwege offen.",
+          "url": "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html"
+        },
+        {
+          "fact": "Schwerer Anfall: blaue Lippen/Fingernägel, Person kann nicht mehr sprechen.",
+          "url": "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html"
+        },
+        {
+          "fact": "Atemwegsliga: 2–4 Hübe Bedarfsspray; ohne Besserung nach ~10 Min wiederholen und 112.",
+          "url": "https://www.atemwegsliga.de/informationsmaterial-asthma.html?file=files/eigene-dateien/informationsmaterial/13-Asthmaanfall.pdf"
+        },
+        {
+          "fact": "Atemwegsliga: 'Keine Beruhigungsmittel einnehmen!'",
+          "url": "https://www.atemwegsliga.de/informationsmaterial-asthma.html?file=files/eigene-dateien/informationsmaterial/13-Asthmaanfall.pdf"
+        }
+      ],
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "ueberleben-ohnmacht",
+      "format": "ueberleben",
+      "hook": "Jemand kippt vor dir einfach um – hochziehen oder liegen lassen?",
+      "cards": [
+        "Sofort hochziehen, hinsetzen",
+        "Atmung checken, Beine hoch",
+        "Weggehen, wird schon"
+      ],
+      "correct": "B",
+      "world": "bedroom",
+      "score": 8,
+      "facts": [
+        {
+          "fact": "Bei Ohnmacht meist flach auf den Rücken legen und Beine hochlegen; Gehirn bekommt wieder Blut.",
+          "url": "https://www.aok.de/pk/magazin/koerper-psyche/herz-und-kreislauf/synkope-definition-ursachen-und-behandlung/"
+        },
+        {
+          "fact": "DRK: ansprechen, Atmung max. 10 s prüfen; normal atmend aber bewusstlos: stabile Seitenlage, 112.",
+          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/"
+        },
+        {
+          "fact": "Keine normale Atmung: sofort Herz-Lungen-Wiederbelebung.",
+          "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/"
+        },
+        {
+          "fact": "Nicht zu schnell aufstehen lassen, sonst droht erneute Ohnmacht.",
+          "url": "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/"
+        },
+        {
+          "fact": "Etwa jeder Zweite erlebt einmal im Leben eine Ohnmacht; Auslöser z. B. heißes Bad, langes Stehen.",
+          "url": "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/"
+        },
+        {
+          "fact": "Plötzliche Ohnmacht ohne Vorzeichen ärztlich abklären (Herz).",
+          "url": "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/"
+        }
+      ],
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "ueberleben-gehirnerschuetterung",
+      "format": "ueberleben",
+      "hook": "Dein Kumpel knallt auf Glatteis mit dem Kopf auf – wann musst du 112 rufen?",
+      "cards": [
+        "Abschütteln, weitermachen",
+        "Nur bei Blut zum Arzt",
+        "Warnzeichen? Sofort 112"
+      ],
+      "correct": "C",
+      "world": "new:vereiste Treppe draußen (Fallback bedroom: Sturz zu Hause)",
+      "score": 7,
+      "facts": [
+        {
+          "fact": "Bei Bewusstlosigkeit, Gedächtnislücken, anhaltendem Erbrechen oder Schwindel Notarzt rufen.",
+          "url": "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+        },
+        {
+          "fact": "Symptome können erst innerhalb von 24–48 Stunden auftreten.",
+          "url": "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+        },
+        {
+          "fact": "Äußere Verletzungen können sichtbar sein, müssen es aber nicht.",
+          "url": "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+        },
+        {
+          "fact": "Jährlich ca. 320.000 Schädel-Hirn-Verletzungen in Deutschland, rund 91 % Gehirnerschütterungen.",
+          "url": "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+        },
+        {
+          "fact": "Oft 24 Stunden Überwachung im Krankenhaus, um eine Hirnblutung früh zu erkennen.",
+          "url": "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+        }
+      ],
+      "notes": "Saisonal Januar/Glatteis.",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "knaller-niesen",
+      "hook": "Ein Mann hat ein Niesen unterdrückt – und sich den Hals von innen aufgerissen.",
+      "world": "kitchen",
+      "score": 9,
+      "twist": "Mit zugehaltener Nase und geschlossenem Mund kann der Druck bis zum 20-Fachen steigen.",
+      "facts": [
+        {
+          "fact": "34-Jähriger hielt beim Niesen Nase und Mund zu, spürte ein 'Ploppen', Hals schwoll an.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/"
+        },
+        {
+          "fact": "CT: Riss im Rachen, Luft im Gewebe von der Schädelbasis bis zum 9. Brustwirbel.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/"
+        },
+        {
+          "fact": "Magensonde und Antibiotika; erst nach 7 Tagen war das Leck zu.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/"
+        },
+        {
+          "fact": "Ärzte warnen: kann u. a. Trommelfellrisse und das Platzen eines Hirn-Aneurysmas auslösen.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787004/"
+        },
+        {
+          "fact": "Normaler Druck beim Niesen 1–2 kPa, mit zugehaltener Nase und Mund bis zum 20-Fachen.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10693861/"
+        },
+        {
+          "fact": "2023 (Dundee): Mann in seinen 30ern riss sich durch unterdrücktes Niesen ein Loch in die Luftröhre.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38050389/"
+        },
+        {
+          "fact": "Mythos 160 km/h: gemessen höchstens 4,5 m/s (rund 16 km/h).",
+          "url": "https://doi.org/10.1371/journal.pone.0059970"
+        }
+      ],
+      "format": "knaller",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "knaller-wattestaebchen",
+      "hook": "Du putzt dir die Ohren mit Wattestäbchen? HNO-Ärzte sagen: Finger weg.",
+      "world": "bedroom",
+      "score": 9,
+      "twist": "In den USA kamen in 21 Jahren über 263.000 Kinder mit Wattestäbchen-Verletzungen in die Notaufnahme; bei jedem vierten Loch im Trommelfell.",
+      "facts": [
+        {
+          "fact": "Gehörgänge reinigen sich selbst; feine Härchen transportieren Schmalz nach außen.",
+          "url": "https://www.hno-aerzte-im-netz.de/unsere-sinne/hno-hygiene/tipps-zur-richtigen-ohrenpflege.html"
+        },
+        {
+          "fact": "Ohrenschmalz fettet die Haut und erhält den Säureschutzmantel gegen Erreger.",
+          "url": "https://www.hno-aerzte-im-netz.de/unsere-sinne/hno-hygiene/tipps-zur-richtigen-ohrenpflege.html"
+        },
+        {
+          "fact": "Wattestäbchen schieben Schmalz tiefer bis vors Trommelfell – harter Pfropf möglich.",
+          "url": "https://www.hno-aerzte-im-netz.de/unsere-sinne/hno-hygiene/tipps-zur-richtigen-ohrenpflege.html"
+        },
+        {
+          "fact": "Der harte Kern kann den Gehörgang verletzen; Entzündungen, Ekzeme, Trommelfellschäden.",
+          "url": "https://www.hno-aerzte-im-netz.de/unsere-sinne/hno-hygiene/tipps-zur-richtigen-ohrenpflege.html"
+        },
+        {
+          "fact": "USA 1990–2010: geschätzt 263.338 Kinder mit Wattestäbchen-Ohrverletzungen in Notaufnahmen (rechnerisch ~34 pro Tag).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28473166/"
+        },
+        {
+          "fact": "73,2 % beim Ohrenputzen; 25,3 % Loch im Trommelfell; 76,9 % hielten das Stäbchen selbst.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28473166/"
+        }
+      ],
+      "format": "knaller",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "knaller-24h-wach",
+      "hook": "Eine Nacht durchmachen – und dein Gehirn fährt, als hättest du 1 Promille.",
+      "world": "bedroom",
+      "score": 9,
+      "twist": "Schon eine durchwachte Nacht lässt im Hirnscan Beta-Amyloid im Hippocampus ansteigen.",
+      "facts": [
+        {
+          "fact": "NIOSH/CDC: 17 Stunden wach ≈ 0,05 % Blutalkohol.",
+          "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html"
+        },
+        {
+          "fact": "NIOSH/CDC: 24 Stunden wach ≈ 0,10 % Blutalkohol (≈ 1 Promille, Umrechnung).",
+          "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html"
+        },
+        {
+          "fact": "Deutschland: Autofahren ab 0,5 Promille ist ordnungswidrig, bis 3.000 € Bußgeld.",
+          "url": "https://www.gesetze-im-internet.de/stvg/__24a.html"
+        },
+        {
+          "fact": "Studie (39 Personen): nach 17–19 h wach Leistung wie bei 0,05 %, Reaktionen bis zu 50 % langsamer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10984335/"
+        },
+        {
+          "fact": "Nach einer durchwachten Nacht reagierte die Amygdala über 60 % stärker.",
+          "url": "https://newsarchive.berkeley.edu/news/media/releases/2007/10/22_sleeploss.shtml"
+        },
+        {
+          "fact": "NIH-PET-Studie (20 Erwachsene): nach einer Nacht ohne Schlaf mehr Beta-Amyloid in Hippocampus und Thalamus.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29632177/"
+        }
+      ],
+      "notes": "Nicht mit knaller-schlaf doppeln: Fokus Promille-Vergleich + Amyloid.",
+      "format": "knaller",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "knaller-fingerknacken",
+      "hook": "Ein Arzt hat 60 Jahre lang nur die Finger einer Hand geknackt – um einen Mythos zu testen.",
+      "world": "kitchen",
+      "score": 8,
+      "twist": "Arthrose nicht – aber bei Dauer-Knackern mehr geschwollene Hände und weniger Griffkraft (eine ältere Studie).",
+      "facts": [
+        {
+          "fact": "Echtzeit-MRT: Das Knacken entsteht, wenn sich im Gelenk schlagartig ein Hohlraum bildet (keine platzende Blase).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25875374/"
+        },
+        {
+          "fact": "215 Befragte (50–89 J.): Knacker 18,1 % vs. Nicht-Knacker 21,5 % Hand-Arthrose.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21383216/"
+        },
+        {
+          "fact": "Auch jahrzehntelanges Knacken: kein höheres Arthrose-Risiko.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21383216/"
+        },
+        {
+          "fact": "300 Patienten: keine Arthrose, aber häufiger geschwollene Hände und weniger Griffkraft.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2344210/"
+        },
+        {
+          "fact": "Donald Unger veröffentlichte 1998 seinen Selbstversuch in Arthritis & Rheumatism.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9588755/"
+        }
+      ],
+      "notes": "Hook-Details (60 Jahre, linke Hand, Ig-Nobel 2009) nur aus Suchauszug improbable.com – vor Nutzung selbst prüfen, sonst Hook umformulieren.",
+      "format": "knaller",
+      "status": "open",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "knaller-30tage-gehen",
+      "hook": "Die 10.000 Schritte hat sich eine Werbekampagne ausgedacht – keine Ärzte.",
+      "world": "kitchen",
+      "score": 8,
+      "twist": "Ab 60 reichen 6.000–8.000 Schritte für den vollen Effekt.",
+      "facts": [
+        {
+          "fact": "10.000-Schritte-Ziel stammt aus einer Werbekampagne in Japan (Lancet-Metaanalyse).",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/"
+        },
+        {
+          "fact": "15 Studien, 47.471 Erwachsene: ~10.900 vs ~3.550 Schritte → rund 53 % geringeres Sterberisiko.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/"
+        },
+        {
+          "fact": "Ab 60 sinkt das Risiko bis ~6.000–8.000 Schritte, Jüngere bis ~8.000–10.000.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/"
+        },
+        {
+          "fact": "226.889 Menschen: je +1.000 Schritte/Tag 15 % weniger Sterberisiko.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37555441/"
+        },
+        {
+          "fact": "Herz-Kreislauf-Nutzen schon ab ~2.337 Schritten/Tag messbar.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37555441/"
+        },
+        {
+          "fact": "Stanford: Gehen steigerte bei 81 % die Kreativität im Ideen-Test.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24749966/"
+        }
+      ],
+      "format": "knaller",
+      "status": "open",
+      "added": "2026-12-18"
     }
   ]
 }
