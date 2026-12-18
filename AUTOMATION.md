@@ -83,11 +83,12 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 8 | Mitbewohner hängt am Strom (Wasserkocher) | A (erst Strom aus: Stecker/Sicherung; nicht anfassen, kein Wasser) | DGUV / DRK |
 | 9 | 3 Uhr nachts Kopfweh/Schwindel, Gastherme läuft (Kohlenmonoxid) | B (Fenster auf, alle raus, draußen 112) | BfR / co-macht-ko.de |
 | 10 | Kochendes Nudelwasser auf der Hand | C (kühles Leitungswasser, kein Eis; keine Butter/Mehl) | DRK / Stiftung Gesundheitswissen |
+| 11 | Nasenbluten hört nicht auf | B (Kopf nach vorn, weichen Teil der Nase 10–15 Min. zudrücken) | gesundheitsinformation.de (IQWiG) |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
 Fotorealistisch (Blender) ab 11.12. 13.12 Knaller Bettruhe (DLR-Studie, Schlafzimmer-Welt), 14.12 Teil 6 (Gas, Küchen-Welt).
-15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee (Küche, Stimme D, neu geschnitten Hook zuerst, id 467150811). 18.12 Teil 8 (Auflösung Verschlucken + Strom, erstmals mit Nick, neu geschnitten: Situation zuerst, Auflösung Teil 7 am Ende, id 468265375). 19.12 Knaller Salz (Küche, mit Nick, neu geschnitten Hook zuerst, id 469826707). 20.12 Teil 9 (Kohlenmonoxid nachts, Schlafzimmer, Hook zuerst, löst Strom auf, id 467005893). 21.12. Knaller 30 Tage keine Zahnbürste (Schlafzimmer, neues Format „X Tage“, id 472849127). 22.12. Teil 10 Verbrennung (Küche, löst CO mit B, id 474387641). 23.12. Knaller 14 Tage ohne Handy-Internet (id 474187705). Nächstes Überleben: Teil 11 Nasenbluten löst Verbrennung mit C auf.
+15.12 Knaller Wasser (Küche, id 460326333). 16.12 Teil 7 (Auflösung Gas + Verschlucken, id 460401590). 17.12 Knaller Kaffee (Küche, Stimme D, neu geschnitten Hook zuerst, id 467150811). 18.12 Teil 8 (Auflösung Verschlucken + Strom, erstmals mit Nick, neu geschnitten: Situation zuerst, Auflösung Teil 7 am Ende, id 468265375). 19.12 Knaller Salz (Küche, mit Nick, neu geschnitten Hook zuerst, id 469826707). 20.12 Teil 9 (Kohlenmonoxid nachts, Schlafzimmer, Hook zuerst, löst Strom auf, id 467005893). 21.12. Knaller 30 Tage keine Zahnbürste (Schlafzimmer, neues Format „X Tage“, id 472849127). 22.12. Teil 10 Verbrennung (Küche, löst CO mit B, id 474387641). 23.12. Knaller 14 Tage ohne Handy-Internet (id 474187705). 24.12. Teil 11 Nasenbluten (Schlafzimmer, löst Verbrennung mit C, id 474820404). Nächstes Überleben: Teil 12 löst Nasenbluten mit B auf.
 
 Ideen Überleben: Erdbeben (unter stabilen Tisch, nicht Türrahmen), Wohnungsbrand (kriechen),
 Treibsand (zurücklehnen, langsam), Eis eingebrochen, im Wald verlaufen (bleib stehen), Wüste ohne Wasser.
@@ -146,7 +147,7 @@ Render-Warteschlange: content/render_queue.txt (Schleife /tmp/claude-0/queue.sh,
 | 21.12. | Knaller 30 Tage keine Zahnbürste | eingeplant (472849127) |
 | 22.12. | Teil 10 Verbrennung (löst CO: B) | eingeplant (id 474387641) |
 | 23.12. | Knaller 14 Tage ohne Handy-Internet | eingeplant (id 474187705) |
-| 24.12. | Teil 11 Nasenbluten (löst 10: C) | Warteschlange |
+| 24.12. | Teil 11 Nasenbluten (löst 10: C) | eingeplant (id 474820404) |
 | 25.12. | Knaller 30 Tage kein Zucker | Warteschlange |
 | 26.12. | Teil 12 Krampfanfall (löst 11: B) | Warteschlange |
 | 27.12. | Knaller Schimmel | Warteschlange |

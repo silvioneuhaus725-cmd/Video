@@ -155,10 +155,12 @@
       ],
       "world": "bedroom",
       "score": 9,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "C falsch wird aus 'aufrecht + vorbeugen' abgeleitet, so formulieren. Riesiger Mythos (Kopf nach hinten) = guter Kommentar-Treiber.",
-      "story_id": "ueberleben-11-nasenbluten"
+      "story_id": "ueberleben-11-nasenbluten",
+      "metricool_id": 474820404,
+      "termin": "2026-12-24 20:00"
     },
     {
       "id": "ueberleben-verbrennung",
