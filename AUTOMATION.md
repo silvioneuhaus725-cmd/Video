@@ -82,7 +82,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 7 | Kumpel verschluckt sich, keine Luft | B (5 kräftige Schläge zwischen die Schulterblätter, dann Heimlich-Griff, 112) | ERC-Leitlinien, DRK |
 | 8 | Mitbewohner hängt am Strom (Wasserkocher) | A (erst Strom aus: Stecker/Sicherung; nicht anfassen, kein Wasser) | DGUV / DRK |
 | 9 | 3 Uhr nachts Kopfweh/Schwindel, Gastherme läuft (Kohlenmonoxid) | B (Fenster auf, alle raus, draußen 112) | BfR / co-macht-ko.de |
-| 10 | Kochendes Nudelwasser auf der Hand | C (kühles Leitungswasser, kein Eis; keine Butter/Mehl) | DRK / DGV |
+| 10 | Kochendes Nudelwasser auf der Hand | C (kühles Leitungswasser, kein Eis; keine Butter/Mehl) | DRK / Stiftung Gesundheitswissen |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
