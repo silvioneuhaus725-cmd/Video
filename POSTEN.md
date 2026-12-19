@@ -244,3 +244,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #krampfanfall #wissen
 ```
+
+## Mo 04.01. 20:00 – knaller-schimmel
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-schimmel.mp4
+
+```
+Was passiert, wenn du Schimmel einfach abschneidest? 🍞
+
+Das Gift, das du nicht siehst, überlebt sogar den Backofen.
+
+Hast du schon mal Schimmel abgeschnitten und weitergegessen? 👇
+
+#schimmel #lebensmittel #wissen #gesundheit
+```

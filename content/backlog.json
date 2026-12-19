@@ -363,10 +363,11 @@
       "cta_question": "Schneidest du Schimmel einfach ab oder fliegt bei dir alles in den Müll?",
       "world": "kitchen",
       "score": 8,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "Hartkäse-Ausnahme nur Verbraucherzentrale Bayern, BfR strenger -> BfR-Linie nehmen. Besitzer-Post 18.12. über Brot: nicht direkt daneben planen.",
-      "story_id": "knaller-schimmel"
+      "story_id": "knaller-schimmel",
+      "termin": "2027-01-04 20:00 (von Hand)"
     },
     {
       "id": "knaller-handy-bett",
