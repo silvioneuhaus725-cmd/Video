@@ -599,10 +599,11 @@
       ],
       "world": "bedroom",
       "score": 8,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-15",
       "notes": "Notruf-Grenze: DE-Vereinigung 5 Min, epi.ch schon ab 3 Min ärztliche Hilfe -> 'spätestens nach 5 Minuten'. Erster Anfall/Verletzung/Atemprobleme: immer ärztliche Hilfe. 'Zunge verschlucken' nicht als Fakt behaupten.",
-      "story_id": "ueberleben-12-krampfanfall"
+      "story_id": "ueberleben-12-krampfanfall",
+      "termin": "2027-01-03 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-wespe-allergie",

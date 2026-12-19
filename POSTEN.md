@@ -230,3 +230,17 @@ Wie viele Teelöffel Zucker isst du wohl am Tag? 👇
 
 #zucker #ernährung #wissen #experiment
 ```
+
+## So 03.01. 20:00 – ueberleben-12-krampfanfall
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-12-krampfanfall.mp4
+
+```
+Dein Kumpel bricht zusammen und krampft – würdest du das überleben? Teil 12 ⚠️
+
+Fast jeder macht jetzt instinktiv das Falsche.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #krampfanfall #wissen
+```
