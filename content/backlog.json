@@ -756,7 +756,7 @@
       "story_id": "knaller-14tage-handy",
       "notiz_render": "16.12. gerendert+geprüft (76.4 s, -14.1 LUFS, 93 %), wartet auf Termin (Metricool-Limit)",
       "metricool_id": 474187705,
-      "termin": "2026-12-23 20:00"
+      "termin": "2027-01-08 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-herzstillstand",
@@ -819,10 +819,11 @@
     {
       "id": "knaller-boeller",
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "knaller-boeller",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2026-12-31 20:00 (von Hand)"
     },
     {
       "id": "knaller-kater",

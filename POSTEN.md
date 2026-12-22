@@ -190,18 +190,18 @@ A, B oder C? 👇
 #erstehilfe #würdestdudasüberleben #verbrennung #wissen
 ```
 
-## Do 31.12. 20:00 – knaller-14tage-handy
+## Do 31.12. 20:00 – knaller-boeller
 
-Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-14tage-handy.mp4
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-boeller.mp4
 
 ```
-Was passiert mit deinem Kopf, wenn du 14 Tage kein Handy-Internet hast?
+Was macht ein einziger Böller mit deinem Ohr? 🎆
 
-Eine Studie hat genau das getestet.
+Bis zu 160 Dezibel – und die Haarzellen im Innenohr wachsen nicht nach.
 
-Würdest du 2 Wochen durchhalten? 👇
+Böllerst du an Silvester selbst? 👇
 
-#handy #wissen #experiment #psychologie
+#silvester #böller #tinnitus #wissen
 ```
 
 ## Fr 01.01. 20:00 – ueberleben-11-nasenbluten
@@ -299,4 +299,18 @@ Die meisten machen jetzt genau das, was sie umbringt.
 A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #brandschutz #wissen
+```
+
+## Fr 08.01. 20:00 – knaller-14tage-handy
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-14tage-handy.mp4
+
+```
+Was passiert mit deinem Kopf, wenn du 14 Tage kein Handy-Internet hast?
+
+Eine Studie hat genau das getestet.
+
+Würdest du 2 Wochen durchhalten? 👇
+
+#handy #wissen #experiment #psychologie
 ```
