@@ -406,10 +406,11 @@
       "cta_question": "Wie viele Minuten scrollst du abends noch im Bett?",
       "world": "bedroom",
       "score": 8,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "Studienlage gemischt – als Mythos-Check erzählen. Keine 55-%-Zahl.",
-      "story_id": "knaller-handy-bett"
+      "story_id": "knaller-handy-bett",
+      "termin": "2027-01-06 20:00 (von Hand)"
     },
     {
       "id": "knaller-energydrink",

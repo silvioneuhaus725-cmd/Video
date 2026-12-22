@@ -258,3 +258,21 @@ Hast du schon mal Schimmel abgeschnitten und weitergegessen? 👇
 
 #schimmel #lebensmittel #wissen #gesundheit
 ```
+
+## Di 05.01. 20:00 – ueberleben-13-herzstillstand
+
+(Video wird gerade gerendert – Link und Text trage ich hier ein, sobald es geprüft ist.)
+
+## Mi 06.01. 20:00 – knaller-handy-bett
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-handy-bett.mp4
+
+```
+Klaut dir das Handy im Bett wirklich den Schlaf? 📱
+
+Der wahre Täter hängt über deinem Kopf – und Blaulichtfilter bringen laut 17 Studien wahrscheinlich nichts.
+
+Um wie viel Uhr legst du dein Handy wirklich weg? 👇
+
+#schlaf #handy #blaulicht #wissen
+```
