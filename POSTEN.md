@@ -261,7 +261,17 @@ Hast du schon mal Schimmel abgeschnitten und weitergegessen? 👇
 
 ## Di 05.01. 20:00 – ueberleben-13-herzstillstand
 
-(Video wird gerade gerendert – Link und Text trage ich hier ein, sobald es geprüft ist.)
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-13-herzstillstand.mp4
+
+```
+Dein Vater liegt am Boden und atmet nicht mehr – würdest du das überleben? Teil 13 ⚠️
+
+Jetzt zählt jede Minute, und nur eine Antwort rettet ihn.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #wiederbelebung #wissen
+```
 
 ## Mi 06.01. 20:00 – knaller-handy-bett
 

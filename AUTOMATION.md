@@ -85,6 +85,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 10 | Kochendes Nudelwasser auf der Hand | C (kühles Leitungswasser, kein Eis; keine Butter/Mehl) | DRK / Stiftung Gesundheitswissen |
 | 11 | Nasenbluten hört nicht auf | B (Kopf nach vorn, weichen Teil der Nase 10–15 Min. zudrücken) | gesundheitsinformation.de (IQWiG) |
 | 12 | Kumpel krampft (Krampfanfall) | A (Gefährliches wegräumen, nicht festhalten, Uhr im Blick) | DRK |
+| 13 | Vater atmet nicht (Herzstillstand) | B (112 rufen, fest drücken 100–120×/Min.) | Herzstiftung, DRK |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
