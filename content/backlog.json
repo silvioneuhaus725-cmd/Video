@@ -1247,6 +1247,198 @@
       "status": "in_produktion",
       "added": "2026-12-18",
       "story_id": "knaller-schritte"
+    },
+    {
+      "id": "knaller-pickel-dreieck",
+      "format": "knaller",
+      "score": 9,
+      "world": "bedroom",
+      "hook": [
+        "Du drückst den Pickel über der Lippe aus",
+        "und das Blut von dort fließt",
+        "Richtung Gehirn."
+      ],
+      "twist": "Sehr selten gefährlich – aber die Venen dort haben keine Klappen.",
+      "question": "Ehrlich: Hast du schon mal einen Pickel im Gefahrendreieck ausgedrückt?",
+      "facts": [
+        {
+          "text": "Das sogenannte Gefahrendreieck reicht von den beiden Mundwinkeln hinauf bis zur Nasenwurzel zwischen den Augen.",
+          "source": "https://www.nzz.ch/wissenschaft/das-todesdreieck-im-gesicht-warum-pickel-nicht-ausdruecken-ld.10013920"
+        },
+        {
+          "text": "Die Gesichts- und Augenvenen in diesem Bereich haben keine Venenklappen und sind mit dem Sinus cavernosus verbunden, einem Blutleiter hinter den Augen im Schädelinneren.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK448177/"
+        },
+        {
+          "text": "Bei eitrigen Entzündungen an Nase und Oberlippe können Bakterien ins Gehirn verschleppt werden und eine Hirnhautentzündung oder eine lebensbedrohliche Sinusvenenthrombose auslösen.",
+          "source": "https://www.gesundheitsinformation.de/furunkel-und-karbunkel.html"
+        },
+        {
+          "text": "Die Thrombose im Sinus cavernosus ist so selten, dass sich kaum bestimmen lässt, wie oft sie vorkommt. Die häufigste Ursache ist wahrscheinlich eine Nasennebenhöhlenentzündung und kein Pickel.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK448177/"
+        },
+        {
+          "text": "Ein Oberarzt für Dermatologie am Universitätsspital Basel hat in 14 Berufsjahren nur einmal erlebt, dass eine Infektion im Gefahrendreieck schwere Probleme verursacht hat.",
+          "source": "https://www.nzz.ch/wissenschaft/das-todesdreieck-im-gesicht-warum-pickel-nicht-ausdruecken-ld.10013920"
+        },
+        {
+          "text": "Früher starben 80 bis 100 Prozent der Betroffenen. Dank Antibiotika und früher Diagnose sind es heute etwa 8 bis 13 Prozent.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK448177/"
+        },
+        {
+          "text": "Warnzeichen sind Kopfschmerzen, Fieber, eine geschwollene Augenpartie und Doppelbilder. Wer diese Beschwerden zusammen mit einer Entzündung im Dreieck hat, ist ein Notfall.",
+          "source": "https://www.nzz.ch/wissenschaft/das-todesdreieck-im-gesicht-warum-pickel-nicht-ausdruecken-ld.10013920"
+        },
+        {
+          "text": "Was du stattdessen tun solltest: den Pickel nicht anfassen und Furunkel im Gesicht niemals selbst ausdrücken. Größere Eiterbeulen öffnet der Arzt.",
+          "source": "https://www.gesundheitsinformation.de/furunkel-und-karbunkel.html"
+        }
+      ],
+      "notes": "Keine Häufigkeitszahl (StatPearls-Zahlen widersprüchlich). Mortalität 8–13 % gilt für alle Sinus-cavernosus-Thrombosen, nicht für Pickel. Nicht als 'Lebensgefahr' übertreiben.",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "knaller-kaugummi",
+      "format": "knaller",
+      "score": 8,
+      "world": "kitchen",
+      "hook": [
+        "Du verschluckst deinen Kaugummi",
+        "und in ihm kann dasselbe Gummi stecken",
+        "wie in einem Fahrradschlauch."
+      ],
+      "twist": "Keine 7 Jahre – aber Kinder mussten operiert werden.",
+      "question": "Wer hat dir als Kind erzählt, dass Kaugummi sieben Jahre im Magen bleibt?",
+      "facts": [
+        {
+          "text": "Die Kaumasse kann dein Körper nicht verdauen. Süßstoffe und Aromen im Kaugummi werden dagegen verarbeitet.",
+          "source": "https://www.akronchildrens.org/kidshealth/en/teens/swallow-gum.html"
+        },
+        {
+          "text": "Die US-Lebensmittelbehörde FDA erlaubt in Kaumasse unter anderem Butylkautschuk, der auch in Schläuchen von Reifen steckt.",
+          "source": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/"
+        },
+        {
+          "text": "Sieben Jahre bleibt er nicht in dir: Der Verdauungstrakt schiebt unverdauliche Dinge wie Kaugummi weiter, und sie kommen mit dem Stuhl wieder heraus.",
+          "source": "https://www.akronchildrens.org/kidshealth/en/teens/swallow-gum.html"
+        },
+        {
+          "text": "Ein Kinder-Gastroenterologe berichtet, dass Kaugummi bei Darmspiegelungen nur gelegentlich auftaucht und dann meist nicht älter als eine Woche ist.",
+          "source": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/"
+        },
+        {
+          "text": "In der Fachzeitschrift Pediatrics wurden 1998 drei Kinder beschrieben, bei denen verschluckter Kaugummi Darm oder Speiseröhre verstopft hatte.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/9685468/"
+        },
+        {
+          "text": "Zwei dieser Kinder bekamen Kaugummi als Belohnung und schluckten ihn regelmäßig. In ihrem Darm bildete sich ein klebriger Klumpen, den Ärzte entfernen mussten.",
+          "source": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/"
+        },
+        {
+          "text": "Bei einem anderthalbjährigen Mädchen hatte Kaugummi vier Münzen in der Speiseröhre zu einem Klumpen verklebt.",
+          "source": "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/"
+        },
+        {
+          "text": "Gefährlich wird es nur selten: bei einer großen Menge, vielen Stücken in kurzer Zeit oder zusammen mit Unverdaulichem wie Sonnenblumenkernschalen.",
+          "source": "https://www.akronchildrens.org/kidshealth/en/teens/swallow-gum.html"
+        }
+      ],
+      "notes": "'1–3 Tage' nicht belegt, weggelassen. Herkunft des 7-Jahre-Mythos unbekannt. Thema läuft auf Reels/Shorts oft.",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "knaller-sitzen",
+      "format": "knaller",
+      "score": 8,
+      "world": "bedroom",
+      "hook": [
+        "Du sitzt über 8 Stunden am Tag.",
+        "Dein Körper merkt sich das.",
+        "Und eine Studie mit über 1 Million Menschen zeigt, was hilft."
+      ],
+      "twist": "60–75 Minuten Bewegung am Tag gleichen es aus.",
+      "question": "Wie viele Stunden sitzt du an einem normalen Tag – ehrlich?",
+      "facts": [
+        {
+          "text": "Laut WHO hängt viel Sitzen bei Erwachsenen mit höherer Sterblichkeit zusammen, auch durch Herz-Kreislauf-Erkrankungen und Krebs, und mit mehr Typ-2-Diabetes.",
+          "source": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "text": "Wer sich zu wenig bewegt, hat laut WHO ein um 20 bis 30 Prozent höheres Sterberisiko als Menschen, die ausreichend aktiv sind.",
+          "source": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "text": "Weltweit erreichen 31 Prozent der Erwachsenen nicht die empfohlenen 150 Minuten moderate Bewegung pro Woche, rund 1,8 Milliarden Menschen.",
+          "source": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+        },
+        {
+          "text": "In einer Metaanalyse mit über 1 Million Menschen lag die Sterblichkeit bei Leuten, die mehr als 8 Stunden am Tag saßen und sich kaum bewegten, um 59 Prozent höher als in der aktivsten Gruppe, die unter 4 Stunden saß.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/27475271/"
+        },
+        {
+          "text": "In derselben Analyse schienen etwa 60 bis 75 Minuten moderate Bewegung pro Tag das höhere Sterberisiko durch langes Sitzen auszugleichen.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/27475271/"
+        },
+        {
+          "text": "In einer Analyse mit Bewegungssensoren hatte das Viertel mit der meisten Sitzzeit ein etwa 2,6-fach höheres Sterberisiko als das Viertel mit der wenigsten.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/31434697/"
+        },
+        {
+          "text": "In einem Experiment senkte lockeres Gehen von 2 Minuten alle 20 Minuten den Blutzucker nach dem Essen um rund ein Viertel, verglichen mit Sitzen ohne Pause.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/22374636/"
+        }
+      ],
+      "notes": "Beobachtungsstudien = Zusammenhang, keine sichere Ursache. Nicht '10 Stunden' sagen, Schwelle ist >8 h. Pausen-Studie nur 19 Personen.",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "knaller-vitamin-d",
+      "format": "knaller",
+      "score": 7,
+      "world": "bedroom",
+      "hook": [
+        "Von Oktober bis März passiert in deiner Haut fast nichts.",
+        "Die Sonne ist zu schwach für Vitamin D.",
+        "Und zu viele Pillen machen es nicht besser."
+      ],
+      "twist": "Durch Sonne kannst du nicht überdosieren, durch Pillen schon.",
+      "question": "Nimmst du im Winter Vitamin D – oder setzt du auf Sonne und Fisch?",
+      "facts": [
+        {
+          "text": "In Deutschland reicht die Sonne von Oktober bis März nicht aus, damit die Haut genug Vitamin D bilden kann.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Der Körper speichert Vitamin D im Fett- und Muskelgewebe und kann damit einen Teil des Winters überbrücken.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Bei genug Sonne kommen 80 bis 90 Prozent unseres Vitamin D aus der eigenen Haut. Normales Essen liefert in Deutschland nur etwa 2 bis 4 Mikrogramm pro Tag.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Bei etwa 15 Prozent der Erwachsenen in Deutschland liegt der Vitamin-D-Wert unter 30 nmol/l, also im Bereich mit Mangel-Risiko. Weitere 41 Prozent liegen im suboptimalen Bereich.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Ein lange anhaltender, schwerer Mangel kann bei Erwachsenen die Knochen weich machen (Osteomalazie).",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Ob Müdigkeit oder Stimmungstiefs direkt vom Vitamin-D-Mangel kommen, ist laut BfR nicht belegt.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        },
+        {
+          "text": "Durch Sonne kann man Vitamin D nicht überdosieren, durch Präparate schon. Das BfR rät zu höchstens etwa 20 Mikrogramm (800 IE) pro Tag; langfristig 100 Mikrogramm oder mehr kann schaden, bis hin zu Nierenschäden.",
+          "source": "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+        }
+      ],
+      "notes": "Nicht 'über die Hälfte hat Mangel' sagen. Keine Krebs/Depression-Versprechen.",
+      "status": "open",
+      "added": "2026-12-22"
     }
   ]
 }
