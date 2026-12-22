@@ -286,3 +286,17 @@ Um wie viel Uhr legst du dein Handy wirklich weg? 👇
 
 #schlaf #handy #blaulicht #wissen
 ```
+
+## Do 07.01. 20:00 – ueberleben-14-rauch
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-14-rauch.mp4
+
+```
+Nachts ist das ganze Treppenhaus voller Rauch – würdest du das überleben? Teil 14 🔥
+
+Die meisten machen jetzt genau das, was sie umbringt.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #brandschutz #wissen
+```

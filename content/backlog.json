@@ -770,10 +770,11 @@
     {
       "id": "ueberleben-rauch",
       "format": "ueberleben",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "ueberleben-14-rauch",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-07 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-alkohol",
