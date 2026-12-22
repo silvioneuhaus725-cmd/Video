@@ -1,5 +1,5 @@
 {
-  "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added. | Trend-Check 18.12.: DE-TikTok Wissen/Körper läuft \"Was passiert wirklich in deinem Körper, wenn du jeden Tag…\" – passt zu X-Tage-Knallern.",
+  "_info": "Themenvorrat. Rechercheur füllt auf (mind. 10 offen), Produzent nimmt höchsten Score und setzt status auf done. Felder: id, format (knaller|ueberleben), hook, facts [{text, source}], world, score, status (open|done), added. | Trend-Check 18.12.: DE-TikTok Wissen/Körper läuft \"Was passiert wirklich in deinem Körper, wenn du jeden Tag…\" – passt zu X-Tage-Knallern. Trend 22.12. (Stichprobe TikTok DE): 'Was passiert in deinem Körper, wenn du X isst/nimmst' (@innenblick bis 1,6 Mio.), Solarium (~400k, Dez.), Pups/Niesen zurückhalten (~120k).",
   "topics": [
     {
       "id": "ueberleben-8-strom",
@@ -1437,6 +1437,147 @@
         }
       ],
       "notes": "Nicht 'über die Hälfte hat Mangel' sagen. Keine Krebs/Depression-Versprechen.",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ueberleben-zahn",
+      "format": "ueberleben",
+      "score": 8,
+      "world": "bedroom",
+      "correct": "C",
+      "hook": "Ein Zahn fliegt raus – und die nächsten Minuten entscheiden, ob du ihn behältst.",
+      "situation": "Du kassierst beim Sport einen Ellbogen ins Gesicht. Dein Schneidezahn liegt komplett mit Wurzel vor dir auf dem Boden, dein Mund blutet. Was machst du mit dem Zahn?",
+      "answers": {
+        "A": "Gründlich sauber machen, am besten mit Seife oder Desinfektionsmittel",
+        "B": "Trocken in ein Taschentuch wickeln und einstecken",
+        "C": "Nur an der Krone anfassen, nicht reinigen, in Zahnrettungsbox oder kalte H-Milch, sofort zum Zahnarzt"
+      },
+      "facts": [
+        {
+          "text": "Einen ausgeschlagenen Zahn darf man nur an der Zahnkrone anfassen, die Zahnwurzel sollte man nicht berühren.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html"
+        },
+        {
+          "text": "Den Zahn auf keinen Fall reinigen und nicht desinfizieren. Nur sehr schmutzige Zähne mit Leitungswasser abspülen.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html"
+        },
+        {
+          "text": "Am besten kommt der Zahn in eine Zahnrettungsbox. Alternativ in kalte H-Milch oder in Kunststofffolie wie einen Gefrierbeutel oder saubere Frischhaltefolie.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html"
+        },
+        {
+          "text": "Die Wurzeloberfläche darf nicht austrocknen, der Zahn muss sofort feucht gehalten werden.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_fuer_alle_faelle-die_zahnrettungsbox.html"
+        },
+        {
+          "text": "In einer Zahnrettungsbox überleben die Zellen im Zahnhaltegewebe bei Zimmertemperatur mindestens 24 Stunden. Die Box gibt es in Apotheken.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_fuer_alle_faelle-die_zahnrettungsbox.html"
+        },
+        {
+          "text": "Nach jedem Zahnunfall sollte man sofort zum Zahnarzt, auch wenn keine Schäden zu sehen sind.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_fuer_alle_faelle-die_zahnrettungsbox.html"
+        },
+        {
+          "text": "Blutet es im Mund, hilft es, auf ein Taschentuch oder eine Mullbinde zu beißen.",
+          "source": "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html"
+        }
+      ],
+      "notes": "Keine Minutenzahl fürs Zeitfenster (nur unseriös belegt). 'In Wasser legen' NICHT als falsche Antwort nehmen. Milchzähne nicht wieder einsetzen (NHS).",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ueberleben-akku-brand",
+      "format": "ueberleben",
+      "score": 9,
+      "world": "bedroom",
+      "correct": "B",
+      "hook": "Deine Powerbank fängt an zu qualmen – das Falsche zu tun, kann richtig wehtun.",
+      "situation": "Du liegst im Bett, die Powerbank lädt neben dir auf der Decke. Plötzlich zischt sie, bläht sich auf und qualmt, es riecht beißend. Was tust du?",
+      "answers": {
+        "A": "Schnell mit der Hand packen und aus dem Fenster werfen",
+        "B": "Abstand halten, nicht anfassen, bei starkem Rauch raus und 112 rufen",
+        "C": "Kissen oder Bettdecke draufdrücken, um die Flammen zu ersticken"
+      },
+      "facts": [
+        {
+          "text": "Wenn ein Akku brennt, sollte man unbedingt Abstand halten und ihn auf keinen Fall berühren.",
+          "source": "https://www.rauchmelder-lebensretter.de/akkubraende-verhindern-und-sicher-loeschen/"
+        },
+        {
+          "text": "Bei starker Rauchentwicklung oder wenn Gas austritt, sofort den Raum verlassen. Das Gas eines brennenden Akkus ist giftig.",
+          "source": "https://lfv-sachsen.de/verband/facharbeit/brandschutztipps/braende-von-akkus/"
+        },
+        {
+          "text": "Akkubrände können teils explosionsartig abbrennen und dabei brennende Teile umherschleudern.",
+          "source": "https://lfv-sachsen.de/verband/facharbeit/brandschutztipps/braende-von-akkus/"
+        },
+        {
+          "text": "Beschädigte und sogar schon entzündete Lithium-Ionen-Akkus können sich noch Tage später von selbst wieder entzünden.",
+          "source": "https://lfv-sachsen.de/verband/facharbeit/brandschutztipps/braende-von-akkus/"
+        },
+        {
+          "text": "Laut Feuerwehr München treten Brände durch Lithium-Ionen-Akkus seit einigen Jahren immer häufiger auf.",
+          "source": "https://www.ffw-muenchen.de/aktuelles/neuigkeiten/details/gefahr-durch-lithium-ionen-akkus-und-verhalten-im-brandfall-202205130944/"
+        },
+        {
+          "text": "Beim thermischen Durchgehen gibt der Akku seine Energie schlagartig ab und geht sehr schnell und heftig in Flammen auf; brennbares Material in der Nähe kann einen Wohnungsbrand auslösen.",
+          "source": "https://www.ffw-muenchen.de/aktuelles/neuigkeiten/details/gefahr-durch-lithium-ionen-akkus-und-verhalten-im-brandfall-202205130944/"
+        },
+        {
+          "text": "Powerbanks nicht unter Kissen oder Decken laden, damit es keinen Hitzestau gibt. Aufgeblähte Powerbanks nicht mehr benutzen.",
+          "source": "https://www.rauchmelder-lebensretter.de/akkubraende-verhindern-und-sicher-loeschen/"
+        }
+      ],
+      "notes": "Wasser: Quellen widersprechen sich, im Video nicht thematisieren. Keine Fallzahlen belegt.",
+      "status": "open",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ueberleben-pilze",
+      "format": "ueberleben",
+      "score": 6,
+      "world": "kitchen",
+      "correct": "A",
+      "hook": "Selbst gesammelte Pilze, Stunden später Bauchkrämpfe – jetzt zählt jede Entscheidung.",
+      "situation": "Dein Mitbewohner hat mittags selbst gesammelte Pilze gebraten. Abends hat er starke Bauchkrämpfe, ihm ist übel und er erbricht. In der Küche liegen noch Pilzreste. Was machst du?",
+      "answers": {
+        "A": "112 oder Giftnotruf, Pilzreste aufheben, alle Mitesser warnen",
+        "B": "Salzwasser geben, damit er alles rauskotzt",
+        "C": "Ein großes Glas Milch, das neutralisiert das Gift"
+      },
+      "facts": [
+        {
+          "text": "Bei schweren Symptomen den Rettungsdienst unter 112 rufen, bei leichten Symptomen den Giftnotruf kontaktieren.",
+          "source": "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen"
+        },
+        {
+          "text": "Keine Hausmittel: kein Erbrechen auslösen, keine Milch trinken lassen, kein Salzwasser geben.",
+          "source": "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen"
+        },
+        {
+          "text": "Laut BfR kann Erbrechen gefährlich sein, wenn Erbrochenes in die Atemwege gelangt. Milch kann die Aufnahme von Giften sogar fördern.",
+          "source": "https://idw-online.de/de/news880483"
+        },
+        {
+          "text": "Pilzreste vom Putzen oder von der Mahlzeit, unter Umständen auch Erbrochenes, aufheben. Sie helfen bei der Bestimmung des Pilzes.",
+          "source": "https://idw-online.de/de/news880483"
+        },
+        {
+          "text": "Das BfR schätzt, dass Knollenblätterpilze für mindestens 80 Prozent aller tödlichen Pilzvergiftungen in Deutschland verantwortlich sind. Schon ein Bruchteil einer Pilzmahlzeit kann tödlich sein.",
+          "source": "https://idw-online.de/de/news880483"
+        },
+        {
+          "text": "Das Gift des Knollenblätterpilzes wirkt erst mehrere Stunden nach dem Essen; nach ein bis zwei Tagen wird die Leber geschädigt.",
+          "source": "https://idw-online.de/de/news856552"
+        },
+        {
+          "text": "Alle, die mitgegessen haben, sollten sich ebenfalls ärztlich untersuchen lassen, auch ohne Symptome.",
+          "source": "https://idw-online.de/de/news880483"
+        }
+      ],
+      "notes": "Saisonthema (Herbst), daher niedriger Score. Keine Stunden-Latenzzahl.",
       "status": "open",
       "added": "2026-12-22"
     }
