@@ -779,10 +779,11 @@
     {
       "id": "ueberleben-alkohol",
       "format": "ueberleben",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "ueberleben-15-alkohol",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-09 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-nuss",

@@ -87,6 +87,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 12 | Kumpel krampft (Krampfanfall) | A (Gefährliches wegräumen, nicht festhalten, Uhr im Blick) | DRK |
 | 13 | Vater atmet nicht (Herzstillstand) | B (112 rufen, fest drücken 100–120×/Min.) | Herzstiftung, DRK |
 | 14 | Treppenhaus voller Rauch | C (Tür zu, Ritzen nass abdichten, 112, ans Fenster) | DFV/vfdb, Berliner Feuerwehr |
+| 15 | Kumpel bewusstlos nach Alkohol | A (Stabile Seitenlage, 112, nicht allein lassen) | Spektrum, AOK, Thieme |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.

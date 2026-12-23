@@ -314,3 +314,17 @@ Würdest du 2 Wochen durchhalten? 👇
 
 #handy #wissen #experiment #psychologie
 ```
+
+## Sa 09.01. 20:00 – ueberleben-15-alkohol
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-15-alkohol.mp4
+
+```
+Dein Kumpel hat zu viel getrunken und wird nicht mehr wach – würdest du das überleben? Teil 15 🍾
+
+Alle sagen „lass ihn schlafen“. Hast du recht, wenn du auf sie hörst?
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #alkohol #wissen
+```
