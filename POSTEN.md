@@ -328,3 +328,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #alkohol #wissen
 ```
+
+## So 10.01. 20:00 – knaller-kater
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-kater.mp4
+
+```
+Hilft viel Wasser wirklich gegen den Kater? 🤕
+
+Forscher sagen: Dein Kater hat mit zu wenig Wasser kaum etwas zu tun – und auch Konterbier und Elektrolytpulver sind nicht belegt.
+
+Was ist dein Geheimtipp gegen den Kater? 👇
+
+#kater #alkohol #mythos #wissen
+```

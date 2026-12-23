@@ -829,10 +829,11 @@
     {
       "id": "knaller-kater",
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "knaller-kater",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-10 20:00 (von Hand)"
     },
     {
       "id": "knaller-30tage-alkohol",
