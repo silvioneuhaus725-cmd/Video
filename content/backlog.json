@@ -457,10 +457,11 @@
       "cta_question": "Wie viele Energydrinks hast du schon mal an einem Tag getrunken? Ehrlich!",
       "world": "bedroom",
       "score": 7,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "Nicht 'Energydrinks töten' sagen. Score gesenkt: zu nah am Kaffee-Video (17.12.), frühestens Januar.",
-      "story_id": "knaller-energydrink"
+      "story_id": "knaller-energydrink",
+      "termin": "2027-01-14 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-eis",
