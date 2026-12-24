@@ -797,10 +797,11 @@
     {
       "id": "ueberleben-schlaganfall",
       "format": "ueberleben",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "ueberleben-17-schlaganfall",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-13 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-unterzucker",

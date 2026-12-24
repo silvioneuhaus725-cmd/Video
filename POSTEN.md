@@ -370,3 +370,17 @@ Machst du beim Dry January mit? 👇
 
 #dryjanuary #alkohol #gesundheit #wissen
 ```
+
+## Mi 13.01. 20:00 – ueberleben-17-schlaganfall
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-17-schlaganfall.mp4
+
+```
+Dein Opa redet plötzlich verwaschen und sein Mundwinkel hängt – würdest du das überleben? Teil 17 ⚠️
+
+Er sagt „geht schon wieder“. Glaubst du ihm?
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #schlaganfall #wissen
+```
