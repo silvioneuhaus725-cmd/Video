@@ -839,10 +839,11 @@
     {
       "id": "knaller-30tage-alkohol",
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "knaller-30tage-alkohol",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-12 20:00 (von Hand)"
     },
     {
       "id": "knaller-30tage-kaltduschen",

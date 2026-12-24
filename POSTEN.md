@@ -356,3 +356,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #allergie #wissen
 ```
+
+## Di 12.01. 20:00 – knaller-30tage-alkohol
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-30tage-alkohol.mp4
+
+```
+Was passiert mit dir, wenn du 30 Tage keinen Alkohol trinkst? 🍺
+
+Nach einem Monat waren in einer Studie Blutdruck und Zuckerstoffwechsel messbar besser.
+
+Machst du beim Dry January mit? 👇
+
+#dryjanuary #alkohol #gesundheit #wissen
+```
