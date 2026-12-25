@@ -852,10 +852,11 @@
     {
       "id": "knaller-30tage-kaltduschen",
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "knaller-30tage-kaltduschen",
       "added": "2026-12-17",
-      "notes": "Monatsproduktion; Quellen in stories.json"
+      "notes": "Monatsproduktion; Quellen in stories.json",
+      "termin": "2027-01-16 20:00 (von Hand)"
     },
     {
       "id": "knaller-lueften",
