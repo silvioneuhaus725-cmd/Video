@@ -412,3 +412,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #diabetes #wissen
 ```
+
+## Sa 17.01. 20:00 – ueberleben-19-blutung
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-19-blutung.mp4
+
+```
+Das Messer rutscht ab und es hört nicht auf zu bluten – würdest du das überleben? 🔪
+
+Starke Blutung in der Küche – du hast 5 Sekunden.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #blutung #wissen
+```
