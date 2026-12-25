@@ -413,7 +413,7 @@ A, B oder C – was machst du? 👇
 #erstehilfe #würdestdudasüberleben #diabetes #wissen
 ```
 
-## Fr 16.01. 20:00 – knaller-30tage-kaltduschen
+## Sa 16.01. 20:00 – knaller-30tage-kaltduschen
 
 Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-30tage-kaltduschen.mp4
 
@@ -427,7 +427,7 @@ Würdest du 30 Tage kalt duschen? 👇
 #kaltduschen #challenge #gesundheit #wissen
 ```
 
-## Sa 17.01. 20:00 – ueberleben-19-blutung
+## So 17.01. 20:00 – ueberleben-19-blutung
 
 Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-19-blutung.mp4
 
