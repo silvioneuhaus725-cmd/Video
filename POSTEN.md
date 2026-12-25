@@ -398,3 +398,17 @@ Wie viele Dosen hast du schon mal an einem Tag getrunken? 👇
 
 #energydrink #koffein #gesundheit #wissen
 ```
+
+## Fr 15.01. 20:00 – ueberleben-18-unterzucker
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-18-unterzucker.mp4
+
+```
+Dein Mitbewohner zittert, schwitzt und redet wirr – würdest du das überleben? 🍬
+
+Er hat Diabetes, ist noch wach – und du hast 5 Sekunden.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #diabetes #wissen
+```
