@@ -9144,6 +9144,18 @@
     ]
    },
    {
+    "say": "Stell dir das mal vor: nur dreißig Sekunden am Morgen. Das ist kürzer als ein Song im Radio. Und trotzdem dieser Effekt.",
+    "scene": "room",
+    "shot": "clock",
+    "ev": {},
+    "big": "30 SEK.",
+    "big_size": 150,
+    "hot": [
+     "dreißig",
+     "effekt."
+    ]
+   },
+   {
     "say": "Und jetzt du: Würdest du dreißig Tage kalt duschen? Schreib's in die Kommentare. Und folg mir. Denn dreißig Sekunden reichen schon.",
     "scene": "room",
     "shot": "wide",
