@@ -440,3 +440,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #blutung #wissen
 ```
+
+## Mo 18.01. 20:00 – knaller-lueften
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-lueften.mp4
+
+```
+Was passiert nachts mit der Luft, wenn dein Fenster zu ist? 🪟
+
+In echten Schlafzimmern wurden nachts bis zu 4.300 ppm CO₂ gemessen – mehr als das Doppelte vom Grenzwert.
+
+Schläfst du mit offenem oder geschlossenem Fenster? 👇
+
+#lüften #schlaf #gesundheit #wissen
+```
