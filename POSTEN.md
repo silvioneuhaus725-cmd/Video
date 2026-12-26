@@ -454,3 +454,17 @@ Schläfst du mit offenem oder geschlossenem Fenster? 👇
 
 #lüften #schlaf #gesundheit #wissen
 ```
+
+## Di 19.01. 20:00 – ueberleben-20-auge
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-20-auge.mp4
+
+```
+Backofenreiniger spritzt dir ins Auge – würdest du das überleben? 👁️
+
+Es brennt wie Feuer, du siehst nichts mehr – und du hast 5 Sekunden.
+
+A, B oder C – was machst du? 👇
+
+#erstehilfe #würdestdudasüberleben #auge #wissen
+```

@@ -905,9 +905,10 @@
           "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
         }
       ],
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "ueberleben-20-auge"
+      "story_id": "ueberleben-20-auge",
+      "termin": "2027-01-19 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-verschluckt",

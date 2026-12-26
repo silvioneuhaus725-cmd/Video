@@ -92,6 +92,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 17 | Opa redet verwaschen (Schlaganfall) | B (Lächeln, Arme hoch, Satz nachsprechen → 112, FAST-Test) | Schlaganfall-Hilfe |
 | 18 | Mitbewohner mit Diabetes zittert, wach (Unterzucker) | A (Traubenzucker oder Saft geben, wenn wach und schluckt; sonst 112) | DRK, diabinfo, Malteser |
 | 19 | Messer rutscht ab, starke Blutung an der Hand | C (sauberes Tuch drauf, fest drücken, bei starker Blutung 112) | DRK |
+| 20 | Backofenreiniger spritzt ins Auge (Verätzung) | B (10–15 Minuten unter fließendem Wasser spülen, dann Arzt/112) | gesund.bund.de, DRK, Augenärzte (BVA) |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
