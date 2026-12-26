@@ -10205,6 +10205,18 @@
     ]
    },
    {
+    "say": "Denk mal kurz drüber nach: so ein kleines Stäbchen aus Watte. Und trotzdem landen so viele Kinder damit in der Notaufnahme.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "big": "NOTAUFNAHME",
+    "big_size": 110,
+    "hot": [
+     "kleines",
+     "notaufnahme."
+    ]
+   },
+   {
     "say": "Also: Nur außen sauber machen. Und wenn es im Ohr drückt, geh zum HNO-Arzt.",
     "scene": "room",
     "shot": "wide",
