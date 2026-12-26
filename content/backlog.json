@@ -949,9 +949,10 @@
         }
       ],
       "notes": "Nicht 'Spülmaschinentab = ätzend' behaupten (nicht belegt).",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "ueberleben-21-verschluckt"
+      "story_id": "ueberleben-21-verschluckt",
+      "termin": "2027-01-21 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-asthma",

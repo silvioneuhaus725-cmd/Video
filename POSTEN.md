@@ -482,3 +482,17 @@ Hältst du dir beim Niesen die Nase zu? 👇
 
 #niesen #gesundheit #wasistwenn #wissen
 ```
+
+## Do 21.01. 20:00 – ueberleben-21-verschluckt
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-21-verschluckt.mp4
+
+```
+Dein kleiner Bruder hat Abflussreiniger getrunken – was machst du? ☠️
+
+Würdest du das überleben? Teil 21 – plus die Auflösung von Teil 20.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #vergiftung #wissen
+```
