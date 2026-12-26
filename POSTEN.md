@@ -468,3 +468,17 @@ A, B oder C – was machst du? 👇
 
 #erstehilfe #würdestdudasüberleben #auge #wissen
 ```
+
+## Mi 20.01. 20:00 – knaller-niesen
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-niesen.mp4
+
+```
+Was passiert, wenn du ein Niesen unterdrückst? 🤧
+
+Ein Mann hielt sich dabei Nase und Mund zu – und hatte danach einen Riss im Hals.
+
+Hältst du dir beim Niesen die Nase zu? 👇
+
+#niesen #gesundheit #wasistwenn #wissen
+```

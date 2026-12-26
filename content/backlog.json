@@ -1113,9 +1113,10 @@
         }
       ],
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "knaller-niesen"
+      "story_id": "knaller-niesen",
+      "termin": "2027-01-20 20:00 (von Hand)"
     },
     {
       "id": "knaller-wattestaebchen",
