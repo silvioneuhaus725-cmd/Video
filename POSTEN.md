@@ -552,3 +552,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #ohnmacht #wissen
 ```
+
+## Di 26.01. 20:00 – knaller-fingerknacken
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-fingerknacken.mp4
+
+```
+Was passiert eigentlich, wenn du mit den Fingern knackst? 🤞
+
+Forscher haben das Knacken im MRT gefilmt – und es ist keine platzende Blase.
+
+Knackst du gerade mit? 👇
+
+#fingerknacken #körper #wasistwenn #wissen
+```
