@@ -1192,9 +1192,10 @@
       ],
       "notes": "Nicht mit knaller-schlaf doppeln: Fokus Promille-Vergleich + Amyloid.",
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "knaller-24h-wach"
+      "story_id": "knaller-24h-wach",
+      "termin": "2027-01-24 20:00 (von Hand)"
     },
     {
       "id": "knaller-fingerknacken",

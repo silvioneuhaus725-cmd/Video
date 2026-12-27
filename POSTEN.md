@@ -524,3 +524,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #asthma #wissen
 ```
+
+## So 24.01. 20:00 – knaller-24h-wach
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-24h-wach.mp4
+
+```
+Was passiert mit dir, wenn du 24 Stunden wach bleibst? 🥱
+
+Nach 24 Stunden ohne Schlaf reagiert dein Gehirn ungefähr wie mit einem Promille.
+
+Wie lange warst du schon mal am Stück wach? 👇
+
+#schlaf #gehirn #wasistwenn #wissen
+```
