@@ -497,6 +497,20 @@ A, B oder C? Schreib's in die Kommentare 👇
 #erstehilfe #würdestdudasüberleben #vergiftung #wissen
 ```
 
+## Fr 22.01. 20:00 – knaller-wattestaebchen
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-wattestaebchen.mp4
+
+```
+Was passiert in deinem Ohr, wenn du Wattestäbchen benutzt? 👂
+
+In den USA landeten über 260.000 Kinder mit Wattestäbchen-Verletzungen in der Notaufnahme.
+
+Wattestäbchen – ja oder nein? 👇
+
+#ohren #gesundheit #wasistwenn #wissen
+```
+
 ## Sa 23.01. 20:00 – ueberleben-22-asthma
 
 Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-22-asthma.mp4

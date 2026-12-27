@@ -1153,9 +1153,10 @@
         }
       ],
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "knaller-wattestaebchen"
+      "story_id": "knaller-wattestaebchen",
+      "termin": "2027-01-22 20:00 (von Hand)"
     },
     {
       "id": "knaller-24h-wach",
