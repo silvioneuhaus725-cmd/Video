@@ -538,3 +538,17 @@ Wie lange warst du schon mal am Stück wach? 👇
 
 #schlaf #gehirn #wasistwenn #wissen
 ```
+
+## Mo 25.01. 20:00 – ueberleben-23-ohnmacht
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-23-ohnmacht.mp4
+
+```
+Deine Mitbewohnerin kippt einfach um – was machst du? 😵
+
+Würdest du das überleben? Teil 23 – plus die Auflösung von Teil 22.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #ohnmacht #wissen
+```

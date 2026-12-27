@@ -1035,9 +1035,10 @@
           "url": "https://www.adac.de/gesundheit/krankheiten/ohnmacht-synkope-erste-hilfe/"
         }
       ],
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "ueberleben-23-ohnmacht"
+      "story_id": "ueberleben-23-ohnmacht",
+      "termin": "2027-01-25 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-gehirnerschuetterung",
