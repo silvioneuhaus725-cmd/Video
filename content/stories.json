@@ -11329,5 +11329,364 @@
     ]
    }
   ]
- }
+ },
+{
+ "id": "ueberleben-25-akku",
+ "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+ "part": 25,
+ "hook": [
+  "POWERBANK QUALMT.",
+  "IM BETT.",
+  "Was machst du?"
+ ],
+ "cards": {
+  "kopf": [
+   "Warnzeichen? Sofort 112",
+   "Nur bei Blut zum Arzt",
+   "Abschütteln, weitermachen"
+  ],
+  "akku": [
+   "Packen, aus dem Fenster werfen",
+   "Abstand, nicht anfassen, raus, 112",
+   "Bettdecke draufdrücken"
+  ]
+ },
+ "hook_emoji": "🔋",
+ "world": "blender:bedroom",
+ "hook_shot": "bed",
+ "hook_ev": {},
+ "samples": 8,
+ "sources": [
+  "https://www.rauchmelder-lebensretter.de/akkubraende-verhindern-und-sicher-loeschen/",
+  "https://lfv-sachsen.de/verband/facharbeit/brandschutztipps/braende-von-akkus/",
+  "https://www.ffw-muenchen.de/aktuelles/neuigkeiten/details/gefahr-durch-lithium-ionen-akkus-und-verhalten-im-brandfall-202205130944/",
+  "https://gesund.bund.de/gehirnerschuetterung-erwachsene"
+ ],
+ "beats": [
+  {
+   "say": "Du liegst im Bett. Deine Powerbank lädt neben dir auf der Decke.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "decke."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Plötzlich zischt sie. Sie bläht sich auf. Und dann qualmt sie. Es riecht beißend.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "boom": true,
+   "tag": "TEIL 25",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "qualmt",
+    "beißend."
+   ],
+   "big": "QUALM!",
+   "big_size": 150,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Akkus können explosionsartig abbrennen. Und dabei brennende Teile durch den Raum schleudern.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "explosionsartig"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und dein Bett brennt verdammt gut.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "brennt"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+  },
+  {
+   "say": "Antwort A: Schnell packen und aus dem Fenster werfen.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "cards": "akku",
+   "card_in": 1
+  },
+  {
+   "say": "Antwort B: Abstand halten, nicht anfassen. Bei starkem Rauch raus und 112.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "akku",
+   "card_in": 2
+  },
+  {
+   "say": "Oder C: Bettdecke draufdrücken, um die Flammen zu ersticken.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "cards": "akku",
+   "card_in": 3
+  },
+  {
+   "countdown": true,
+   "scene": "room",
+   "cards": "akku",
+   "shot": "wide",
+   "ev": {}
+  },
+  {
+   "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil sechsundzwanzig.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "a,",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "say": "Und jetzt die Auflösung von Teil vierundzwanzig: dein Kumpel mit dem Kopf auf Glatteis. Richtig war A: Bei solchen Warnzeichen sofort 112.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "kopf",
+   "reveal": true,
+   "correct": 0,
+   "tag": "AUFLÖSUNG TEIL 24"
+  },
+  {
+   "say": "Verwirrt, Gedächtnislücke, Erbrechen. Das sind genau die Zeichen, bei denen das Gesundheitsministerium sagt: Notarzt.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "notarzt."
+   ]
+  },
+  {
+   "say": "Kein Blut heißt gar nichts. Äußere Verletzungen müssen nicht sichtbar sein.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "nichts."
+   ],
+   "big": "KEIN BLUT? EGAL!",
+   "big_size": 110,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und manche Beschwerden kommen erst ein bis zwei Tage später. Deshalb wird oft vierundzwanzig Stunden im Krankenhaus überwacht.",
+   "scene": "room",
+   "shot": "clock",
+   "ev": {},
+   "w": {
+    "clock": "23:40"
+   },
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "später."
+   ]
+  },
+  {
+   "say": "Folg mir. Sonst liegt deine Powerbank irgendwann qualmend neben dir, und du greifst einfach zu.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "folg"
+   ]
+  }
+ ]
+},
+{
+ "id": "knaller-pickel-dreieck",
+ "format": "knaller",
+ "hook": [
+  "PICKEL ÜBER DER LIPPE?",
+  "GEFAHRENDREIECK.",
+  "Was Ärzte darüber sagen."
+ ],
+ "world": "blender:bedroom",
+ "samples": 8,
+ "hook_shot": "desk",
+ "hook_ev": {},
+ "hook_emoji": "😬",
+ "sources": [
+  "https://www.nzz.ch/wissenschaft/das-todesdreieck-im-gesicht-warum-pickel-nicht-ausdruecken-ld.10013920",
+  "https://www.ncbi.nlm.nih.gov/books/NBK448177/",
+  "https://www.gesundheitsinformation.de/furunkel-und-karbunkel.html"
+ ],
+ "beats": [
+  {
+   "say": "Da ist ein Pickel. Genau über deiner Oberlippe. Und du drückst ihn einfach aus.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "oberlippe."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Was passiert eigentlich, wenn du einen Pickel genau an dieser Stelle ausdrückst?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Ärzte nennen diese Zone das Gefahrendreieck. Von deinen Mundwinkeln hoch bis zur Nasenwurzel zwischen den Augen.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "big": "GEFAHRENDREIECK",
+   "big_size": 100,
+   "hot": [
+    "gefahrendreieck."
+   ]
+  },
+  {
+   "say": "Die Venen dort haben keine Klappen. Das Blut kann also auch in die andere Richtung fließen.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "klappen."
+   ]
+  },
+  {
+   "say": "Und sie sind mit einem Blutleiter verbunden, der hinter deinen Augen liegt. Im Inneren deines Schädels.",
+   "scene": "danger",
+   "shot": "window",
+   "ev": {},
+   "hot": [
+    "schädels."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "Bei eitrigen Entzündungen an Nase und Oberlippe können Bakterien so bis ins Gehirn verschleppt werden.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "gehirn"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Dann droht eine Hirnhautentzündung oder ein Blutgerinnsel in diesem Blutleiter. Und das ist lebensgefährlich.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "lebensgefährlich."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Früher starben an so einem Gerinnsel achtzig bis hundert Prozent. Heute, dank Antibiotika, sind es etwa acht bis dreizehn Prozent.",
+   "scene": "room",
+   "shot": "clock",
+   "ev": {},
+   "big": "8–13 %",
+   "big_size": 150,
+   "hot": [
+    "antibiotika,"
+   ]
+  },
+  {
+   "say": "Aber keine Panik: Das ist extrem selten. Ein Hautarzt aus Basel hat es in vierzehn Jahren nur ein einziges Mal erlebt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "selten."
+   ]
+  },
+  {
+   "say": "Warnzeichen sind Kopfschmerzen, Fieber, ein geschwollenes Auge und Doppelbilder. Dann ist es ein Notfall.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "notfall."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Also: Pickel im Dreieck nicht anfassen. Und große Eiterbeulen im Gesicht öffnet nur der Arzt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "arzt."
+   ]
+  },
+  {
+   "say": "Und jetzt du: Ehrlich, hast du schon mal einen Pickel im Gefahrendreieck ausgedrückt? Schreib's in die Kommentare. Und folg mir. Denn manche Pickel lässt du besser in Ruhe.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
+}
 ]

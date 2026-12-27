@@ -28,3 +28,5 @@ ueberleben-23-ohnmacht
 knaller-fingerknacken
 ueberleben-24-kopf
 knaller-schritte
+ueberleben-25-akku
+knaller-pickel-dreieck
