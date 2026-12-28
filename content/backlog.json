@@ -1267,9 +1267,10 @@
         }
       ],
       "format": "knaller",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "knaller-schritte"
+      "story_id": "knaller-schritte",
+      "termin": "2027-01-28 20:00 (von Hand)"
     },
     {
       "id": "knaller-pickel-dreieck",

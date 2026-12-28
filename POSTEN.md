@@ -581,6 +581,20 @@ A, B oder C? Schreib's in die Kommentare 👇
 #erstehilfe #würdestdudasüberleben #gehirnerschütterung #wissen
 ```
 
+## Do 28.01. 20:00 – knaller-schritte
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-schritte.mp4
+
+```
+Musst du wirklich 10.000 Schritte am Tag gehen? 👟
+
+Die berühmte Zahl stammt aus einer Werbekampagne – das sagt die Forschung wirklich.
+
+Wie viele Schritte zeigt dein Handy heute? 👇
+
+#schritte #gesundheit #wasistwenn #wissen
+```
+
 ## Fr 29.01. 20:00 – ueberleben-25-akku
 
 Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-25-akku.mp4
