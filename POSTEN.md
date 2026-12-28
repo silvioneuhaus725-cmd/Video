@@ -608,3 +608,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #akku #wissen
 ```
+
+## Sa 30.01. 20:00 – knaller-pickel-dreieck
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-pickel-dreieck.mp4
+
+```
+Was passiert, wenn du einen Pickel im Gefahrendreieck ausdrückst? 😬
+
+Warum Ärzte vor dieser einen Zone im Gesicht warnen – und wie selten es wirklich gefährlich wird.
+
+Hast du schon mal einen Pickel über der Lippe ausgedrückt? 👇
+
+#pickel #gesundheit #wasistwenn #wissen
+```

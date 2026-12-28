@@ -1319,9 +1319,10 @@
         }
       ],
       "notes": "Keine Häufigkeitszahl (StatPearls-Zahlen widersprüchlich). Mortalität 8–13 % gilt für alle Sinus-cavernosus-Thrombosen, nicht für Pickel. Nicht als 'Lebensgefahr' übertreiben.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-22",
-      "story_id": "knaller-pickel-dreieck"
+      "story_id": "knaller-pickel-dreieck",
+      "termin": "2027-01-30 20:00 (von Hand)"
     },
     {
       "id": "knaller-kaugummi",
