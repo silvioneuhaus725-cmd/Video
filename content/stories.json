@@ -11317,6 +11317,18 @@
     ]
    },
    {
+    "say": "Heißt für dich: Du musst nicht auf zehntausend kommen. Fang da an, wo du gerade stehst. Und leg jeden Tag ein kleines Stück drauf.",
+    "scene": "room",
+    "shot": "bed",
+    "ev": {},
+    "big": "JEDER SCHRITT",
+    "big_size": 110,
+    "hot": [
+     "nicht",
+     "stück"
+    ]
+   },
+   {
     "say": "Und jetzt du: Wie viele Schritte zeigt dein Handy heute? Schreib's in die Kommentare. Und folg mir. Denn die zehntausend waren Werbung.",
     "scene": "room",
     "shot": "wide",
