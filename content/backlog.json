@@ -1555,9 +1555,10 @@
         }
       ],
       "notes": "Wasser: Quellen widersprechen sich, im Video nicht thematisieren. Keine Fallzahlen belegt.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-22",
-      "story_id": "ueberleben-25-akku"
+      "story_id": "ueberleben-25-akku",
+      "termin": "2027-01-29 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-pilze",

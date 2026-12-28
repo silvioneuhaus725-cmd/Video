@@ -580,3 +580,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #gehirnerschütterung #wissen
 ```
+
+## Fr 29.01. 20:00 – ueberleben-25-akku
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-25-akku.mp4
+
+```
+Deine Powerbank qualmt im Bett – was machst du? 🔋🔥
+
+Würdest du das überleben? Teil 25 – plus die Auflösung von Teil 24.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #akku #wissen
+```
