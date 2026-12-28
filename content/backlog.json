@@ -1369,8 +1369,9 @@
         }
       ],
       "notes": "'1–3 Tage' nicht belegt, weggelassen. Herkunft des 7-Jahre-Mythos unbekannt. Thema läuft auf Reels/Shorts oft.",
-      "status": "open",
-      "added": "2026-12-22"
+      "status": "in_produktion",
+      "added": "2026-12-22",
+      "story_id": "knaller-kaugummi"
     },
     {
       "id": "knaller-sitzen",
@@ -1508,8 +1509,9 @@
         }
       ],
       "notes": "Keine Minutenzahl fürs Zeitfenster (nur unseriös belegt). 'In Wasser legen' NICHT als falsche Antwort nehmen. Milchzähne nicht wieder einsetzen (NHS).",
-      "status": "open",
-      "added": "2026-12-22"
+      "status": "in_produktion",
+      "added": "2026-12-22",
+      "story_id": "ueberleben-26-zahn"
     },
     {
       "id": "ueberleben-akku-brand",

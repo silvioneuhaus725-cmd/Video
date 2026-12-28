@@ -30,3 +30,5 @@ ueberleben-24-kopf
 knaller-schritte
 ueberleben-25-akku
 knaller-pickel-dreieck
+ueberleben-26-zahn
+knaller-kaugummi

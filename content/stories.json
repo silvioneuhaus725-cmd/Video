@@ -11700,5 +11700,384 @@
    ]
   }
  ]
+},
+{
+ "id": "ueberleben-26-zahn",
+ "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+ "part": 26,
+ "hook": [
+  "ZAHN RAUSGESCHLAGEN.",
+  "MIT WURZEL.",
+  "Was machst du?"
+ ],
+ "cards": {
+  "akku": [
+   "Packen, aus dem Fenster werfen",
+   "Abstand, nicht anfassen, raus, 112",
+   "Bettdecke draufdrücken"
+  ],
+  "zahn": [
+   "Gründlich reinigen, desinfizieren",
+   "Trocken ins Taschentuch",
+   "Nur an der Krone, in H-Milch, Zahnarzt"
+  ]
+ },
+ "hook_emoji": "🦷",
+ "world": "blender:bedroom",
+ "hook_shot": "wide",
+ "hook_ev": {},
+ "samples": 8,
+ "sources": [
+  "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html",
+  "https://www.zahn.de/zahn/web.nsf/id/pa_fuer_alle_faelle-die_zahnrettungsbox.html",
+  "https://www.rauchmelder-lebensretter.de/akkubraende-verhindern-und-sicher-loeschen/",
+  "https://lfv-sachsen.de/verband/facharbeit/brandschutztipps/braende-von-akkus/"
+ ],
+ "beats": [
+  {
+   "say": "Ihr albert in deinem Zimmer rum. Dein Kumpel kriegt deinen Ellbogen voll ins Gesicht.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "ellbogen"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Sein Schneidezahn liegt auf dem Teppich. Komplett, mit Wurzel. Und sein Mund blutet.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "boom": true,
+   "tag": "TEIL 26",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "wurzel."
+   ],
+   "big": "ZAHN WEG!",
+   "big_size": 150,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Jetzt entscheidest du, ob er diesen Zahn behalten kann.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "behalten"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du mit dem Zahn?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+  },
+  {
+   "say": "Antwort A: Gründlich sauber machen, am besten mit Seife oder Desinfektionsmittel.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "cards": "zahn",
+   "card_in": 1
+  },
+  {
+   "say": "Antwort B: Trocken in ein Taschentuch wickeln und einstecken.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "zahn",
+   "card_in": 2
+  },
+  {
+   "say": "Oder C: Nur an der Krone anfassen, nicht reinigen, in kalte H-Milch legen und sofort zum Zahnarzt.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "cards": "zahn",
+   "card_in": 3
+  },
+  {
+   "countdown": true,
+   "scene": "room",
+   "cards": "zahn",
+   "shot": "wide",
+   "ev": {}
+  },
+  {
+   "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil siebenundzwanzig.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "a,",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "say": "Und jetzt die Auflösung von Teil fünfundzwanzig: die qualmende Powerbank im Bett. Richtig war B: Abstand halten, nicht anfassen. Bei starkem Rauch raus und 112.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "akku",
+   "reveal": true,
+   "correct": 1,
+   "tag": "AUFLÖSUNG TEIL 25"
+  },
+  {
+   "say": "Packst du sie mit der Hand, kann sie dir explosionsartig um die Ohren fliegen. Brennende Teile werden durch den Raum geschleudert.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "explosionsartig"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und das Gas aus einem brennenden Akku ist giftig. Deshalb bei starkem Rauch sofort raus aus dem Zimmer.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "big": "GIFTIG",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "giftig."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und jetzt wird's krass: Ein beschädigter Akku kann sich noch Tage später von selbst wieder entzünden.",
+   "scene": "room",
+   "shot": "clock",
+   "ev": {},
+   "w": {
+    "clock": "03:20"
+   },
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "tage"
+   ]
+  },
+  {
+   "say": "Also: Powerbank nie unter Kissen oder Decke laden. Und eine aufgeblähte nicht mehr benutzen.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "aufgeblähte"
+   ]
+  },
+  {
+   "say": "Folg mir. Sonst liegt irgendwann ein Zahn vor dir, und du wischst ihn einfach sauber.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "folg"
+   ]
+  }
+ ]
+},
+{
+ "id": "knaller-kaugummi",
+ "format": "knaller",
+ "hook": [
+  "KAUGUMMI VERSCHLUCKT?",
+  "7 JAHRE IM MAGEN?",
+  "Was wirklich passiert."
+ ],
+ "world": "blender:bedroom",
+ "samples": 8,
+ "hook_shot": "desk",
+ "hook_ev": {},
+ "hook_emoji": "🍬",
+ "sources": [
+  "https://www.akronchildrens.org/kidshealth/en/teens/swallow-gum.html",
+  "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/",
+  "https://pubmed.ncbi.nlm.nih.gov/9685468/"
+ ],
+ "beats": [
+  {
+   "say": "Du verschluckst aus Versehen deinen Kaugummi. Und sofort fällt dir ein: Der bleibt jetzt sieben Jahre in deinem Magen.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "sieben"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Stimmt das eigentlich? Was passiert wirklich mit einem verschluckten Kaugummi?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Erst mal: Die Kaumasse kann dein Körper wirklich nicht verdauen. Nur Süßstoffe und Aromen werden verarbeitet.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "nicht"
+   ]
+  },
+  {
+   "say": "In Amerika ist in Kaumasse sogar Butylkautschuk erlaubt. Den gleichen Stoff gibt es in Schläuchen von Reifen.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "big": "REIFENGUMMI",
+   "big_size": 110,
+   "hot": [
+    "reifen."
+   ]
+  },
+  {
+   "say": "Aber sieben Jahre bleibt er nicht in dir. Dein Darm schiebt Unverdauliches einfach weiter. Und es kommt mit dem Stuhl wieder raus.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "tag": "MYTHOS",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "nicht"
+   ]
+  },
+  {
+   "say": "Ein Kinderarzt sagt: Bei Darmspiegelungen findet er nur ab und zu Kaugummi. Und der ist dann meist nicht älter als eine Woche.",
+   "scene": "room",
+   "shot": "clock",
+   "ev": {},
+   "w": {
+    "clock": "01:40"
+   },
+   "big": "MAX. 1 WOCHE",
+   "big_size": 110,
+   "hot": [
+    "woche."
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "In einer Fachzeitschrift für Kinderärzte wurden drei Kinder beschrieben, bei denen Kaugummi den Darm oder die Speiseröhre verstopft hatte.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "verstopft"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Zwei von ihnen bekamen Kaugummi als Belohnung und schluckten ihn ständig. In ihrem Darm wuchs ein klebriger Klumpen, den Ärzte rausholen mussten.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "klumpen,"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und bei einem anderthalbjährigen Mädchen hatte Kaugummi vier Münzen in der Speiseröhre zu einem Klumpen verklebt.",
+   "scene": "danger",
+   "shot": "window",
+   "ev": {},
+   "big": "4 MÜNZEN",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "münzen"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Gefährlich wird es aber nur selten. Bei sehr vielen Stücken in kurzer Zeit, oder zusammen mit Unverdaulichem wie Kernschalen.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "selten."
+   ]
+  },
+  {
+   "say": "Also: Einmal aus Versehen verschluckt? Kein Problem. Aber mach es dir nicht zur Gewohnheit.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "gewohnheit."
+   ]
+  },
+  {
+   "say": "Und jetzt du: Wer hat dir als Kind erzählt, dass Kaugummi sieben Jahre im Magen bleibt? Schreib's in die Kommentare. Und folg mir. Denn der Mythos stimmt nicht.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
 }
 ]
