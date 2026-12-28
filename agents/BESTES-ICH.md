@@ -65,6 +65,8 @@ Grundlage: Top-Videos der Nische (z. B. „What if you fell off a cruise ship“
 ## Entscheidungs-Log
 Neueste oben. Format: Datum – Entscheidung – Grund – woran wir merken, ob es wirkt.
 
+- 28.12.2026 – Keine Änderung – Metricool zeigt seit 09.12. kein neues Video, also keine Daten zum Auswerten – sobald von Hand gepostete Videos (ab 18.12.) in den Zahlen auftauchen.
+
 - 14.12.2026 – Keine Format-Änderung; Besitzer über Metricool-Limit informiert, Teil-Nummern erst nach Klärung anpassen – seit 10.12. scheitert jeder TikTok-Post am Kontolimit, Teil 4–6 nie erschienen – Status PUBLISHED statt ERROR bei den nächsten Posts.
 
 - 12.12.2026 – Nick freigegeben (Lippentest 2 sauber) und in die Pipeline eingebaut; ab Teil 8 (18.12.) in Einstieg + Schluss – Besitzer-Wunsch – Kommentare/Video und Follower/Video vs. Videos ohne Nick.

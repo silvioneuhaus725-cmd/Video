@@ -114,6 +114,14 @@ Trend-Check 12.12.: keine belastbaren öffentlichen Zahlen zu Formaten auf TikTo
 Wöchentlich: Metricool `getAnalyticsDataByMetrics` (TKPO02, 05, 06, 07, 08, 09, 10, 15) und die
 Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterführen.
 
+### Woche 21.–28.12. (Stratege 28.12.)
+- Metricool zeigt weiterhin **kein Video nach dem 09.12.** (letztes: Finger schrumpelig, 503 Aufrufe/30 Likes).
+  Laut POSTEN.md sollten seit 18.12. täglich Videos von Hand gepostet werden – entweder ist noch nichts
+  hochgeladen, oder Metricool sieht von Hand gepostete Videos nicht. Besitzer gefragt.
+- Aufrufe der letzten 30 Tage (nach Veröffentlichungstag, 28.11.–28.12.): ca. 6.500. Follower laut letztem Stand: 1.
+- Abstand zum Ziel: ca. 9.999 Follower, ca. 93.500 Aufrufe in 30 Tagen.
+- Keine Entscheidung: keine neuen Daten, keine Gruppe mit 3 neuen Videos.
+
 ### Woche 07.–14.12. (Stratege 14.12.)
 - **Seit 10.12. scheitert jeder TikTok-Post in Metricool: "You have reached your Metricool account limit."**
   Betroffen u. a. Sonne (9.12.), Teil 4 (10.12.), Schlaf (11.12.), Teil 5 (12.12.), Bettruhe (13.12.)
