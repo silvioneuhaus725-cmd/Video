@@ -1075,9 +1075,10 @@
         }
       ],
       "notes": "Saisonal Januar/Glatteis.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-18",
-      "story_id": "ueberleben-24-kopf"
+      "story_id": "ueberleben-24-kopf",
+      "termin": "2027-01-27 20:00 (von Hand)"
     },
     {
       "id": "knaller-niesen",

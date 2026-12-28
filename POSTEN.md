@@ -566,3 +566,17 @@ Knackst du gerade mit? 👇
 
 #fingerknacken #körper #wasistwenn #wissen
 ```
+
+## Mi 27.01. 20:00 – ueberleben-24-kopf
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-24-kopf.mp4
+
+```
+Kumpel knallt mit dem Kopf aufs Glatteis – was machst du? 🧊
+
+Würdest du das überleben? Teil 24 – plus die Auflösung von Teil 23.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #gehirnerschütterung #wissen
+```

@@ -96,6 +96,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 21 | Kleiner Bruder trinkt Abflussreiniger (Vergiftung/Verätzung) | A (Giftnotruf oder 112, Packung holen; kein Erbrechen, keine Milch) | gesund.bund.de, DRK, BfR |
 | 22 | Kumpel hat einen Asthmaanfall, Lippen blau | C (aufrecht hinsetzen, sein Spray geben, 112) | Johanniter, Malteser, Atemwegsliga |
 | 23 | Mitbewohnerin kippt nach heißer Dusche um (Ohnmacht) | B (ansprechen, Atmung prüfen, Beine hoch) | AOK, DRK, ADAC |
+| 24 | Kumpel schlägt Kopf auf Glatteis auf (Gehirnerschütterung) | A (Warnzeichen → sofort 112) | gesund.bund.de |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.
