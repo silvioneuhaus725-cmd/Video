@@ -118,8 +118,8 @@ Follower-Zahl. Themen mit den meisten Aufrufen, Kommentaren und Shares weiterfü
 - Metricool zeigt weiterhin **kein Video nach dem 09.12.** (letztes: Finger schrumpelig, 503 Aufrufe/30 Likes).
   Laut POSTEN.md sollten seit 18.12. täglich Videos von Hand gepostet werden – entweder ist noch nichts
   hochgeladen, oder Metricool sieht von Hand gepostete Videos nicht. Besitzer gefragt.
-- Aufrufe der letzten 30 Tage (nach Veröffentlichungstag, 28.11.–28.12.): ca. 6.500. Follower laut letztem Stand: 1.
-- Abstand zum Ziel: ca. 9.999 Follower, ca. 93.500 Aufrufe in 30 Tagen.
+- Aufrufe der letzten 30 Tage (nach Veröffentlichungstag, 28.11.–28.12.): ca. 6.800. Follower laut letztem Stand: 1.
+- Abstand zum Ziel: ca. 9.999 Follower, ca. 93.200 Aufrufe in 30 Tagen.
 - Keine Entscheidung: keine neuen Daten, keine Gruppe mit 3 neuen Videos.
 
 ### Woche 07.–14.12. (Stratege 14.12.)
