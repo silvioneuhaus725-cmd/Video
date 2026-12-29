@@ -36,3 +36,5 @@ ueberleben-27-pilze
 knaller-sitzen
 ueberleben-28-knopfzelle
 knaller-kopfhoerer
+ueberleben-29-finger
+knaller-augenreiben
