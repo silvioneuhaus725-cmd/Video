@@ -1419,9 +1419,10 @@
         }
       ],
       "notes": "Beobachtungsstudien = Zusammenhang, keine sichere Ursache. Nicht '10 Stunden' sagen, Schwelle ist >8 h. Pausen-Studie nur 19 Personen.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-22",
-      "story_id": "knaller-sitzen"
+      "story_id": "knaller-sitzen",
+      "termin": "2027-02-03 20:00 (von Hand)"
     },
     {
       "id": "knaller-vitamin-d",

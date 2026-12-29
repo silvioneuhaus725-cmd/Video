@@ -664,3 +664,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #pilze #wissen
 ```
+
+## Mi 03.02. 20:00 – knaller-sitzen
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-sitzen.mp4
+
+```
+Was passiert mit dir, wenn du jeden Tag 8 Stunden sitzt? 🪑
+
+Was eine Analyse mit über einer Million Menschen zeigt – und was wirklich hilft.
+
+Wie viele Stunden sitzt du an einem normalen Tag? Ehrlich 👇
+
+#sitzen #gesundheit #wasistwenn #wissen
+```
