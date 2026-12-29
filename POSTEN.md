@@ -650,3 +650,17 @@ Wer hat dir als Kind erzählt, dass Kaugummi sieben Jahre im Magen bleibt? 👇
 
 #kaugummi #gesundheit #wasistwenn #wissen
 ```
+
+## Di 02.02. 20:00 – ueberleben-27-pilze
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-27-pilze.mp4
+
+```
+Pilze gegessen, jetzt Krämpfe – was machst du? 🍄
+
+Würdest du das überleben? Teil 27 – plus die Auflösung von Teil 26.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #pilze #wissen
+```

@@ -1611,9 +1611,10 @@
         }
       ],
       "notes": "Saisonthema (Herbst), daher niedriger Score. Keine Stunden-Latenzzahl.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-22",
-      "story_id": "ueberleben-27-pilze"
+      "story_id": "ueberleben-27-pilze",
+      "termin": "2027-02-02 20:00 (von Hand)"
     },
     {
       "id": "knaller-kopfhoerer",
