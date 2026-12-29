@@ -12079,5 +12079,374 @@
    ]
   }
  ]
+},
+{
+ "id": "ueberleben-27-pilze",
+ "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+ "part": 27,
+ "hook": [
+  "PILZE GEGESSEN.",
+  "JETZT KRÄMPFE.",
+  "Was machst du?"
+ ],
+ "cards": {
+  "zahn": [
+   "Gründlich reinigen, desinfizieren",
+   "Trocken ins Taschentuch",
+   "Nur an der Krone, in H-Milch, Zahnarzt"
+  ],
+  "pilze": [
+   "112 oder Giftnotruf, Reste aufheben",
+   "Salzwasser, damit er erbricht",
+   "Großes Glas Milch"
+  ]
+ },
+ "hook_emoji": "🍄",
+ "world": "blender:kitchen",
+ "hook_shot": "table",
+ "hook_ev": {},
+ "samples": 8,
+ "sources": [
+  "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen",
+  "https://idw-online.de/de/news880483",
+  "https://idw-online.de/de/news856552",
+  "https://www.zahn.de/zahn/web.nsf/id/pa_erste_hilfe_zahnunfall_einfache_sprache.html",
+  "https://www.zahn.de/zahn/web.nsf/id/pa_fuer_alle_faelle-die_zahnrettungsbox.html"
+ ],
+ "beats": [
+  {
+   "say": "Dein Mitbewohner hat mittags selbst gesammelte Pilze gebraten. Die Reste stehen noch in der Pfanne.",
+   "scene": "danger",
+   "shot": "table",
+   "ev": {},
+   "hot": [
+    "pilze"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Abends krümmt er sich vor Bauchkrämpfen. Ihm ist übel, und er muss sich übergeben.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "boom": true,
+   "tag": "TEIL 27",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "bauchkrämpfen."
+   ],
+   "big": "VERGIFTET?",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und du hast mittags auch ein paar davon probiert.",
+   "scene": "danger",
+   "shot": "shelf",
+   "ev": {},
+   "hot": [
+    "auch"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+  },
+  {
+   "say": "Antwort A: 112 oder Giftnotruf. Pilzreste aufheben und alle warnen, die mitgegessen haben.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "cards": "pilze",
+   "card_in": 1
+  },
+  {
+   "say": "Antwort B: Ihm Salzwasser geben, damit er alles rauskotzt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "pilze",
+   "card_in": 2
+  },
+  {
+   "say": "Oder C: Ein großes Glas Milch, das neutralisiert das Gift.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "cards": "pilze",
+   "card_in": 3
+  },
+  {
+   "countdown": true,
+   "scene": "room",
+   "cards": "pilze",
+   "shot": "wide",
+   "ev": {}
+  },
+  {
+   "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil achtundzwanzig.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "a,",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "say": "Und jetzt die Auflösung von Teil sechsundzwanzig: der rausgeschlagene Zahn. Richtig war C: Nur an der Krone anfassen, nicht reinigen, in kalte H-Milch und sofort zum Zahnarzt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "zahn",
+   "reveal": true,
+   "correct": 2,
+   "tag": "AUFLÖSUNG TEIL 26"
+  },
+  {
+   "say": "Die Wurzel darfst du nicht anfassen. Und auf keinen Fall reinigen oder desinfizieren. Nur sehr schmutzige Zähne kurz mit Leitungswasser abspülen.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "hot": [
+    "nicht"
+   ]
+  },
+  {
+   "say": "Denn die Wurzel darf nicht austrocknen. Trocken im Taschentuch ist also genau falsch.",
+   "scene": "danger",
+   "shot": "shelf",
+   "ev": {},
+   "big": "NICHT TROCKNEN",
+   "big_size": 110,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "austrocknen."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und jetzt wird's krass: In einer Zahnrettungsbox aus der Apotheke überleben die Zellen an der Wurzel mindestens vierundzwanzig Stunden.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "24 STUNDEN",
+   "big_size": 130,
+   "hot": [
+    "vierundzwanzig"
+   ]
+  },
+  {
+   "say": "Und nach jedem Zahnunfall sofort zum Zahnarzt. Auch wenn man keinen Schaden sieht.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "sofort"
+   ]
+  },
+  {
+   "say": "Folg mir. Sonst liegen irgendwann komische Pilze in deiner Pfanne, und du greifst einfach zu.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "folg"
+   ]
+  }
+ ]
+},
+{
+ "id": "knaller-sitzen",
+ "format": "knaller",
+ "hook": [
+  "8 STUNDEN SITZEN?",
+  "DEIN KÖRPER MERKT ES.",
+  "Was wirklich hilft."
+ ],
+ "world": "blender:bedroom",
+ "samples": 8,
+ "hook_shot": "desk",
+ "hook_ev": {},
+ "hook_emoji": "🪑",
+ "sources": [
+  "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+  "https://pubmed.ncbi.nlm.nih.gov/27475271/",
+  "https://pubmed.ncbi.nlm.nih.gov/31434697/",
+  "https://pubmed.ncbi.nlm.nih.gov/22374636/"
+ ],
+ "beats": [
+  {
+   "say": "Schule, Schreibtisch, Sofa, Handy. Du sitzt jeden Tag über acht Stunden. Und dein Körper merkt sich das.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "acht"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Was macht so viel Sitzen eigentlich mit dir?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Laut Weltgesundheitsorganisation hängt viel Sitzen mit Herzkrankheiten, Krebs und Typ-2-Diabetes zusammen.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WHO",
+   "hot": [
+    "diabetes"
+   ]
+  },
+  {
+   "say": "Wer sich zu wenig bewegt, hat ein zwanzig bis dreißig Prozent höheres Sterberisiko.",
+   "scene": "danger",
+   "shot": "window",
+   "ev": {},
+   "big": "+20–30 %",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "sterberisiko."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und weltweit schaffen fast ein Drittel der Erwachsenen nicht mal die empfohlene Bewegung pro Woche.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "drittel"
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "Eine Analyse mit über einer Million Menschen: Wer mehr als acht Stunden saß und sich kaum bewegte, hatte ein neunundfünfzig Prozent höheres Sterberisiko.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "+59 %",
+   "big_size": 150,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "neunundfünfzig"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Aber: Etwa sechzig bis fünfundsiebzig Minuten Bewegung am Tag schienen das auszugleichen.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "big": "60–75 MIN",
+   "big_size": 130,
+   "hot": [
+    "auszugleichen."
+   ]
+  },
+  {
+   "say": "Und schon kleine Pausen helfen. In einem Versuch senkten zwei Minuten lockeres Gehen alle zwanzig Minuten den Blutzucker nach dem Essen um etwa ein Viertel.",
+   "scene": "room",
+   "shot": "clock",
+   "ev": {},
+   "w": {
+    "clock": "14:20"
+   },
+   "hot": [
+    "viertel."
+   ]
+  },
+  {
+   "say": "Das sind Zusammenhänge aus Studien, keine Garantie. Aber die Richtung ist klar.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "klar."
+   ]
+  },
+  {
+   "say": "Also: Steh öfter auf. Und beweg dich jeden Tag, so wie es für dich passt.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "auf."
+   ]
+  },
+  {
+   "say": "Und jetzt du: Wie viele Stunden sitzt du an einem normalen Tag? Ehrlich. Schreib's in die Kommentare. Und folg mir. Und steh mal kurz auf.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
 }
 ]
