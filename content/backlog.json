@@ -1614,6 +1614,343 @@
       "status": "in_produktion",
       "added": "2026-12-22",
       "story_id": "ueberleben-27-pilze"
+    },
+    {
+      "id": "knaller-kopfhoerer",
+      "format": "knaller",
+      "score": 9,
+      "world": "bedroom",
+      "hook": [
+        "Du hörst jeden Tag laut Musik mit Kopfhörern?",
+        "Dann passiert in deinem Ohr gerade etwas, das du nicht spürst.",
+        "Und manches davon kommt nie wieder zurück."
+      ],
+      "twist": "Bei 80 dB darfst du laut WHO 40 Stunden pro Woche hören. Bei 100 dB sind es nur noch 20 Minuten. Pro Woche.",
+      "question": "Auf wie viel Prozent steht deine Lautstärke gerade? Schreib's in die Kommentare!",
+      "facts": [
+        {
+          "text": "Laut WHO riskieren über 1 Milliarde Menschen zwischen 12 und 35 Jahren, ihr Gehör zu verlieren. Grund sind laute Musik und andere laute Freizeitgeräusche.",
+          "source": "https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss"
+        },
+        {
+          "text": "80 dB kannst du laut WHO bis zu 40 Stunden pro Woche sicher hören. Bei 90 dB sind es nur noch 4 Stunden pro Woche.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "text": "Bei 100 dB, so laut wie ein Föhn, liegt das sichere Limit bei 20 Minuten pro Woche. Bei 110 dB sind es 2,5 Minuten.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "text": "Laute Geräusche ermüden die Sinneszellen in deinem Ohr. Danach hörst du dumpf oder hast ein Pfeifen im Ohr, also Tinnitus. Oft erholt sich das wieder.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "text": "Wenn du dich oft lauter Musik aussetzt, können die Sinneszellen dauerhaft kaputtgehen. Das führt zu Hörverlust, Tinnitus oder beidem, und das lässt sich nicht rückgängig machen.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "text": "Lärmbedingter Hörverlust kommt meist schleichend. Oft hörst du zuerst hohe Töne schlechter, zum Beispiel Vogelgezwitscher oder Klingeln.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        },
+        {
+          "text": "Die WHO rät: Stell die Lautstärke auf höchstens 60 Prozent. Nimm gut sitzende Kopfhörer mit Noise-Cancelling und mach regelmäßig Pausen.",
+          "source": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+        }
+      ],
+      "notes": "Sag NICHT, dass du nach X Jahren sicher taub wirst. Die über 1 Mrd. sind Menschen 'at risk', keine Betroffenen, und gemeint sind Musik und andere Freizeitgeräusche, nicht nur Kopfhörer. 60 % Lautstärke ist eine Faustregel und kein exakter dB-Wert (der hängt vom Gerät ab). Die dB-Beispiele (Türklingel 80 dB, Föhn 100 dB) sind Näherungswerte der WHO. Sag nicht, dass jeder Tinnitus dauerhaft ist.",
+      "status": "open",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "knaller-naegelkauen",
+      "format": "knaller",
+      "score": 8,
+      "world": "bedroom",
+      "hook": [
+        "Du kaust an deinen Nägeln?",
+        "Dann wanderst du Bakterien hin und her, von deinem Mund an deine Finger.",
+        "Und deine Zähne bekommen auch was ab."
+      ],
+      "twist": "Fast jeder zweite junge Erwachsene in einer Studie hat schon mal Nägel gekaut, und über 90 Prozent machen es ganz automatisch.",
+      "question": "Ehrlich: Kaust du gerade auch an deinen Nägeln? Ja oder nein?",
+      "facts": [
+        {
+          "text": "Etwa 20 bis 30 Prozent aller Menschen kauen Nägel. Bei Kindern zwischen 10 Jahren und der Pubertät sind es bis zu 45 Prozent.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/"
+        },
+        {
+          "text": "In einer Studie mit 339 jungen Erwachsenen hatten 46,9 Prozent schon mal Nägel gekaut. 92,2 Prozent der Nägelkauer sagten, dass es ganz automatisch passiert.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/23756561/"
+        },
+        {
+          "text": "Eine akute Nagelbettentzündung entsteht typischerweise, wenn Bakterien aus dem Mund an die Finger kommen. Die Haut am Nagel wird rot, warm und tut weh. Daraus kann ein Abszess werden.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/"
+        },
+        {
+          "text": "Wer Nägel kaut, hat mehr Bakterien im Mund. Oft finden sich dort Darmbakterien wie E. coli und Enterobacter.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/"
+        },
+        {
+          "text": "Nägelkauen kann den Zähnen schaden: Die Schneidezähne nutzen sich stärker ab, Zähne können schief stehen oder sich verdrehen, und Zahnwurzeln können sich zurückbilden.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/"
+        },
+        {
+          "text": "Auch Schmerzen im Kiefergelenk wurden bei Menschen berichtet, die schon lange Nägel kauen.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/"
+        },
+        {
+          "text": "Die häufigste Ursache einer Nagelbettentzündung am Finger sind Verletzungen am Nagel, oft durch Nägelkauen.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9153310/"
+        }
+      ],
+      "notes": "Knochenentzündungen (Osteomyelitis) sind sehr SELTEN, nicht als typische Folge darstellen. Die 46,9 % kommen aus EINER polnischen Studie mit jungen Erwachsenen bzw. Medizinstudierenden und gelten nicht für alle. 'Mehr Bakterien als eine Toilette' oder ähnliche Vergleiche sind unbelegt, also weglassen. Zahnschäden nicht als sicher darstellen, die Quelle nennt mögliche Komplikationen. Nägelkauen nicht als psychische Störung abstempeln.",
+      "status": "open",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "knaller-augenreiben",
+      "format": "knaller",
+      "score": 9,
+      "world": "bedroom",
+      "hook": [
+        "Du reibst dir morgens die Augen?",
+        "In diesem Moment steigt der Druck in deinem Auge kurz extrem an.",
+        "Und dein Herz kann sogar langsamer schlagen."
+      ],
+      "twist": "Wer viel reibt, hat in Studien ein etwa sechsmal höheres Risiko für Keratokonus, eine Krankheit, bei der sich die Hornhaut kegelförmig verformt.",
+      "question": "Wie oft am Tag reibst du dir die Augen? Schätz mal!",
+      "facts": [
+        {
+          "text": "Eine Meta-Analyse aus sechs Studien fand: Wer sich die Augen reibt, hat ein etwa 6,5-fach erhöhtes Risiko für Keratokonus (Odds Ratio 6,46).",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/33484296/"
+        },
+        {
+          "text": "Keratokonus ist eine Krankheit, die bei jungen Menschen langsam die Hornhaut verformt. Im schlimmsten Fall kann sie zur Erblindung führen.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/33484296/"
+        },
+        {
+          "text": "In einem Experiment mit Affen stieg der Augeninnendruck beim Reiben im Schnitt um etwa 109 mmHg, in Spitzen um über 300 mmHg, für ein paar Sekunden.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/30153437/"
+        },
+        {
+          "text": "Druck auf den Augapfel kann den okulokardialen Reflex auslösen. Dabei sinkt die Herzfrequenz, per Definition um mehr als 20 Prozent. Beschrieben wurde er schon 1908.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK499832/"
+        },
+        {
+          "text": "Reiben bei juckenden, allergischen Augen kann Mastzellen dazu bringen, noch mehr Entzündungsstoffe freizusetzen. Dann juckt es noch mehr.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK448118/"
+        },
+        {
+          "text": "Die US-Gesundheitsbehörde CDC rät bei Bindehautentzündung, die Augen nicht mit den Fingern zu berühren oder zu reiben und sie nicht mit ungewaschenen Händen anzufassen.",
+          "source": "https://www.cdc.gov/conjunctivitis/prevention/index.html"
+        },
+        {
+          "text": "Meistens reiben wir, um Jucken oder Reizung loszuwerden. Bei Patienten mit Keratokonus oder trockenen Augen zeigte das Reiben in einer Studie suchtähnliche Merkmale.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9964729/"
+        }
+      ],
+      "notes": "Sag NICHT, dass Augenreiben Keratokonus verursacht. Die Meta-Analyse zeigt nur einen Zusammenhang, Ursache und Wirkung sind unklar und die Studienqualität ist mäßig. Die 300-mmHg-Werte kommen von Affen, nicht von Menschen. Der okulokardiale Reflex ist v. a. von Augen-OPs bekannt. Sag nicht, dass normales Reiben dein Herz gefährdet, und nicht, dass der Reflex der Grund ist, warum Reiben sich gut anfühlt (das ist unbelegt). Erzähl nicht, dass Reiben allein eine Bindehautentzündung auslöst. Es geht um Keime von ungewaschenen Händen. Hook-Satz 3 (Herz) nur mit Einordnung 'bei starkem Druck' verwenden. NBK448118 vor Nutzung nochmal öffnen.",
+      "status": "open",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "knaller-schluckauf",
+      "format": "knaller",
+      "score": 8,
+      "world": "kitchen",
+      "hook": [
+        "Ein Mann hatte 68 Jahre lang Schluckauf.",
+        "Ohne Pause, von 1922 bis 1990.",
+        "Aber was passiert bei einem Hicks eigentlich in deinem Körper?"
+      ],
+      "twist": "Für die meisten Hausmittel gibt es nur Erfahrungsberichte. Selbst der britische Gesundheitsdienst NHS sagt: Es gibt keinen Beleg, dass sie bei jedem wirken.",
+      "question": "Was ist dein Geheimtrick gegen Schluckauf? Ab in die Kommentare!",
+      "facts": [
+        {
+          "text": "Bei einem Schluckauf ziehen sich dein Zwerchfell und die Zwischenrippenmuskeln unwillkürlich zusammen. Direkt danach schließt sich die Stimmritze, und das macht das 'Hicks'.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK538225/"
+        },
+        {
+          "text": "Gesteuert wird das über einen Reflexbogen mit Vagusnerv und Zwerchfellnerv und über ein Schluckauf-Zentrum, das vermutlich im Hirnstamm sitzt.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK538225/"
+        },
+        {
+          "text": "Schluckauf haben schon Babys im Mutterleib. Bei ihnen trainiert er vielleicht die Atemmuskeln. Bei Erwachsenen hat er keine bekannte Funktion.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK538225/"
+        },
+        {
+          "text": "Den Guinness-Weltrekord hält Charles Osborne aus den USA. Er bekam 1922 Schluckauf, als er ein Schwein wiegen wollte, und hatte ihn bis Februar 1990.",
+          "source": "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+        },
+        {
+          "text": "Trotzdem lebte Osborne ein normales Leben: Er war zweimal verheiratet und hatte acht Kinder.",
+          "source": "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+        },
+        {
+          "text": "Der NHS nennt Tipps wie eiskaltes Wasser schlürfen, Zucker schlucken, in eine Papiertüte atmen oder kurz die Luft anhalten. Aber es gibt keinen Beleg, dass das bei allen hilft.",
+          "source": "https://www.nhs.uk/conditions/hiccups/"
+        },
+        {
+          "text": "Mehr CO2 im Blut macht Schluckauf seltener. Deshalb könnten Luftanhalten und das Atmen in eine Papiertüte helfen. Belegt ist das aber nur durch Erfahrungsberichte.",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK538225/"
+        },
+        {
+          "text": "Hält dein Schluckauf länger als 48 Stunden an oder kommt er sehr oft wieder, solltest du zum Arzt. Dann kann eine Krankheit oder ein Medikament dahinterstecken.",
+          "source": "https://www.nhs.uk/conditions/hiccups/"
+        }
+      ],
+      "notes": "Die Guinness-Seite nennt 1922 bis Februar 1990, also 68 Jahre, und schreibt die Zahl '68' nicht selbst hin. Behaupte keine Zahlen wie '430 Millionen Hickser' oder '40 pro Minute'. Erzähl nicht, dass ein Hausmittel sicher wirkt. Erschrecken als Mittel ist unbelegt, weglassen. Papiertüte nie über den Kopf ziehen. Fast jeder Schluckauf ist harmlos und hört innerhalb von 48 h auf. 'Ohne Pause' im Hook ist nicht belegt -> 'immer wieder' sagen.",
+      "status": "open",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ueberleben-knopfzelle",
+      "format": "ueberleben",
+      "hook": "Diese Mini-Batterie kann in zwei Stunden die Speiseröhre verätzen.",
+      "situation": "Du stehst in der Küche. Dein Kleinkind hat gerade eine Knopfzelle aus der Fernbedienung verschluckt.",
+      "answers": {
+        "A": "Abwarten. Die kommt schon mit dem Stuhl wieder raus.",
+        "B": "Sofort Erbrechen auslösen, damit die Batterie rauskommt.",
+        "C": "Sofort 112 rufen oder ab in die Kinderklinik. Kein Essen, kein Trinken, kein Erbrechen."
+      },
+      "correct": "C",
+      "facts": [
+        {
+          "text": "Hat ein Kind eine Knopfzelle verschluckt: Rettungsdienst rufen. Das Kind muss sofort in eine Klinik.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "In der Klinik zeigt ein Röntgenbild, wo die Batterie liegt. Steckt sie im Eingang der Speiseröhre, kann das lebensgefährlich werden.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "Schon nach zwei Stunden Kontakt kann die Verätzung tiefe Schäden in der Speiseröhre machen.",
+          "source": "https://www.bfr.bund.de/presseinformation/knopfzellen-schwere-gesundheitsschaeden-bei-kleinkindern-durch-verschlucken-moeglich/"
+        },
+        {
+          "text": "Der Grund: An feuchter Schleimhaut fließt Strom. Dabei entsteht eine Lauge, die das Gewebe verätzt.",
+          "source": "https://www.bfr.bund.de/presseinformation/knopfzellen-schwere-gesundheitsschaeden-bei-kleinkindern-durch-verschlucken-moeglich/"
+        },
+        {
+          "text": "Oft zeigt das Kind erst mal gar keine Beschwerden. Auch scheinbar leere Knopfzellen können noch schwere Schäden machen.",
+          "source": "https://www.bfr.bund.de/presseinformation/knopfzellen-schwere-gesundheitsschaeden-bei-kleinkindern-durch-verschlucken-moeglich/"
+        },
+        {
+          "text": "Das BfR rät schon beim Verdacht: sofort zum Röntgen in eine Kinderklinik, am besten mit dem Rettungswagen.",
+          "source": "https://www.bfr.bund.de/presseinformation/knopfzellen-schwere-gesundheitsschaeden-bei-kleinkindern-durch-verschlucken-moeglich/"
+        },
+        {
+          "text": "Erbrechen auslösen solltest du bei Vergiftungen nicht. Das kann zu schweren Komplikationen führen.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "Uniklinikum Regensburg: Lass das Kind nicht essen und nicht trinken und löse kein Erbrechen aus. Die Batterie sollte möglichst innerhalb von zwei Stunden entfernt werden.",
+          "source": "https://www.ukr.de/hals-nasen-ohren-heilkunde/knopfbatterien"
+        }
+      ],
+      "world": "kitchen",
+      "score": 9,
+      "status": "open",
+      "added": "2026-12-29",
+      "notes": "Honig nur beim Uniklinikum Regensburg (ab 12 Monaten), nicht bei BfR/gesund.bund.de -> höchstens Zusatz, nie richtige Antwort, nie unter 1 Jahr. Die meisten Knopfzellen rutschen durch, aber nur nach Röntgen abwarten -> nicht 'immer tödlich' sagen. Nicht 'Loch in 2 Stunden', sondern 'tiefe Schäden nach 2 h'. Quecksilber nicht erwähnen (veraltet)."
+    },
+    {
+      "id": "ueberleben-finger-ab",
+      "format": "ueberleben",
+      "hook": "Deine Fingerkuppe liegt auf dem Schneidebrett. Was machst du jetzt?",
+      "situation": "Du schneidest Gemüse und rutschst ab. Ein Stück deines Fingers ist komplett ab und es blutet stark.",
+      "answers": {
+        "A": "Wunde fest abdrücken, Hand hoch, 112. Das Fingerstück trocken in einen Beutel, den Beutel in einen zweiten mit Eiswasser.",
+        "B": "Das Fingerstück direkt auf Eis legen, damit es frisch bleibt.",
+        "C": "Das Fingerstück gründlich abspülen und in ein Glas Wasser legen."
+      },
+      "correct": "A",
+      "facts": [
+        {
+          "text": "Abgetrennte Finger können oft wieder angenäht werden. Dafür muss das abgetrennte Stück möglichst wenig geschädigt sein und die Zeit bis zur OP kurz.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/amputationsverletzungen/"
+        },
+        {
+          "text": "Zuerst keimfreies Material auf die Blutung pressen, wenn möglich ein Druckverband. Dann 112 anrufen.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/amputationsverletzungen/"
+        },
+        {
+          "text": "Einen blutenden Arm hochzuhalten kann die Blutung schon verringern.",
+          "source": "https://gesund.bund.de/erste-hilfe"
+        },
+        {
+          "text": "Das Fingerstück in ein trockenes, steriles Tuch wickeln und in einen ersten Plastikbeutel legen. Den verschlossenen Beutel in einen zweiten Beutel mit Wasser und Eis legen.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/amputationsverletzungen/"
+        },
+        {
+          "text": "Das abgetrennte Stück darf auf keinen Fall direkt mit Wasser oder Eis in Berührung kommen.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/amputationsverletzungen/"
+        },
+        {
+          "text": "Das Fingerstück nicht waschen, säubern oder desinfizieren, sonst kann das Gewebe aufquellen.",
+          "source": "https://www.spektrum.de/news/sicher-helfen-wie-hilft-man-bei-einer-amputationsverletzung/2124273"
+        },
+        {
+          "text": "Gekühlt kann ein abgetrennter Finger bis zu 12 Stunden später wieder angenäht werden, in Ausnahmefällen bis zu 24 Stunden.",
+          "source": "https://www.spektrum.de/news/sicher-helfen-wie-hilft-man-bei-einer-amputationsverletzung/2124273"
+        }
+      ],
+      "world": "kitchen",
+      "score": 9,
+      "status": "open",
+      "added": "2026-12-29",
+      "notes": "Hauptquelle DRK. 'Nicht waschen' und 12/24 h nur von Spektrum.de (Original Thieme 404) -> vorsichtig 'bis zu'. Nicht versprechen, dass jeder Finger angenäht werden kann. Nur teilweise abgetrennt: nicht kühlen, ruhigstellen. Nicht abbinden. Passt zum Silvester-Trend (Böller-Verletzungen)."
+    },
+    {
+      "id": "ueberleben-hyperventilation",
+      "format": "ueberleben",
+      "hook": "3 Uhr nachts: Herzrasen, Kribbeln in den Fingern, Todesangst.",
+      "situation": "Du liegst im Bett. Plötzlich rast dein Herz, du atmest immer schneller, deine Finger kribbeln und du denkst, du stirbst gleich.",
+      "answers": {
+        "A": "Sofort in eine Papiertüte atmen, das hilft immer.",
+        "B": "Langsam in den Bauch atmen und länger aus als ein. Bei Druck oder Schmerz in der Brust oder im Zweifel: 112.",
+        "C": "Ganz schnell tief einatmen, damit du mehr Sauerstoff bekommst."
+      },
+      "correct": "B",
+      "facts": [
+        {
+          "text": "Bei einer Panikattacke rast das Herz und die Atmung wird flach. Viele haben Todesangst und fürchten einen Herzinfarkt.",
+          "source": "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html"
+        },
+        {
+          "text": "Typisch für eine Panikattacke: Kribbeln in Händen oder Gesicht. Die Beschwerden lassen meist nach 10 bis 30 Minuten nach.",
+          "source": "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html"
+        },
+        {
+          "text": "Atemkontrolle hilft: tief in den Bauch einatmen, kurz halten, deutlich länger ausatmen.",
+          "source": "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html"
+        },
+        {
+          "text": "Wer zu schnell atmet, atmet zu viel Kohlendioxid ab. Das kann zu Kribbeln und Muskelkrämpfen führen, zum Beispiel zur 'Pfötchenstellung' der Hände.",
+          "source": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/psychische-gesundheit/weitere-psychische-erkrankungen/hyperventilations-tetanie-2016422"
+        },
+        {
+          "text": "Hinweise auf einen Herzinfarkt: anhaltender starker Druck in der Brust, Schmerz strahlt in Arm, Rücken oder Kiefer aus, kalter Schweiß. Für Laien ist das aber kaum sicher zu unterscheiden.",
+          "source": "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html"
+        },
+        {
+          "text": "'Im Zweifel gilt immer: Notruf 112 wählen! Das ist kein Fehlalarm.' Das sagt die Direktorin der Psychiatrie am Uniklinikum Freiburg.",
+          "source": "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html"
+        },
+        {
+          "text": "Die Papiertüte ist riskant: In einer Studie sank der Sauerstoff in der Tüte deutlich. Bei Menschen mit Herz- oder Lungenproblemen, die fälschlich so behandelt wurden, kam es zu Todesfällen.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/2499228/"
+        },
+        {
+          "text": "Die Malteser raten bei Hyperventilation: beruhigen, bequem hinsetzen, ruhige Bauchatmung. Eine Tüte erwähnen sie nicht.",
+          "source": "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html"
+        }
+      ],
+      "world": "bedroom",
+      "score": 8,
+      "status": "open",
+      "added": "2026-12-29",
+      "notes": "Tüte: Quellen uneinig (TK nennt sie mit Vorbehalt) -> 'nicht empfohlen, kann gefährlich sein', nicht 'verboten/tödlich'. A ist falsch wegen 'hilft immer'. Erste Attacke ärztlich abklären. Keine Selbstdiagnose-Checkliste Herzinfarkt vs. Panik."
     }
   ]
 }
