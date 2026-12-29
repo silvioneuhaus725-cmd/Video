@@ -1658,8 +1658,9 @@
         }
       ],
       "notes": "Sag NICHT, dass du nach X Jahren sicher taub wirst. Die über 1 Mrd. sind Menschen 'at risk', keine Betroffenen, und gemeint sind Musik und andere Freizeitgeräusche, nicht nur Kopfhörer. 60 % Lautstärke ist eine Faustregel und kein exakter dB-Wert (der hängt vom Gerät ab). Die dB-Beispiele (Türklingel 80 dB, Föhn 100 dB) sind Näherungswerte der WHO. Sag nicht, dass jeder Tinnitus dauerhaft ist.",
-      "status": "open",
-      "added": "2026-12-29"
+      "status": "in_produktion",
+      "added": "2026-12-29",
+      "story_id": "knaller-kopfhoerer"
     },
     {
       "id": "knaller-naegelkauen",
@@ -1850,9 +1851,10 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-29",
-      "notes": "Honig nur beim Uniklinikum Regensburg (ab 12 Monaten), nicht bei BfR/gesund.bund.de -> höchstens Zusatz, nie richtige Antwort, nie unter 1 Jahr. Die meisten Knopfzellen rutschen durch, aber nur nach Röntgen abwarten -> nicht 'immer tödlich' sagen. Nicht 'Loch in 2 Stunden', sondern 'tiefe Schäden nach 2 h'. Quecksilber nicht erwähnen (veraltet)."
+      "notes": "Honig nur beim Uniklinikum Regensburg (ab 12 Monaten), nicht bei BfR/gesund.bund.de -> höchstens Zusatz, nie richtige Antwort, nie unter 1 Jahr. Die meisten Knopfzellen rutschen durch, aber nur nach Röntgen abwarten -> nicht 'immer tödlich' sagen. Nicht 'Loch in 2 Stunden', sondern 'tiefe Schäden nach 2 h'. Quecksilber nicht erwähnen (veraltet).",
+      "story_id": "ueberleben-28-knopfzelle"
     },
     {
       "id": "ueberleben-finger-ab",
