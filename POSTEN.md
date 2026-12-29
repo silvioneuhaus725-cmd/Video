@@ -636,3 +636,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #zahn #wissen
 ```
+
+## Mo 01.02. 20:00 – knaller-kaugummi
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-kaugummi.mp4
+
+```
+Bleibt verschluckter Kaugummi wirklich 7 Jahre im Magen? 🍬
+
+Was wirklich mit deinem Kaugummi passiert – und wann es doch gefährlich wird.
+
+Wer hat dir als Kind erzählt, dass Kaugummi sieben Jahre im Magen bleibt? 👇
+
+#kaugummi #gesundheit #wasistwenn #wissen
+```
