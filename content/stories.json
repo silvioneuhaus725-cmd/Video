@@ -13136,7 +13136,7 @@
    ]
   },
   {
-   "say": "Ob das Reiben die Ursache ist, ist noch nicht sicher bewiesen. Aber Augenärzte raten trotzdem: lieber lassen.",
+   "say": "Ob das Reiben die Ursache ist, ist noch nicht sicher bewiesen. Aber der Zusammenhang ist deutlich. Also lieber lassen.",
    "scene": "room",
    "shot": "bed",
    "ev": {},
@@ -13155,7 +13155,7 @@
    "hot_red": true
   },
   {
-   "say": "Also: Wenn es juckt, lieber kühlen oder Tropfen nehmen. Und wenn du ständig reiben musst, lass das beim Augenarzt anschauen.",
+   "say": "Also: Hände waschen, bevor du ans Auge gehst. Und wenn es ständig juckt und du dauernd reiben musst, lass das beim Augenarzt anschauen.",
    "scene": "room",
    "shot": "morning",
    "ev": {},
