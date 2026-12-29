@@ -622,3 +622,17 @@ Hast du schon mal einen Pickel über der Lippe ausgedrückt? 👇
 
 #pickel #gesundheit #wasistwenn #wissen
 ```
+
+## So 31.01. 20:00 – ueberleben-26-zahn
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-26-zahn.mp4
+
+```
+Zahn rausgeschlagen – mit Wurzel. Was machst du jetzt? 🦷
+
+Würdest du das überleben? Teil 26 – plus die Auflösung von Teil 25.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #zahn #wissen
+```
