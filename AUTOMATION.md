@@ -100,6 +100,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 25 | Powerbank qualmt im Bett (Akkubrand) | B (Abstand, nicht anfassen, raus, 112) | rauchmelder-lebensretter, LFV Sachsen, FFW München |
 | 26 | Kumpel verliert Schneidezahn mit Wurzel (Zahnunfall) | C (nur an der Krone, nicht reinigen, H-Milch/Rettungsbox, Zahnarzt) | zahn.de |
 | 27 | Mitbewohner nach selbst gesammelten Pilzen mit Krämpfen (Pilzvergiftung) | A (112/Giftnotruf, Reste aufheben, alle warnen; keine Milch, kein Erbrechen) | DGfM, BfR (idw) |
+| 28 | Kleine Schwester hat eine Knopfzelle verschluckt | C (112/Kinderklinik, nichts essen; kein Erbrechen, nicht abwarten) | gesund.bund.de, BfR, UKR |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.

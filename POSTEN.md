@@ -678,3 +678,17 @@ Wie viele Stunden sitzt du an einem normalen Tag? Ehrlich 👇
 
 #sitzen #gesundheit #wasistwenn #wissen
 ```
+
+## Do 04.02. 20:00 – ueberleben-28-knopfzelle
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-28-knopfzelle.mp4
+
+```
+Deine kleine Schwester hat eine Knopfzelle verschluckt – was machst du? 🔋
+
+Würdest du das überleben? Teil 28 – plus die Auflösung von Teil 27.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #knopfzelle #wissen
+```

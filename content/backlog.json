@@ -1854,10 +1854,11 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
       "notes": "Honig nur beim Uniklinikum Regensburg (ab 12 Monaten), nicht bei BfR/gesund.bund.de -> höchstens Zusatz, nie richtige Antwort, nie unter 1 Jahr. Die meisten Knopfzellen rutschen durch, aber nur nach Röntgen abwarten -> nicht 'immer tödlich' sagen. Nicht 'Loch in 2 Stunden', sondern 'tiefe Schäden nach 2 h'. Quecksilber nicht erwähnen (veraltet).",
-      "story_id": "ueberleben-28-knopfzelle"
+      "story_id": "ueberleben-28-knopfzelle",
+      "termin": "2027-02-04 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-finger-ab",
