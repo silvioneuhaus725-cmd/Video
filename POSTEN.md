@@ -720,3 +720,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #küchenunfall #wissen
 ```
+
+## So 07.02. 20:00 – knaller-augenreiben
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-augenreiben.mp4
+
+```
+Was passiert mit deinen Augen, wenn du sie ständig reibst? 👀
+
+Starkes Reiben drückt auf den Augapfel – und Menschen mit einer bestimmten Hornhauterkrankung haben laut Studien etwa 6,5-mal öfter häufig gerieben.
+
+Reibst du dir auch ständig die Augen? 👇
+
+#augen #gesundheit #wasistwenn #wissen
+```

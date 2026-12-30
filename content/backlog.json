@@ -1755,9 +1755,10 @@
         }
       ],
       "notes": "Sag NICHT, dass Augenreiben Keratokonus verursacht. Die Meta-Analyse zeigt nur einen Zusammenhang, Ursache und Wirkung sind unklar und die Studienqualität ist mäßig. Die 300-mmHg-Werte kommen von Affen, nicht von Menschen. Der okulokardiale Reflex ist v. a. von Augen-OPs bekannt. Sag nicht, dass normales Reiben dein Herz gefährdet, und nicht, dass der Reflex der Grund ist, warum Reiben sich gut anfühlt (das ist unbelegt). Erzähl nicht, dass Reiben allein eine Bindehautentzündung auslöst. Es geht um Keime von ungewaschenen Händen. Hook-Satz 3 (Herz) nur mit Einordnung 'bei starkem Druck' verwenden. NBK448118 vor Nutzung nochmal öffnen.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
-      "story_id": "knaller-augenreiben"
+      "story_id": "knaller-augenreiben",
+      "termin": "2027-02-07 20:00 (von Hand)"
     },
     {
       "id": "knaller-schluckauf",
