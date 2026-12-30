@@ -1660,9 +1660,10 @@
         }
       ],
       "notes": "Sag NICHT, dass du nach X Jahren sicher taub wirst. Die über 1 Mrd. sind Menschen 'at risk', keine Betroffenen, und gemeint sind Musik und andere Freizeitgeräusche, nicht nur Kopfhörer. 60 % Lautstärke ist eine Faustregel und kein exakter dB-Wert (der hängt vom Gerät ab). Die dB-Beispiele (Türklingel 80 dB, Föhn 100 dB) sind Näherungswerte der WHO. Sag nicht, dass jeder Tinnitus dauerhaft ist.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
-      "story_id": "knaller-kopfhoerer"
+      "story_id": "knaller-kopfhoerer",
+      "termin": "2027-02-05 20:00 (von Hand)"
     },
     {
       "id": "knaller-naegelkauen",

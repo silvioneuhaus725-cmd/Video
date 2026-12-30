@@ -692,3 +692,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #knopfzelle #wissen
 ```
+
+## Fr 05.02. 20:00 – knaller-kopfhoerer
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-kopfhoerer.mp4
+
+```
+Was passiert mit deinen Ohren, wenn du jeden Tag laut Kopfhörer hörst? 🎧
+
+Laut WHO riskiert über 1 Milliarde junge Menschen ihr Gehör – und kaputte Haarzellen wachsen nie nach.
+
+Auf wie viel Prozent steht deine Lautstärke gerade? 👇
+
+#kopfhörer #gesundheit #wasistwenn #wissen
+```
