@@ -40,3 +40,5 @@ ueberleben-29-finger
 knaller-augenreiben
 ueberleben-30-panik
 knaller-naegelkauen
+ueberleben-31-wespe
+knaller-schluckauf

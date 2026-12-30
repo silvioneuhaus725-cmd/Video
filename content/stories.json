@@ -13527,5 +13527,360 @@
    ]
   }
  ]
+},
+{
+ "id": "ueberleben-31-wespe",
+ "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+ "part": 31,
+ "hook": [
+  "WESPENSTICH.",
+  "ER KRIEGT KEINE LUFT.",
+  "Was machst du?"
+ ],
+ "cards": {
+  "panik": [
+   "Sofort in eine Papiertüte atmen, hilft immer",
+   "Langsam in den Bauch atmen, im Zweifel 112",
+   "Ganz schnell tief einatmen"
+  ],
+  "wespe": [
+   "Flach hinlegen, Beine hoch",
+   "Kühlen, Allergietablette, abwarten",
+   "112, sein Adrenalin-Set nutzen, aufrecht hinsetzen"
+  ]
+ },
+ "hook_emoji": "🐝",
+ "world": "blender:kitchen",
+ "hook_shot": "table",
+ "hook_ev": {},
+ "samples": 8,
+ "sources": [
+  "https://www.gesundheitsinformation.de/anaphylaktische-reaktion-anaphylaxie-nach-insektenstichen.html",
+  "https://gesund.bund.de/insektengiftallergie",
+  "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html",
+  "https://pubmed.ncbi.nlm.nih.gov/2499228/",
+  "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html"
+ ],
+ "beats": [
+  {
+   "say": "Sommer. Ihr esst Kuchen, und eine Wespe sticht deinen Kumpel.",
+   "scene": "danger",
+   "shot": "table",
+   "ev": {},
+   "hot": [
+    "sticht"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Sein Gesicht schwillt an. Und er kriegt immer schlechter Luft.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "boom": true,
+   "tag": "TEIL 31",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "KEINE LUFT!",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "luft."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+  },
+  {
+   "say": "Antwort A: Ihn flach hinlegen und die Beine hoch.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "cards": "wespe",
+   "card_in": 1
+  },
+  {
+   "say": "Antwort B: Den Stich kühlen, eine Allergietablette geben und abwarten.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "wespe",
+   "card_in": 2
+  },
+  {
+   "say": "Oder C: Sofort 112. Wenn er ein Notfallset mit Adrenalin dabei hat, sofort benutzen. Und ihn aufrecht hinsetzen.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "cards": "wespe",
+   "card_in": 3
+  },
+  {
+   "countdown": true,
+   "scene": "room",
+   "cards": "wespe",
+   "shot": "wide",
+   "ev": {}
+  },
+  {
+   "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil zweiunddreißig.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "a,",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "say": "Und jetzt die Auflösung von Teil dreißig: die Panikattacke um drei Uhr nachts. Richtig war B: Langsam in den Bauch atmen, länger aus als ein. Und im Zweifel 112.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "panik",
+   "reveal": true,
+   "correct": 1,
+   "tag": "AUFLÖSUNG TEIL 30"
+  },
+  {
+   "say": "Bei einer Panikattacke rast das Herz, die Finger kribbeln, viele haben Todesangst. Meist lässt das nach zehn bis dreißig Minuten nach.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "big": "10–30 MIN",
+   "big_size": 120,
+   "hot": [
+    "dreißig"
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass: Die Papiertüte ist kein guter Tipp. In einer Studie sank der Sauerstoff in der Tüte deutlich. Und bei Herz- oder Lungenkranken, die man so behandelt hat, gab es Todesfälle.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "KEINE TÜTE",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "todesfälle."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Denn ob es Panik ist oder doch das Herz, kann ein Laie kaum sicher sagen. Darum gilt: Im Zweifel 112. Das ist kein Fehlalarm.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "fehlalarm."
+   ]
+  },
+  {
+   "say": "Folg mir. Sonst sitzt du irgendwann neben deinem Kumpel, er kriegt keine Luft, und du weißt nicht, was jetzt zählt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "folg"
+   ]
+  }
+ ]
+},
+{
+ "id": "knaller-schluckauf",
+ "format": "knaller",
+ "hook": [
+  "68 JAHRE",
+  "SCHLUCKAUF.",
+  "Was passiert bei einem Hicks?"
+ ],
+ "world": "blender:kitchen",
+ "samples": 8,
+ "hook_shot": "table",
+ "hook_ev": {},
+ "hook_emoji": "😮",
+ "sources": [
+  "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+  "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups",
+  "https://www.nhs.uk/conditions/hiccups/"
+ ],
+ "beats": [
+  {
+   "say": "Ein Mann in den USA bekam neunzehnhundertzweiundzwanzig Schluckauf. Und den hatte er immer wieder, bis neunzehnhundertneunzig.",
+   "scene": "danger",
+   "shot": "table",
+   "ev": {},
+   "big": "1922–1990",
+   "big_size": 120,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "neunzehnhundertneunzig."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Was passiert bei einem Hicks eigentlich in deinem Körper?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Dein Zwerchfell zieht sich plötzlich zusammen, ganz von selbst. Und die Muskeln zwischen deinen Rippen auch.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "hot": [
+    "zwerchfell"
+   ]
+  },
+  {
+   "say": "Direkt danach schließt sich deine Stimmritze. Die Luft knallt dagegen. Und das macht das Hicks.",
+   "scene": "danger",
+   "shot": "table",
+   "ev": {},
+   "big": "HICKS!",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "hicks."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Gesteuert wird das über Nerven und ein Schluckauf-Zentrum, das vermutlich in deinem Hirnstamm sitzt.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "hirnstamm"
+   ]
+  },
+  {
+   "say": "Schon Babys im Mutterleib haben Schluckauf. Vielleicht trainieren sie damit ihre Atemmuskeln. Bei Erwachsenen hat er keine bekannte Funktion.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "tag": "WAHR",
+   "hot": [
+    "mutterleib"
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "Der Mann heißt Charles Osborne. Er bekam den Schluckauf, als er ein Schwein wiegen wollte. Achtundsechzig Jahre lang. Guinness-Weltrekord.",
+   "scene": "danger",
+   "shot": "table",
+   "ev": {},
+   "tag": "WELTREKORD",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "68 JAHRE",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "schwein"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und trotzdem lebte er ganz normal. Er war zweimal verheiratet und hatte acht Kinder.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "acht"
+   ]
+  },
+  {
+   "say": "Und die Hausmittel? Eiskaltes Wasser, Luft anhalten, Zucker schlucken. Selbst der britische Gesundheitsdienst sagt: Es gibt keinen Beleg, dass das bei allen hilft.",
+   "scene": "room",
+   "shot": "shelf",
+   "ev": {},
+   "big": "KEIN BELEG",
+   "big_size": 130,
+   "hot": [
+    "beleg,"
+   ]
+  },
+  {
+   "say": "Fast jeder Schluckauf ist harmlos. Aber hält er länger als achtundvierzig Stunden, oder kommt er sehr oft wieder, geh zum Arzt.",
+   "scene": "room",
+   "shot": "table",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "big": "48 STUNDEN",
+   "big_size": 120,
+   "hot": [
+    "achtundvierzig"
+   ]
+  },
+  {
+   "say": "Und jetzt du: Was ist dein Geheimtrick gegen Schluckauf? Schreib's in die Kommentare. Und folg mir.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
 }
 ]

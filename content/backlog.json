@@ -655,9 +655,10 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-15",
-      "notes": "A ist nur hier falsch (Atemnot -> sitzen). 'Falls er sein Notfallset dabei hat' sagen. Nur 2 % und ca. 20 Tote nennen. Saisonal eher Sommer-Thema, im Winter niedriger priorisieren."
+      "notes": "A ist nur hier falsch (Atemnot -> sitzen). 'Falls er sein Notfallset dabei hat' sagen. Nur 2 % und ca. 20 Tote nennen. Saisonal eher Sommer-Thema, im Winter niedriger priorisieren.",
+      "story_id": "ueberleben-31-wespe"
     },
     {
       "id": "knaller-30tage-zucker",
@@ -1807,8 +1808,9 @@
         }
       ],
       "notes": "Die Guinness-Seite nennt 1922 bis Februar 1990, also 68 Jahre, und schreibt die Zahl '68' nicht selbst hin. Behaupte keine Zahlen wie '430 Millionen Hickser' oder '40 pro Minute'. Erzähl nicht, dass ein Hausmittel sicher wirkt. Erschrecken als Mittel ist unbelegt, weglassen. Papiertüte nie über den Kopf ziehen. Fast jeder Schluckauf ist harmlos und hört innerhalb von 48 h auf. 'Ohne Pause' im Hook ist nicht belegt -> 'immer wieder' sagen.",
-      "status": "open",
-      "added": "2026-12-29"
+      "status": "in_produktion",
+      "added": "2026-12-29",
+      "story_id": "knaller-schluckauf"
     },
     {
       "id": "ueberleben-knopfzelle",
