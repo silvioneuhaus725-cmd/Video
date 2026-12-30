@@ -38,3 +38,5 @@ ueberleben-28-knopfzelle
 knaller-kopfhoerer
 ueberleben-29-finger
 knaller-augenreiben
+ueberleben-30-panik
+knaller-naegelkauen

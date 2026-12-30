@@ -1708,8 +1708,9 @@
         }
       ],
       "notes": "Knochenentzündungen (Osteomyelitis) sind sehr SELTEN, nicht als typische Folge darstellen. Die 46,9 % kommen aus EINER polnischen Studie mit jungen Erwachsenen bzw. Medizinstudierenden und gelten nicht für alle. 'Mehr Bakterien als eine Toilette' oder ähnliche Vergleiche sind unbelegt, also weglassen. Zahnschäden nicht als sicher darstellen, die Quelle nennt mögliche Komplikationen. Nägelkauen nicht als psychische Störung abstempeln.",
-      "status": "open",
-      "added": "2026-12-29"
+      "status": "in_produktion",
+      "added": "2026-12-29",
+      "story_id": "knaller-naegelkauen"
     },
     {
       "id": "knaller-augenreiben",
@@ -1957,9 +1958,10 @@
       ],
       "world": "bedroom",
       "score": 8,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2026-12-29",
-      "notes": "Tüte: Quellen uneinig (TK nennt sie mit Vorbehalt) -> 'nicht empfohlen, kann gefährlich sein', nicht 'verboten/tödlich'. A ist falsch wegen 'hilft immer'. Erste Attacke ärztlich abklären. Keine Selbstdiagnose-Checkliste Herzinfarkt vs. Panik."
+      "notes": "Tüte: Quellen uneinig (TK nennt sie mit Vorbehalt) -> 'nicht empfohlen, kann gefährlich sein', nicht 'verboten/tödlich'. A ist falsch wegen 'hilft immer'. Erste Attacke ärztlich abklären. Keine Selbstdiagnose-Checkliste Herzinfarkt vs. Panik.",
+      "story_id": "ueberleben-30-panik"
     }
   ]
 }

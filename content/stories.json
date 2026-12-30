@@ -13177,5 +13177,355 @@
    ]
   }
  ]
+},
+{
+ "id": "ueberleben-30-panik",
+ "header": "WÜRDEST DU DAS ÜBERLEBEN?",
+ "part": 30,
+ "hook": [
+  "3 UHR NACHTS.",
+  "HERZRASEN, TODESANGST.",
+  "Was machst du?"
+ ],
+ "cards": {
+  "finger": [
+   "Abdrücken, 112, Stück trocken in Beutel, in Eiswasser",
+   "Stück direkt auf Eis legen",
+   "Stück abspülen, ins Wasserglas"
+  ],
+  "panik": [
+   "Sofort in eine Papiertüte atmen, hilft immer",
+   "Langsam in den Bauch atmen, im Zweifel 112",
+   "Ganz schnell tief einatmen"
+  ]
+ },
+ "hook_emoji": "😰",
+ "world": "blender:bedroom",
+ "hook_shot": "bed",
+ "hook_ev": {},
+ "samples": 8,
+ "sources": [
+  "https://www.uniklinik-freiburg.de/presse/publikationen/im-fokus/wenn-der-koerper-alarm-schlaegt.html",
+  "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/psychische-gesundheit/weitere-psychische-erkrankungen/hyperventilations-tetanie-2016422",
+  "https://pubmed.ncbi.nlm.nih.gov/2499228/",
+  "https://www.malteser.de/aware/hilfreich/erste-hilfe-bei-atemnot-asthmaanfall-hyperventilation-und-co.html",
+  "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/amputationsverletzungen/"
+ ],
+ "beats": [
+  {
+   "say": "Drei Uhr nachts. Du wachst auf, und dein Herz rast.",
+   "scene": "danger",
+   "shot": "clock",
+   "ev": {},
+   "w": {
+    "clock": "03:00"
+   },
+   "hot": [
+    "rast."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Du atmest immer schneller. Deine Finger kribbeln. Und du denkst: Ich sterbe gleich.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "boom": true,
+   "tag": "TEIL 30",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "TODESANGST",
+   "big_size": 120,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "sterbe"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Du hast jetzt fünf Sekunden. Was machst du?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "tag": "WÜRDEST DU DAS ÜBERLEBEN?"
+  },
+  {
+   "say": "Antwort A: Sofort in eine Papiertüte atmen. Das hilft immer.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "cards": "panik",
+   "card_in": 1
+  },
+  {
+   "say": "Antwort B: Langsam in den Bauch atmen, länger aus als ein. Und bei Druck in der Brust oder im Zweifel: 112.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "panik",
+   "card_in": 2
+  },
+  {
+   "say": "Oder C: Ganz schnell und tief einatmen, damit du mehr Sauerstoff bekommst.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "cards": "panik",
+   "card_in": 3
+  },
+  {
+   "countdown": true,
+   "scene": "room",
+   "cards": "panik",
+   "shot": "wide",
+   "ev": {}
+  },
+  {
+   "say": "Schreib A, B oder C in die Kommentare. Die Lösung kommt in Teil einunddreißig.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "hot": [
+    "a,",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "say": "Und jetzt die Auflösung von Teil neunundzwanzig: die abgetrennte Fingerkuppe. Richtig war A: Wunde fest abdrücken und 112 rufen.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "cards": "finger",
+   "reveal": true,
+   "correct": 0,
+   "tag": "AUFLÖSUNG TEIL 29"
+  },
+  {
+   "say": "Das Fingerstück wickelst du in ein trockenes, sauberes Tuch. Dann in einen Beutel, und den Beutel in einen zweiten Beutel mit Wasser und Eis.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "trockenes,"
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass: Das Fingerstück darf auf keinen Fall direkt mit Eis oder Wasser in Berührung kommen. Sonst wird es geschädigt.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "NIE DIREKT AUF EIS",
+   "big_size": 100,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "direkt"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Denn Ärzte können abgetrennte Finger oft wieder annähen. Je weniger das Stück geschädigt ist und je schneller es in die Klinik kommt, desto besser.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "annähen."
+   ]
+  },
+  {
+   "say": "Folg mir. Sonst liegst du irgendwann nachts wach, mit Herzrasen, und weißt nicht, was jetzt hilft.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "folg"
+   ]
+  }
+ ]
+},
+{
+ "id": "knaller-naegelkauen",
+ "format": "knaller",
+ "hook": [
+  "DU KAUST",
+  "AN DEINEN NÄGELN?",
+  "Das passiert mit deinem Körper."
+ ],
+ "world": "blender:bedroom",
+ "samples": 8,
+ "hook_shot": "desk",
+ "hook_ev": {},
+ "hook_emoji": "💅",
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8953487/",
+  "https://pubmed.ncbi.nlm.nih.gov/23756561/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9153310/"
+ ],
+ "beats": [
+  {
+   "say": "Du sitzt am Handy, und ohne es zu merken, ist der Finger schon wieder im Mund.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "merken,"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Was macht Nägelkauen eigentlich mit deinem Körper?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Du bist nicht allein. Etwa zwanzig bis dreißig Prozent aller Menschen kauen Nägel. Bei Kindern bis zur Pubertät sogar bis zu fünfundvierzig Prozent.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "tag": "WAHR",
+   "big": "20–30 %",
+   "big_size": 130,
+   "hot": [
+    "dreißig"
+   ]
+  },
+  {
+   "say": "Und in einer Studie mit jungen Erwachsenen sagten über neunzig Prozent der Nägelkauer: Das passiert einfach automatisch.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "big": "92 %",
+   "big_size": 140,
+   "hot": [
+    "automatisch."
+   ]
+  },
+  {
+   "say": "Das Problem: Dabei wandern Bakterien hin und her. Von deinem Mund an deine Finger. Und von deinen Fingern in deinen Mund.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "bakterien"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Bei Nägelkauern fanden Forscher im Mund oft Darmbakterien. Zum Beispiel E. coli.",
+   "scene": "danger",
+   "shot": "morning",
+   "ev": {},
+   "big": "E. COLI",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "darmbakterien."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "Die Haut am Nagel kann sich entzünden. Sie wird rot, warm und tut weh. Daraus kann sogar ein Abszess werden, eine Eiterbeule.",
+   "scene": "danger",
+   "shot": "bed",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "ENTZÜNDUNG",
+   "big_size": 110,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "abszess"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Verletzungen am Nagel, oft durch Nägelkauen, sind die häufigste Ursache für so eine Entzündung am Finger.",
+   "scene": "room",
+   "shot": "desk",
+   "ev": {},
+   "hot": [
+    "häufigste"
+   ]
+  },
+  {
+   "say": "Und auch deine Zähne bekommen was ab. Die Schneidezähne können sich stärker abnutzen. Und manche Langzeit-Nägelkauer haben Schmerzen im Kiefer.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "hot": [
+    "zähne"
+   ]
+  },
+  {
+   "say": "Der Tipp: Halt deine Nägel kurz. Und merk dir, wann du kaust. Beim Zocken, beim Lernen, beim Handy. Dann kannst du gegensteuern.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "hot": [
+    "kurz."
+   ]
+  },
+  {
+   "say": "Und jetzt du: Ehrlich, kaust du gerade auch an deinen Nägeln? Ja oder nein? Schreib's in die Kommentare. Und folg mir.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
 }
 ]
