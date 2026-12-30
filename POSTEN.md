@@ -706,3 +706,17 @@ Auf wie viel Prozent steht deine Lautstärke gerade? 👇
 
 #kopfhörer #gesundheit #wasistwenn #wissen
 ```
+
+## Sa 06.02. 20:00 – ueberleben-29-finger
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-29-finger.mp4
+
+```
+Beim Gemüseschneiden ist die Fingerkuppe ab – was machst du? 🔪
+
+Würdest du das überleben? Teil 29 – plus die Auflösung von Teil 28.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #küchenunfall #wissen
+```

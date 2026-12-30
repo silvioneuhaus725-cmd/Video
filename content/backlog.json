@@ -1904,10 +1904,11 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
       "notes": "Hauptquelle DRK. 'Nicht waschen' und 12/24 h nur von Spektrum.de (Original Thieme 404) -> vorsichtig 'bis zu'. Nicht versprechen, dass jeder Finger angenäht werden kann. Nur teilweise abgetrennt: nicht kühlen, ruhigstellen. Nicht abbinden. Passt zum Silvester-Trend (Böller-Verletzungen).",
-      "story_id": "ueberleben-29-finger"
+      "story_id": "ueberleben-29-finger",
+      "termin": "2027-02-06 20:00 (von Hand)"
     },
     {
       "id": "ueberleben-hyperventilation",
