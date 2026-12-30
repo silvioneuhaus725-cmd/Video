@@ -734,3 +734,17 @@ Reibst du dir auch ständig die Augen? 👇
 
 #augen #gesundheit #wasistwenn #wissen
 ```
+
+## Mo 08.02. 20:00 – ueberleben-30-panik
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-30-panik.mp4
+
+```
+3 Uhr nachts: Herzrasen, Kribbeln, Todesangst – was machst du? 😰
+
+Würdest du das überleben? Teil 30 – plus die Auflösung von Teil 29.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #panikattacke #wissen
+```

@@ -1959,10 +1959,11 @@
       ],
       "world": "bedroom",
       "score": 8,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
       "notes": "Tüte: Quellen uneinig (TK nennt sie mit Vorbehalt) -> 'nicht empfohlen, kann gefährlich sein', nicht 'verboten/tödlich'. A ist falsch wegen 'hilft immer'. Erste Attacke ärztlich abklären. Keine Selbstdiagnose-Checkliste Herzinfarkt vs. Panik.",
-      "story_id": "ueberleben-30-panik"
+      "story_id": "ueberleben-30-panik",
+      "termin": "2027-02-08 20:00 (von Hand)"
     }
   ]
 }
