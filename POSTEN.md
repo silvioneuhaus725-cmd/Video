@@ -748,3 +748,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #panikattacke #wissen
 ```
+
+## Di 09.02. 20:00 – knaller-naegelkauen
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-naegelkauen.mp4
+
+```
+Was passiert mit deinem Körper, wenn du Nägel kaust? 💅
+
+Dabei wandern Bakterien zwischen Mund und Fingern hin und her – bis zur Entzündung am Nagel.
+
+Ehrlich: Kaust du auch an deinen Nägeln? Ja oder nein? 👇
+
+#nägelkauen #gesundheit #wasistwenn #wissen
+```

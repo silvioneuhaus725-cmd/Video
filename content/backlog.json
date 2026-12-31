@@ -1709,9 +1709,10 @@
         }
       ],
       "notes": "Knochenentzündungen (Osteomyelitis) sind sehr SELTEN, nicht als typische Folge darstellen. Die 46,9 % kommen aus EINER polnischen Studie mit jungen Erwachsenen bzw. Medizinstudierenden und gelten nicht für alle. 'Mehr Bakterien als eine Toilette' oder ähnliche Vergleiche sind unbelegt, also weglassen. Zahnschäden nicht als sicher darstellen, die Quelle nennt mögliche Komplikationen. Nägelkauen nicht als psychische Störung abstempeln.",
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-29",
-      "story_id": "knaller-naegelkauen"
+      "story_id": "knaller-naegelkauen",
+      "termin": "2027-02-09 20:00 (von Hand)"
     },
     {
       "id": "knaller-augenreiben",
