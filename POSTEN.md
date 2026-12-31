@@ -762,3 +762,17 @@ Ehrlich: Kaust du auch an deinen Nägeln? Ja oder nein? 👇
 
 #nägelkauen #gesundheit #wasistwenn #wissen
 ```
+
+## Mi 10.02. 20:00 – ueberleben-31-wespe
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-31-wespe.mp4
+
+```
+Wespenstich – und dein Kumpel kriegt keine Luft mehr. Was machst du? 🐝
+
+Würdest du das überleben? Teil 31 – plus die Auflösung von Teil 30.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #allergie #wissen
+```
