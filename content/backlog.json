@@ -1969,6 +1969,35 @@
       "notes": "Tüte: Quellen uneinig (TK nennt sie mit Vorbehalt) -> 'nicht empfohlen, kann gefährlich sein', nicht 'verboten/tödlich'. A ist falsch wegen 'hilft immer'. Erste Attacke ärztlich abklären. Keine Selbstdiagnose-Checkliste Herzinfarkt vs. Panik.",
       "story_id": "ueberleben-30-panik",
       "termin": "2027-02-08 20:00 (von Hand)"
+    },
+    {
+      "id": "ueberleben-co-shisha",
+      "format": "ueberleben",
+      "world": "kitchen",
+      "score": 9,
+      "correct": "A",
+      "facts": [
+        {
+          "text": "In Deutschland brauchen jedes Jahr über 3000 Menschen eine Krankenhausbehandlung wegen Kohlenmonoxid, etwa 500 sterben pro Jahr.",
+          "source": "https://bundesaerztekammer.de/fileadmin/user_upload/BAEK/Patienten/Patienteninformationen/Kohlenmonoxid-Vergiftung-kip.pdf"
+        },
+        {
+          "text": "Hämoglobin bindet CO etwa 300-mal stärker als Sauerstoff; CO ist farb-, geruch- und geschmacklos.",
+          "source": "https://bundesaerztekammer.de/fileadmin/user_upload/BAEK/Patienten/Patienteninformationen/Kohlenmonoxid-Vergiftung-kip.pdf"
+        },
+        {
+          "text": "Erste Anzeichen: Kopfschmerzen, Schwindel, Schwäche, Übelkeit. Erste Hilfe: Fenster/Türen auf, nach draußen, Nachbarn warnen, 112; sich nicht selbst gefährden.",
+          "source": "https://bundesaerztekammer.de/fileadmin/user_upload/BAEK/Patienten/Patienteninformationen/Kohlenmonoxid-Vergiftung-kip.pdf"
+        },
+        {
+          "text": "Feuerwehreinsätze wegen ausgasender Kohlereste von Shisha-Pfeifen oder Grills in Räumen; nie drinnen grillen, auch nicht Kohle abkühlen lassen; wenige Atemzüge können tödlich sein.",
+          "source": "https://feuerwehrverband.de/feuerwehr-warnt-vor-gefahr-durch-kohlenmonoxid"
+        }
+      ],
+      "status": "in_produktion",
+      "story_id": "ueberleben-32-co",
+      "added": "2026-12-31",
+      "notes": "Vom Produzenten recherchiert, weil kein Überleben-Thema mehr offen war. Auflösung in Teil 33: 500 Tote/Jahr, 300-mal stärker, CO-Melder, Wände/Decken durchdringen."
     }
   ]
 }
