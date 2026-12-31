@@ -1469,8 +1469,9 @@
         }
       ],
       "notes": "Nicht 'über die Hälfte hat Mangel' sagen. Keine Krebs/Depression-Versprechen.",
-      "status": "open",
-      "added": "2026-12-22"
+      "status": "in_produktion",
+      "added": "2026-12-22",
+      "story_id": "knaller-vitamin-d"
     },
     {
       "id": "ueberleben-zahn",

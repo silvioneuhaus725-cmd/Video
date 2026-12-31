@@ -13882,5 +13882,174 @@
    ]
   }
  ]
+},
+{
+ "id": "knaller-vitamin-d",
+ "format": "knaller",
+ "hook": [
+  "OKTOBER BIS MÄRZ",
+  "KEIN VITAMIN D?",
+  "Das passiert in deiner Haut."
+ ],
+ "world": "blender:bedroom",
+ "samples": 8,
+ "hook_shot": "window",
+ "hook_ev": {},
+ "hook_emoji": "☀️",
+ "sources": [
+  "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-vitamin-d.pdf"
+ ],
+ "beats": [
+  {
+   "say": "Du gehst raus, die Sonne scheint. Aber in deiner Haut passiert gerade fast nichts.",
+   "scene": "danger",
+   "shot": "window",
+   "ev": {},
+   "hot": [
+    "nichts."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Hey, ich bin Nick. Was passiert mit deinem Vitamin D im Winter?",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true
+  },
+  {
+   "say": "Bei genug Sonne bildet deine Haut achtzig bis neunzig Prozent deines Vitamin D selbst. Essen liefert nur einen kleinen Teil.",
+   "scene": "room",
+   "shot": "morning",
+   "ev": {},
+   "tag": "BFR",
+   "big": "80–90 %",
+   "big_size": 130,
+   "hot": [
+    "neunzig"
+   ]
+  },
+  {
+   "say": "Aber in Deutschland ist die Sonne von Oktober bis März zu schwach. Dann bildet deine Haut nicht genug Vitamin D.",
+   "scene": "danger",
+   "shot": "window",
+   "ev": {},
+   "big": "OKT – MÄRZ",
+   "big_size": 120,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "schwach."
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Zum Glück hat dein Körper einen Speicher. In Fett und Muskeln. Damit überbrückst du einen Teil vom Winter.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "speicher."
+   ]
+  },
+  {
+   "say": "Trotzdem: Bei etwa fünfzehn Prozent der Erwachsenen in Deutschland ist der Wert so niedrig, dass ein Mangel droht.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "tag": "WAHR",
+   "tag_bg": [
+    255,
+    64,
+    64
+   ],
+   "big": "15 %",
+   "big_size": 140,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "fünfzehn"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Ein schwerer Mangel über lange Zeit kann deine Knochen weich machen. Ob er auch müde oder traurig macht, ist aber nicht belegt.",
+   "scene": "room",
+   "shot": "bed",
+   "ev": {},
+   "hot": [
+    "knochen"
+   ]
+  },
+  {
+   "say": "Und jetzt wird's krass.",
+   "scene": "danger",
+   "shot": "wide",
+   "ev": {},
+   "big": "ACHTUNG",
+   "big_size": 130,
+   "big_color": [
+    255,
+    64,
+    64
+   ]
+  },
+  {
+   "say": "Durch Sonne kannst du Vitamin D nicht überdosieren. Durch Pillen schon.",
+   "scene": "danger",
+   "shot": "desk",
+   "ev": {},
+   "big": "ÜBERDOSIS",
+   "big_size": 120,
+   "big_color": [
+    255,
+    64,
+    64
+   ],
+   "hot": [
+    "pillen"
+   ],
+   "hot_red": true
+  },
+  {
+   "say": "Das Bundesinstitut für Risikobewertung rät zu höchstens zwanzig Mikrogramm am Tag, also achthundert Einheiten. Wer lange Zeit hundert Mikrogramm oder mehr nimmt, kann sich schaden. Bis hin zu Nierenschäden.",
+   "scene": "room",
+   "shot": "morning",
+   "ev": {},
+   "tag": "MERK DIR DAS",
+   "big": "MAX. 20 µg",
+   "big_size": 120,
+   "hot": [
+    "zwanzig"
+   ]
+  },
+  {
+   "say": "Also: Raus ans Licht, wann immer es geht. Und bevor du hoch dosierst, lass deinen Wert beim Arzt checken.",
+   "scene": "room",
+   "shot": "window",
+   "ev": {},
+   "hot": [
+    "licht,"
+   ]
+  },
+  {
+   "say": "Und jetzt du: Nimmst du im Winter Vitamin D, oder setzt du auf Sonne und Fisch? Schreib's in die Kommentare. Und folg mir.",
+   "scene": "room",
+   "shot": "wide",
+   "ev": {},
+   "host": true,
+   "cta": true,
+   "hot": [
+    "kommentare.",
+    "folg"
+   ]
+  }
+ ]
 }
 ]
