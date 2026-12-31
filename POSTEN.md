@@ -776,3 +776,17 @@ A, B oder C? Schreib's in die Kommentare 👇
 
 #erstehilfe #würdestdudasüberleben #allergie #wissen
 ```
+
+## Do 11.02. 20:00 – knaller-schluckauf
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/knaller-schluckauf.mp4
+
+```
+Was passiert in deinem Körper bei einem Hicks? 😮
+
+Ein Mann hatte 68 Jahre lang Schluckauf – und das steckt dahinter.
+
+Was ist dein bester Trick gegen Schluckauf? 👇
+
+#schluckauf #gesundheit #wasistwenn #wissen
+```
