@@ -209,7 +209,7 @@
       ],
       "world": "kitchen",
       "score": 9,
-      "status": "in_produktion",
+      "status": "done",
       "added": "2026-12-12",
       "notes": "Kühldauer umstritten (DRK bis 20 min, Stiftung 5–10 min): sagen 'kühlen, bis der Schmerz nachlässt, etwa 10 bis 20 Minuten'. Teil 10: richtige Antwort als C gestellt (Abwechslung nach B).",
       "story_id": "ueberleben-10-verbrennung"
@@ -2000,6 +2000,64 @@
       "added": "2026-12-31",
       "notes": "Vom Produzenten recherchiert, weil kein Überleben-Thema mehr offen war. Auflösung in Teil 33: 500 Tote/Jahr, 300-mal stärker, CO-Melder, Wände/Decken durchdringen.",
       "termin": "2027-02-12 20:00 (von Hand)"
+    },
+    {
+      "id": "ueberleben-umknicken",
+      "format": "ueberleben",
+      "situation": "Aus dem Bett springen, mit dem Fuß umknicken, Knöchel schwillt an.",
+      "answers": {
+        "A": "Eis direkt drauf, weiterlaufen",
+        "B": "Pause, kühlen mit Tuch, Druckverband, hochlegen",
+        "C": "Warm einreiben und ablaufen"
+      },
+      "correct": "B",
+      "facts": [
+        {
+          "text": "PECH: Pause, Eis (nie direkt auf die Haut, sonst Schaden an Lymphgefäßen), Compression (nicht abschnürend), Hochlagern.",
+          "source": "https://orthinform.de/patienteninformationen/fusssprechstunde-akute-instabilitaet-die-umknickverletzung-des-sprunggelenks"
+        },
+        {
+          "text": "Etwa eine Million Umknickverletzungen pro Jahr in Deutschland, 85 % betreffen die Außenbänder.",
+          "source": "https://orthinform.de/patienteninformationen/fusssprechstunde-akute-instabilitaet-die-umknickverletzung-des-sprunggelenks"
+        },
+        {
+          "text": "Rund 40 % aller Sportverletzungen betreffen das Sprunggelenk; häufigste Sportverletzung überhaupt.",
+          "source": "https://orthinform.de/patienteninformationen/fusssprechstunde-akute-instabilitaet-die-umknickverletzung-des-sprunggelenks"
+        },
+        {
+          "text": "Keine Bagatelle: ärztliche Erstversorgung wichtig, unzureichende Behandlung ist häufigste Ursache chronischer Instabilität.",
+          "source": "https://orthinform.de/patienteninformationen/fusssprechstunde-akute-instabilitaet-die-umknickverletzung-des-sprunggelenks"
+        }
+      ],
+      "world": "bedroom",
+      "score": 8,
+      "status": "in_produktion",
+      "added": "2026-12-31",
+      "story_id": "ueberleben-33-umknicken",
+      "notes": "Vom Produzenten selbst recherchiert (BVOU/orthinform). Auflösung in Teil 34: B."
+    },
+    {
+      "id": "knaller-kaelte",
+      "format": "knaller",
+      "world": "kitchen",
+      "score": 8,
+      "status": "in_produktion",
+      "added": "2026-12-31",
+      "story_id": "knaller-kaelte",
+      "facts": [
+        {
+          "text": "Kälte allein verursacht keine Erkältung, aber erleichtert Infektion (Verhalten, trockene Schleimhaut, Virusstabilität).",
+          "source": "https://deutsch.medscape.com/viewarticle/f%C3%BChrt-k%C3%A4lte-wirklich-erk%C3%A4ltungen-mythos-2026a100021s"
+        },
+        {
+          "text": "15 min bei 4,4 °C: Nase innen ~5 °C kälter, ~42 % weniger antivirale Vesikel, bis zu doppelte Virusvermehrung (JACI 2022).",
+          "source": "https://www.aaaai.org/tools-for-the-public/latest-research-summaries/the-journal-of-allergy-and-clinical-immunology/2022/cold"
+        },
+        {
+          "text": "Eccles-Studie: 90 Füße 20 min in 10 °C Wasser, 13 vs 5 Erkältungen.",
+          "source": "https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/kalte-fuesse-machen-krank-1070252"
+        }
+      ]
     }
   ]
 }

@@ -44,3 +44,5 @@ ueberleben-31-wespe
 knaller-schluckauf
 ueberleben-32-co
 knaller-vitamin-d
+ueberleben-33-umknicken
+knaller-kaelte
