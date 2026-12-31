@@ -104,6 +104,7 @@ Musik liegt deutlich unter der Stimme: Pegel 0.3, unter Sprache zusätzlich −7
 | 29 | Fingerkuppe beim Gemüseschneiden abgetrennt | A (abdrücken, 112, Stück trocken in Beutel, Beutel in Eiswasser; nie direkt auf Eis) | DRK, gesund.bund.de |
 | 30 | Nachts Herzrasen, Kribbeln, Todesangst (Panikattacke/Hyperventilation) | B (langsame Bauchatmung, länger aus als ein; Druck in der Brust oder im Zweifel 112; Tüte nicht empfohlen) | Uniklinik Freiburg, TK, Malteser |
 | 31 | Kumpel nach Wespenstich mit Schwellung und Atemnot (Anaphylaxie) | C (112, eigenes Adrenalin-Set nutzen, bei Atemnot aufrecht sitzen) | gesundheitsinformation.de, gesund.bund.de |
+| 32 | Shisha-Abend, alle Kopfweh (Kohlenmonoxid) | A | BÄK-Patienteninfo CO, Deutscher Feuerwehrverband |
 
 Eingeplant (TikTok 20:00): 4.12 Teil 1, 5.12 Knaller Erde, 6.12 Teil 2, 7.12 Knaller Weltall, 8.12 Teil 3,
 9.12 Knaller Sonne, 10.12 Teil 4; 20:30 (18:30 liegt ein Alltag-Video): 11.12 Knaller Schlaf, 12.12 Teil 5.

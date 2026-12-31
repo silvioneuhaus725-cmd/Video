@@ -1995,10 +1995,11 @@
           "source": "https://feuerwehrverband.de/feuerwehr-warnt-vor-gefahr-durch-kohlenmonoxid"
         }
       ],
-      "status": "in_produktion",
+      "status": "done",
       "story_id": "ueberleben-32-co",
       "added": "2026-12-31",
-      "notes": "Vom Produzenten recherchiert, weil kein Überleben-Thema mehr offen war. Auflösung in Teil 33: 500 Tote/Jahr, 300-mal stärker, CO-Melder, Wände/Decken durchdringen."
+      "notes": "Vom Produzenten recherchiert, weil kein Überleben-Thema mehr offen war. Auflösung in Teil 33: 500 Tote/Jahr, 300-mal stärker, CO-Melder, Wände/Decken durchdringen.",
+      "termin": "2027-02-12 20:00 (von Hand)"
     }
   ]
 }

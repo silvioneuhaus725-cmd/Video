@@ -790,3 +790,17 @@ Was ist dein bester Trick gegen Schluckauf? 👇
 
 #schluckauf #gesundheit #wasistwenn #wissen
 ```
+
+## Fr 12.02. 20:00 – ueberleben-32-co
+
+Video: https://raw.githubusercontent.com/silvioneuhaus725-cmd/Video/ccr-3747ec96-lh7n9t/media/ueberleben-32-co.mp4
+
+```
+Shisha-Abend, alle kriegen Kopfweh – was machst du? 💨
+
+Würdest du das überleben? Teil 32 – plus die Auflösung von Teil 31.
+
+A, B oder C? Schreib's in die Kommentare 👇
+
+#erstehilfe #würdestdudasüberleben #kohlenmonoxid #wissen
+```
