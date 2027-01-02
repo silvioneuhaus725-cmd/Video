@@ -2058,6 +2058,494 @@
           "source": "https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/kalte-fuesse-machen-krank-1070252"
         }
       ]
+    },
+    {
+      "id": "knaller-kopfkissen",
+      "format": "knaller",
+      "hook": [
+        "10 MIO MILBEN",
+        "IN DEINEM BETT",
+        "Was passiert, wenn du dein Bettzeug nie wäschst?"
+      ],
+      "facts": [
+        {
+          "text": "In einer Matratze leben schätzungsweise 2 bis 10 Millionen Hausstaubmilben.",
+          "source": "https://www.allergieinformationsdienst.de/krankheitsbilder/hausstaubmilbenallergie/grundlagen"
+        },
+        {
+          "text": "Eine einzige Milbe produziert im Schnitt 20 Kotkügelchen pro Tag.",
+          "source": "https://www.allergieinformationsdienst.de/krankheitsbilder/hausstaubmilbenallergie/grundlagen"
+        },
+        {
+          "text": "In einem Gramm Hausstaub stecken mehr als 250.000 Kotkügelchen.",
+          "source": "https://www.allergieinformationsdienst.de/krankheitsbilder/hausstaubmilbenallergie/grundlagen"
+        },
+        {
+          "text": "Ein Gramm Hautschuppen, das du täglich verlierst, reicht den Milben sechs Wochen als Futter.",
+          "source": "https://www.allergieinformationsdienst.de/krankheitsbilder/hausstaubmilbenallergie/grundlagen"
+        },
+        {
+          "text": "Du schwitzt pro Nacht etwa einen halben bis einen Liter Feuchtigkeit ins Bett – Milben lieben es feucht-warm.",
+          "source": "https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/wann-und-wie-oft-die-bettwaesche-waschen/"
+        },
+        {
+          "text": "Die Milben-Ausscheidungen können Allergien und Asthma auslösen.",
+          "source": "https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/wann-und-wie-oft-die-bettwaesche-waschen/"
+        },
+        {
+          "text": "Bei 60 Grad werden Milben, Bakterien und Keime in der Bettwäsche abgetötet.",
+          "source": "https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/wann-und-wie-oft-die-bettwaesche-waschen/"
+        },
+        {
+          "text": "Faustregel: Bettwäsche alle 14 Tage waschen, Kissen und Decken mindestens zweimal im Jahr.",
+          "source": "https://www.aok.de/pk/magazin/nachhaltigkeit/gesundes-wohnen/wann-und-wie-oft-die-bettwaesche-waschen/"
+        }
+      ],
+      "cta_question": "Wann hast du dein Kopfkissen zuletzt gewaschen – ehrlich?",
+      "world": "bedroom",
+      "score": 9,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Alltagsnähe 3, Hook 2, Mitmach 1, belegbar 1 = 10, um 1 abgewertet: Die Zahl 2–10 Mio bezieht sich laut Allergieinformationsdienst auf die MATRATZE, nicht aufs Kissen. Sie ist eine Schätzung, daher im Voiceover 'bis zu 10 Millionen' sagen. Milben beißen nicht und übertragen keine Krankheiten (ebenfalls Allergieinformationsdienst); das Problem ist der Kot bei Allergikern. Milben sind kein Zeichen von Unsauberkeit, also nicht beschämend formulieren. Die AOK-Empfehlungen gelten als Faustregel."
+    },
+    {
+      "id": "knaller-kontaktlinsen",
+      "format": "knaller",
+      "hook": [
+        "6–8× MEHR RISIKO",
+        "MIT LINSEN EINGEPENNT",
+        "Was passiert, wenn du mit Kontaktlinsen schläfst oder duschst?"
+      ],
+      "facts": [
+        {
+          "text": "Mit Kontaktlinsen zu schlafen erhöht das Risiko für Augeninfektionen um das 6- bis 8-Fache.",
+          "source": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm"
+        },
+        {
+          "text": "Etwa ein Drittel aller Linsenträger schläft oder nickt mit Linsen ein.",
+          "source": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm"
+        },
+        {
+          "text": "Auch gelegentliches oder versehentliches Schlafen mit Linsen erhöht das Risiko.",
+          "source": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm"
+        },
+        {
+          "text": "In einem CDC-Bericht mussten Betroffene nach Schlafen mit Linsen eine Hornhauttransplantation bekommen.",
+          "source": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6732a2.htm"
+        },
+        {
+          "text": "Akanthamöben sind winzige Einzeller, die im Leitungswasser, in Seen und Schwimmbädern vorkommen – unter der Linse können sie die Hornhaut infizieren.",
+          "source": "https://stiftung-auge.de/kontaktlinsen-risiko-fuer-hornhautentzuendungen/2026/07/"
+        },
+        {
+          "text": "Akanthamöben-Keratitis ist selten, kann aber zu dauerhaftem Sehverlust führen.",
+          "source": "https://www.cdc.gov/acanthamoeba/about/about-acanthamoeba-keratitis.html"
+        },
+        {
+          "text": "Linsen beim Duschen, Schwimmen oder im Whirlpool zu tragen kann das Akanthamöben-Risiko erhöhen.",
+          "source": "https://www.cdc.gov/acanthamoeba/about/about-acanthamoeba-keratitis.html"
+        },
+        {
+          "text": "Augenärzte raten: Linsen vor dem Schwimmen oder Duschen herausnehmen.",
+          "source": "https://stiftung-auge.de/kontaktlinsen-risiko-fuer-hornhautentzuendungen/2026/07/"
+        }
+      ],
+      "cta_question": "Bist du schon mal mit Linsen eingeschlafen?",
+      "world": "bedroom",
+      "score": 8,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Alltagsnähe 2 (betrifft nur Linsenträger), Hook 2, Mitmach 1, belegbar 1. Nicht 'Erblindung' sagen, sondern 'dauerhafter Sehverlust' oder 'im schlimmsten Fall Hornhauttransplantation'. Die CDC-Fälle sind bewusst schwere Einzelfälle, nicht typisch. Die Zahl '85–90 % der Akanthamöben-Fälle sind Linsenträger' kursiert online, steht aber nicht auf den geprüften Behördenseiten. Nur 'die meisten Fälle' sagen (CDC). Die Aussage 'Akanthamöben-Keratitis ist selten' steht so auf der CDC-Seite. Die CDC-Daten stammen aus den USA."
+    },
+    {
+      "id": "knaller-handy-klo",
+      "format": "knaller",
+      "hook": [
+        "46 % MEHR RISIKO",
+        "HANDY AUFM KLO",
+        "Was passiert, wenn du dein Handy mit aufs Klo nimmst?"
+      ],
+      "facts": [
+        {
+          "text": "In einer US-Studie mit 125 Erwachsenen nahmen 66 % ihr Smartphone mit aufs Klo.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481/"
+        },
+        {
+          "text": "37,3 % der Handy-Nutzer saßen länger als 5 Minuten pro Toilettengang, ohne Handy nur 7,1 %.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481/"
+        },
+        {
+          "text": "Wer das Handy auf dem Klo nutzte, hatte ein um 46 % erhöhtes Risiko für Hämorrhoiden.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481/"
+        },
+        {
+          "text": "Am häufigsten lasen die Leute auf dem Klo Nachrichten (54,3 %), danach kam Social Media (44,4 %).",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481/"
+        },
+        {
+          "text": "Die Forschenden raten, auf dem Klo höchstens 5 Minuten am Handy zu sein.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481/"
+        },
+        {
+          "text": "Eine Auswertung von 56 Studien ergab: Im Schnitt waren 68 % der Handys mit Mikroben belastet.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9199474/"
+        },
+        {
+          "text": "Handys werden mehr als 2.000-mal am Tag mit den Händen berührt.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9199474/"
+        },
+        {
+          "text": "In einer Umfrage unter 165 Klinik-Mitarbeitenden nutzten 52 % ihr Handy auf dem Klo, 57 % reinigten es nie.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9199474/"
+        }
+      ],
+      "cta_question": "Wie lange sitzt du mit Handy auf dem Klo – unter oder über 5 Minuten?",
+      "world": "kitchen",
+      "score": 9,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Alltagsnähe 3, Hook 2, Mitmach 1, belegbar 1 = 10, um 1 abgewertet wegen schwacher Evidenz. Die Hämorrhoiden-Studie (PLOS One 2025) ist klein (125 Personen), hat ein Querschnittsdesign und zeigt nur einen Zusammenhang, keinen Beweis. Die Teilnehmenden waren Darmspiegelungs-Patienten im Alter von etwa 55 bis 62 Jahren, also nicht das junge Publikum. Besser 'hängt zusammen mit' statt 'verursacht' sagen. Die Keim-Zahlen stammen überwiegend aus Krankenhaus-Studien und Reviews. 68 % heißt 'mit Mikroben', nicht 'mit gefährlichen Keimen'. Die Zahl '2.000 Berührungen' zitiert das Paper aus einer Sekundärquelle. 'world' ist ein Notbehelf, weil kein Bad-Set vorhanden ist."
+    },
+    {
+      "id": "knaller-30tage-liegestuetze",
+      "format": "knaller",
+      "hook": [
+        "40 LIEGESTÜTZE",
+        "96 % WENIGER HERZ-RISIKO?",
+        "Was passiert, wenn du 30 Tage jeden Tag Liegestütze machst?"
+      ],
+      "facts": [
+        {
+          "text": "Harvard-Forschende begleiteten 1.104 aktive Feuerwehrmänner (Ø 39,6 Jahre) über 10 Jahre.",
+          "source": "https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/"
+        },
+        {
+          "text": "Wer mehr als 40 Liegestütze schaffte, hatte ein um 96 % geringeres Risiko für Herz-Kreislauf-Ereignisse als Männer mit weniger als 10.",
+          "source": "https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/"
+        },
+        {
+          "text": "Von 37 Herz-Kreislauf-Ereignissen traten alle bis auf eines bei Männern mit 40 oder weniger Liegestützen auf.",
+          "source": "https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/"
+        },
+        {
+          "text": "Die Zahl der Liegestütze hing stärker mit dem Herzrisiko zusammen als ein Laufband-Test.",
+          "source": "https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/"
+        },
+        {
+          "text": "Achtung: Untersucht wurden nur aktive Männer mittleren Alters – auf Frauen oder Jüngere nicht einfach übertragbar.",
+          "source": "https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/"
+        },
+        {
+          "text": "Nach 4 Wochen Krafttraining kam der Kraftzuwachs vom Nervensystem: Motoneuronen feuerten schneller und wurden früher aktiviert.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6441907/"
+        },
+        {
+          "text": "Muskelkater entsteht durch winzige Verletzungen in den Muskelfasern nach ungewohnten Bewegungen.",
+          "source": "https://www.aok.de/pp/bv/muskelkater/"
+        },
+        {
+          "text": "Muskelkater heilt meist von selbst, in etwa einer Woche oder schneller.",
+          "source": "https://www.aok.de/pp/bv/muskelkater/"
+        }
+      ],
+      "cta_question": "Wie viele Liegestütze schaffst du am Stück?",
+      "world": "bedroom",
+      "score": 7,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Alltagsnähe 2, Hook 1, Mitmach 1, belegbar 1. Sehr wichtig: Die Harvard-Studie zeigt einen Zusammenhang zwischen Fitness und Herzrisiko. Sie zeigt NICHT, dass 30 Tage Liegestütze das Herzrisiko senken. Nicht behaupten, dass 30 Tage dein Herzrisiko um 96 % senken. Das Fragezeichen im Hook beibehalten. Die Studie lief mit Männern um die 40, also keine direkte Aussage für junge Leute. Die Studie zur Nerven-Anpassung (J Physiol 2019) nutzte isometrisches Training der Fußheber, keine Liegestütze, daher allgemein als 'Krafttraining' formulieren. Für 'X % Kraftzuwachs in 30 Tagen' gibt es keine geprüfte Zahl, also nicht erfinden."
+    },
+    {
+      "id": "knaller-gaehnen",
+      "format": "knaller",
+      "hook": [
+        "6 SEKUNDEN",
+        "HIRN-KÜHLUNG",
+        "Warum ist Gähnen eigentlich ansteckend?"
+      ],
+      "facts": [
+        {
+          "text": "Ein Gähner dauert beim Menschen im Schnitt etwa 6 Sekunden.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095190/"
+        },
+        {
+          "text": "Säugetiere mit größerem Gehirn und mehr Nervenzellen in der Hirnrinde gähnen länger.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5095190/"
+        },
+        {
+          "text": "Hirnkühlungs-Hypothese: Beim Gähnen atmest du tief kühlere Luft ein, das kühlt das Blut auf dem Weg ins Gehirn.",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3534187/"
+        },
+        {
+          "text": "In Arizona ließen sich Menschen im Winter (ca. 22 °C) fast doppelt so oft anstecken wie im Sommer (ca. 37 °C).",
+          "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3534187/"
+        },
+        {
+          "text": "21 von 29 Hunden gähnten, als ein Mensch vor ihnen gähnte, bei bloßen Mundbewegungen keiner.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/18682357/"
+        },
+        {
+          "text": "Schon Babys im Mutterleib gähnen: Ultraschall-Studien zeigen es zwischen der 24. und 36. Schwangerschaftswoche.",
+          "source": "https://pubmed.ncbi.nlm.nih.gov/23185638/"
+        }
+      ],
+      "cta_question": "Hast du beim Gucken gerade gegähnt? Schreib's in die Kommentare!",
+      "world": "bedroom",
+      "score": 9,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Alltagsnähe 3, Hook 1, Mitmach 1, belegbar 1. Die Hirnkühlung ist eine gut gestützte Hypothese, aber nicht endgültig bewiesen, daher 'Forschende vermuten' sagen. '6 Sekunden' ist laut Gallup 2016 ein Wert aus früherer Forschung ('approx. 6 s'). Die Sommer/Winter-Studie ließ Passanten Gähn-Fotos anschauen. 'Fast doppelt so häufig' bezieht sich darauf, ob sie während der Befragung gähnten. Die Hunde-Studie (2008) hatte nur 29 Hunde, spätere Studien sind uneinheitlich. Die Föten-Studie (Reissland 2012) hatte nur 15 Föten, und Gähnen im Mutterleib ist NICHT ansteckend. Nicht behaupten, dass Gähnen Sauerstoff liefert; das gilt als nicht belegt."
+    },
+    {
+      "id": "ueberleben-herzinfarkt",
+      "format": "ueberleben",
+      "hook": "Über 41.200 Menschen sterben in Deutschland jedes Jahr am Herzinfarkt – oft, weil zu lange gewartet wird.",
+      "situation": "Dein Papa sitzt am Küchentisch, greift sich an die Brust: Druck wie ein Elefant, der Schmerz zieht in den linken Arm, er hat kalten Schweiß auf der Stirn. Was tust du?",
+      "answers": {
+        "A": "Hinlegen, Beine hoch und abwarten",
+        "B": "112, Oberkörper hoch, Kleidung lockern",
+        "C": "Ihn schnell selbst in die Notaufnahme fahren"
+      },
+      "correct": "B",
+      "facts": [
+        {
+          "text": "In Deutschland sterben pro Jahr über 41.200 Menschen am Herzinfarkt, rund 185.000 werden deswegen ins Krankenhaus eingeliefert (Deutscher Herzbericht – Update 2026).",
+          "source": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/herzinfarkt-warnzeichen-notruf-112"
+        },
+        {
+          "text": "Männer brauchen im Schnitt etwa 190 Minuten, Frauen rund 230 Minuten vom Beginn der Beschwerden bis zur Behandlung in der Klinik.",
+          "source": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/herzinfarkt-warnzeichen-notruf-112"
+        },
+        {
+          "text": "Typische Warnzeichen: plötzliche starke Schmerzen länger als fünf Minuten, Ausstrahlung in Arme (meist links), Hals, Kiefer oder Rücken, massiver Druck („Elefant auf der Brust“).",
+          "source": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/herzinfarkt-warnzeichen-notruf-112"
+        },
+        {
+          "text": "Erste Hilfe laut Herzstiftung: bequem lagern mit möglichst erhöhtem Oberkörper, beengende Kleidung öffnen, Fenster öffnen, ruhig bleiben, die Person nicht allein lassen.",
+          "source": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt/erste-hilfe"
+        },
+        {
+          "text": "Keine Angst vor falschem Alarm: Sofort 112 rufen, auch wenn man unsicher ist, ob es wirklich ein Herzinfarkt ist.",
+          "source": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt/erste-hilfe"
+        },
+        {
+          "text": "Herzinfarkte passieren meistens zu Hause – nur der Rettungsdienst hat einen Defibrillator, falls das Herz ins Kammerflimmern kippt.",
+          "source": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/herzinfarkt-warnzeichen-notruf-112"
+        },
+        {
+          "text": "Wer sich trotzdem nicht zur 112 durchringt: fahren lassen – auf keinen Fall selbst fahren.",
+          "source": "https://idw-online.de/de/attachmentdata97458.pdf"
+        },
+        {
+          "text": "Bei Herzstillstand sinkt die Überlebenswahrscheinlichkeit mit jeder Minute ohne Herzdruckmassage um zehn Prozent.",
+          "source": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt/erste-hilfe"
+        }
+      ],
+      "world": "kitchen",
+      "score": 10,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Zahlen: 41.200 Tote (Pressemitteilung 12.11.2026, Herzbericht-Update 2026). Achtung: Erste-Hilfe-Seite der Herzstiftung nennt noch ‚rund 47.000‘ – nur die 41.200 verwenden. Antwort A ist die typische Schocklage (Beine hoch) – bei Herzinfarkt falsch, Oberkörper hoch. ‚Nicht selbst fahren‘ stammt aus Herzstiftungs-PM von 2022 (idw-PDF). Keine Aspirin-Empfehlung aufnehmen (nicht recherchiert)."
+    },
+    {
+      "id": "ueberleben-chlorgas",
+      "format": "ueberleben",
+      "hook": "Zwei Putzmittel, die jeder zu Hause hat – zusammen machen sie Giftgas.",
+      "situation": "Du putzt das Bad: erst Chlorreiniger in die Fugen, dann noch Essigreiniger gegen Kalk hinterher. Plötzlich stinkt es stechend und du musst husten. Was tust du?",
+      "answers": {
+        "A": "Sofort raus, Fenster auf, Giftnotruf",
+        "B": "Mit viel Wasser verdünnen, weiterputzen",
+        "C": "Tuch vor den Mund und schnell aufwischen"
+      },
+      "correct": "A",
+      "facts": [
+        {
+          "text": "Chlorgas entsteht, wenn man Chlorreiniger mit Entkalkern oder anderen sauren Reinigern mischt.",
+          "source": "https://gesund.bund.de/chemikalien-im-haushalt"
+        },
+        {
+          "text": "Eingeatmetes Chlorgas kann die Lunge stark und langanhaltend schädigen.",
+          "source": "https://gesund.bund.de/chemikalien-im-haushalt"
+        },
+        {
+          "text": "Auch wenn Chlorreiniger und Entkalker nacheinander benutzt werden, kann noch Chlorgas entstehen – also lüften und abwarten, bevor man zum nächsten Mittel greift.",
+          "source": "https://gesund.bund.de/chemikalien-im-haushalt"
+        },
+        {
+          "text": "Nach dem Einatmen giftiger Gase: an die frische Luft, Fenster und Türen öffnen, sich selbst schützen.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "Bei plötzlicher Atemnot, Bewusstlosigkeit oder Atemstillstand sofort 112 – sonst Giftnotruf, die Giftinformationszentren sind 24 Stunden erreichbar.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "Keine Milch trinken: Dadurch gelangen Giftstoffe schneller ins Blut.",
+          "source": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+        },
+        {
+          "text": "Allein der Giftnotruf Erfurt bekam 2026 bis Anfang Dezember etwa 32.450 Anrufe – Rekord seit 1994; 13,3 Prozent der Anfragen betrafen Chemikalien wie Spül- und Waschmittel.",
+          "source": "https://www.aerzteblatt.de/news/ki-hinweise-treiben-anrufe-beim-giftnotruf-in-die-hohe-cb966236-3c47-4f7d-a493-9218e329c038"
+        }
+      ],
+      "world": "new:Badezimmer (Fliesen, Dusche, Putzmittelflaschen, Dampf/Nebel als Gas-Effekt)",
+      "score": 9,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Keine amtliche Zahl zu Chlorgas-Unfällen in DE gefunden – die ‚krasse Zahl‘ ist die Giftnotruf-Statistik (GGIZ Erfurt, via Ärzteblatt/dpa), nicht spezifisch Chlorgas. Geschichten wie ‚Chlorgas ist schwerer als Luft‘ oder ‚300.000 Anrufe/Jahr bundesweit‘ nur aus nicht-seriösen Seiten gesehen – nicht verwenden. Twist-Fakt ‚auch nacheinander gefährlich‘ eignet sich gut als Aha. Kann auch in Küche spielen (Spüle), dann world=kitchen."
+    },
+    {
+      "id": "ueberleben-meningitis",
+      "format": "ueberleben",
+      "hook": "Diese Krankheit kann innerhalb weniger Stunden lebensbedrohlich werden – und fängt an wie eine Grippe.",
+      "situation": "Dein Mitbewohner liegt im Bett: hohes Fieber, er kann das Kinn nicht zur Brust bringen, hat rote Pünktchen auf der Haut und redet wirr. Was tust du?",
+      "answers": {
+        "A": "Fiebersaft geben, morgen zum Hausarzt",
+        "B": "Kalt abduschen gegen das Fieber",
+        "C": "Sofort 112 – nicht bis morgen warten"
+      },
+      "correct": "C",
+      "facts": [
+        {
+          "text": "Eine invasive Meningokokken-Infektion kann nach Kopfschmerzen und Fieber innerhalb weniger Stunden lebensbedrohlich werden.",
+          "source": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/meningokokken/"
+        },
+        {
+          "text": "Schon bei Verdacht auf eine Meningokokken-Infektion müssen Erkrankte sofort ins Krankenhaus.",
+          "source": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/meningokokken/"
+        },
+        {
+          "text": "Typisch: Fieber, Kopfschmerzen, Lichtempfindlichkeit, Benommenheit und eine schmerzhafte Nackensteifigkeit.",
+          "source": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/meningokokken/"
+        },
+        {
+          "text": "Glastest: Ein roter oder purpurner Ausschlag, der nicht verblasst, wenn man ein Glas dagegen drückt, ist ein Alarmzeichen – aber nicht warten, bis sich ein Ausschlag bildet, sondern sofort den Notarzt rufen.",
+          "source": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/meningokokken-infektion-erste-anzeichen-aehneln-einer-grippe/"
+        },
+        {
+          "text": "In Deutschland erkranken etwa 200 bis 300 Menschen jährlich an Meningokokken, ca. 10 Prozent der Patienten sterben.",
+          "source": "https://www.kinderaerzte-im-netz.de/news-archiv/meldung/meningokokken-infektion-erste-anzeichen-aehneln-einer-grippe/"
+        },
+        {
+          "text": "2024 gab es 256 gemeldete Fälle invasiver Meningokokken-Erkrankungen in Deutschland.",
+          "source": "https://dgk.de/impfen-und-infektionen/krankheiten-von-a-bis-z/meningokokken-erkrankungen.html"
+        },
+        {
+          "text": "Bei einer Meningokokken-Sepsis liegt die Sterblichkeit bei etwa 13 Prozent, beim septischen Schock bei etwa 33 Prozent.",
+          "source": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/meningokokken/"
+        },
+        {
+          "text": "Neben Säuglingen erkranken auch Jugendliche zwischen 15 und 19 Jahren häufiger.",
+          "source": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/meningokokken/"
+        }
+      ],
+      "world": "bedroom",
+      "score": 8,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Glastest NICHT als ‚richtige Antwort‘ darstellen (Laien könnten sonst abwarten, wenn er negativ ist) – BVKJ sagt ausdrücklich: nicht auf Ausschlag warten. Sterblichkeit: BVKJ ‚ca. 10 %‘, DGK ‚10–13 %‘ – für Meningitis allein nur ~1 %, Sepsis ~13 %. Formulierung ‚jeder Zehnte stirbt‘ nur auf Meningokokken-Erkrankungen gesamt beziehen. Die Situation mischt Meningitis- und Sepsis-Zeichen (Pünktchen = Einblutungen); medizinisch plausibel, da beides zusammen auftreten kann (infektionsschutz.de). ‚Kinn nicht zur Brust‘ = DGK-Beschreibung der Nackensteifigkeit. BVKJ-Meldung ist von 2019 (Seite aktualisiert 2027)."
+    },
+    {
+      "id": "ueberleben-unterkuehlung",
+      "format": "ueberleben",
+      "hook": "270 Menschen starben in Deutschland 2023 direkt an Unterkühlung.",
+      "situation": "Dein Kumpel lag nach der Party nachts betrunken draußen in der Kälte. Er zittert nicht mehr, ist total müde und redet verwirrt. Was tust du?",
+      "answers": {
+        "A": "Heiße Dusche, damit er schnell warm wird",
+        "B": "112, vorsichtig ins Warme, zudecken",
+        "C": "Arme und Beine kräftig warm rubbeln"
+      },
+      "correct": "B",
+      "facts": [
+        {
+          "text": "2023 starben in Deutschland 270 Menschen infolge von Hypothermie (Unterkühlung) – und nur 14 an Hitzschlag oder Sonnenstich.",
+          "source": "https://api.aerzteblatt.de/pdf/123/13/m357.pdf"
+        },
+        {
+          "text": "Wenn das Kältezittern aufhört, ist das kein gutes Zeichen: Dann wird die Atmung langsamer und es kommt zu Muskelstarre.",
+          "source": "https://www.asb.de/unsere-angebote/erste-hilfe/erste-hilfe-tipps/erste-hilfe-bei-unterkuehlung"
+        },
+        {
+          "text": "Stadium II (Atmung verlangsamt, Muskelstarre, Müdigkeit bis Bewusstlosigkeit): Notruf 112, keine Aufwärmversuche mehr, keine aktive Wärme durch Reiben oder Wärmflasche.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/"
+        },
+        {
+          "text": "Keinesfalls plötzlich aufwärmen, etwa durch ein heißes Bad – es drohen lebensbedrohliche Herzrhythmusstörungen.",
+          "source": "https://www.asb.de/unsere-angebote/erste-hilfe/erste-hilfe-tipps/erste-hilfe-bei-unterkuehlung"
+        },
+        {
+          "text": "In einen windstillen Raum mit Zimmertemperatur bringen, nicht direkt neben die Heizung, nasse Kleidung weg, zudecken, völlige Ruhelage – nicht massieren.",
+          "source": "https://www.asb.de/unsere-angebote/erste-hilfe/erste-hilfe-tipps/erste-hilfe-bei-unterkuehlung"
+        },
+        {
+          "text": "Bewusstlos, aber atmet: stabile Seitenlage, zudecken, Atmung immer wieder prüfen; ohne normale Atmung: Wiederbelebung.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/"
+        },
+        {
+          "text": "Warme, gezuckerte Getränke nur, wenn die Person bei Bewusstsein ist – kein Alkohol.",
+          "source": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/erfrierungen-und-unterkuehlungen/"
+        },
+        {
+          "text": "Bei Wind und Nässe reichen schon Temperaturen um plus sechs Grad, um den Körper auszukühlen.",
+          "source": "https://www.asb.de/unsere-angebote/erste-hilfe/erste-hilfe-tipps/erste-hilfe-bei-unterkuehlung"
+        }
+      ],
+      "world": "new:nächtliche Straße/Parkbank im Winter, danach Flur/Wohnzimmer",
+      "score": 8,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "Der Begriff ‚Bergungstod‘ stand nur auf netdoktor/ADAC/DLRG-PDF in Snippets, nicht auf gescrapten DRK/ASB-Seiten – im Faktentext nicht verwenden oder als ‚Fachleute nennen das…‘ nur mit DLRG-Quelle nachprüfen. ‚Rumpf zuerst wärmen‘ NICHT belegt – DRK sagt für Stadium II sogar: keine Aufwärmversuche mehr, nur zudecken. Daher richtige Antwort ‚vorsichtig ins Warme, zudecken‘. Zahl 270 aus Dt. Ärzteblatt 2026 (Rau et al.), die sich auf Todesursachenstatistik beruft. Da Szene draußen spielt, world=new."
+    },
+    {
+      "id": "ueberleben-zecke",
+      "format": "ueberleben",
+      "hook": "693 FSME-Fälle in einem Jahr – der dritthöchste Wert seit Beginn der Zählung.",
+      "situation": "Nach dem Spaziergang entdeckst du abends im Bett eine Zecke in deiner Kniekehle. Was machst du?",
+      "answers": {
+        "A": "Hautnah greifen, langsam rausziehen",
+        "B": "Erst Öl drauf, damit sie loslässt",
+        "C": "Am dicken Körper packen und rausdrehen"
+      },
+      "correct": "A",
+      "facts": [
+        {
+          "text": "Zecke mit Pinzette oder Zeckeninstrument nahe der Haut an den Mundwerkzeugen greifen – niemals am vollgesogenen Körper – und langsam herausziehen.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        },
+        {
+          "text": "Auf keinen Fall vorher Öl oder Klebstoff drauf: Das reizt die Zecke, sie kann Speichel und damit Erreger abgeben.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        },
+        {
+          "text": "Kein Werkzeug da? Trotzdem sofort entfernen, zur Not mit dem Fingernagel.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        },
+        {
+          "text": "Zecken stechen gern an geschützten Stellen wie Haaransatz, Achseln, Bauchnabel oder Kniekehle – und laufen vorher bis zu einer Stunde oder länger herum.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        },
+        {
+          "text": "Stichstelle beobachten, am besten fotografieren: Eine sich ausbreitende ringförmige Rötung (Wanderröte) nach Tagen bis Wochen ist ein Hinweis auf Borreliose – dann zum Arzt.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        },
+        {
+          "text": "2025 wurden in Deutschland 693 FSME-Erkrankungen gemeldet, der dritthöchste Wert seit 2001; 185 Kreise sind FSME-Risikogebiete.",
+          "source": "https://edoc.rki.de/bitstream/handle/176904/13432/EB-9-2026_10-25646-13864.pdf?isAllowed=y&sequence=1"
+        },
+        {
+          "text": "98 Prozent der 2025 gemeldeten FSME-Erkrankten waren gar nicht oder unzureichend geimpft.",
+          "source": "https://edoc.rki.de/bitstream/handle/176904/13432/EB-9-2026_10-25646-13864.pdf?isAllowed=y&sequence=1"
+        },
+        {
+          "text": "Bis zu 30 Prozent der Zecken können Borrelien tragen; bei 0,3 bis 1,4 Prozent der Zeckenstiche ist mit Krankheitssymptomen zu rechnen.",
+          "source": "https://www.rki.de/SharedDocs/FAQs/DE/Zecken/Zecken.html"
+        }
+      ],
+      "world": "bedroom",
+      "score": 9,
+      "status": "open",
+      "added": "2027-01-01",
+      "notes": "RKI sagt ‚langsam herausziehen‘ (nicht explizit ‚gerade‘); Drehen wird vom RKI nicht ausdrücklich verboten – Antwort C ist falsch wegen ‚am dicken Körper packen‘ (RKI: niemals am vollgesogenen Körper). FSME 2024: Epid Bull 9/2026 nennt 695, die Ausgabe 9/2025 noch 686 – für 2024 keine Zahl nennen oder 695 (neuerer Stand). Keine bundesweite Borreliose-Meldezahl (nicht überall meldepflichtig) – deshalb Borreliose nur über RKI-Prozente. Kein FSME-Todesfall 2025 (laut Epid Bull), nicht behaupten, FSME töte jedes Jahr."
     }
   ]
 }
