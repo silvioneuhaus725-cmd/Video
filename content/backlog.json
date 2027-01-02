@@ -2343,9 +2343,10 @@
       ],
       "world": "kitchen",
       "score": 10,
-      "status": "open",
+      "status": "in_produktion",
       "added": "2027-01-01",
-      "notes": "Zahlen: 41.200 Tote (Pressemitteilung 12.11.2026, Herzbericht-Update 2026). Achtung: Erste-Hilfe-Seite der Herzstiftung nennt noch ‚rund 47.000‘ – nur die 41.200 verwenden. Antwort A ist die typische Schocklage (Beine hoch) – bei Herzinfarkt falsch, Oberkörper hoch. ‚Nicht selbst fahren‘ stammt aus Herzstiftungs-PM von 2022 (idw-PDF). Keine Aspirin-Empfehlung aufnehmen (nicht recherchiert)."
+      "notes": "Zahlen: 41.200 Tote (Pressemitteilung 12.11.2026, Herzbericht-Update 2026). Achtung: Erste-Hilfe-Seite der Herzstiftung nennt noch ‚rund 47.000‘ – nur die 41.200 verwenden. Antwort A ist die typische Schocklage (Beine hoch) – bei Herzinfarkt falsch, Oberkörper hoch. ‚Nicht selbst fahren‘ stammt aus Herzstiftungs-PM von 2022 (idw-PDF). Keine Aspirin-Empfehlung aufnehmen (nicht recherchiert). Karten umsortiert: im Video ist C richtig (Auflösung in Teil 35: C).",
+      "story_id": "ueberleben-34-herzinfarkt"
     },
     {
       "id": "ueberleben-chlorgas",
